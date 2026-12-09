@@ -1,0 +1,16 @@
+# Inkling-2-Mini smoke tests on Modal
+
+Credentials: MODAL_TOKEN_ID / MODAL_TOKEN_SECRET in the environment. Volumes `halo-models` (weights) and `halo-runs`
+(outputs), both v2. Run from this folder.
+
+| File | What | GPU |
+| --- | --- | --- |
+| `prep.py::download` | Inkling-2-Mini into `halo-models:/base/Inkling-2-Mini` | CPU |
+| `probe.py` | vLLM nightly wheel: version, `inkling` reasoning and tool parsers | CPU |
+| `test1_rollouts.py` | vLLM serves base Mini; `train_data.rollout` dev 20 + train 40, efforts low/high | 1x H100, 60 min cap |
+| `summarize_rollouts.py` | local: pass rate, scores, tokens and model time per effort; scores a baseline predictions file | none |
+| `test2_sft.py` | Halo 1.3.1 (`halo:hopper-1.3.1`) LoRA r16 attention SFT, 5 steps, batch dump + label roles | 1x H200, 30 min cap |
+| `test3_fold.py` | fold the adapter (`remote/fold_lora.py`), Halo vs vLLM log-probs | CPU + 1x H200 + 1x H100 |
+
+The `vllm/vllm-openai:nightly` image ships Python 3.14, which Modal cannot detect, so the vLLM image installs the
+nightly wheel (`--extra-index-url https://wheels.vllm.ai/nightly`) on debian-slim Python 3.12.
