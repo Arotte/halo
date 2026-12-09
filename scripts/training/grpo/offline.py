@@ -12,9 +12,10 @@ from halo.configs.grpo_offline import OfflineGRPOConfig, OfflineGRPOScriptArgume
 from halo.configs.parallelism_arguments import ParallelismArguments
 from halo.configs.script_arguments import ModelArguments
 from halo.data.chat_render import render_chat_template, warn_if_reply_misses_generation_prompt
+from halo.data.collators.offline_grpo import COMPLETION_ASSISTANT_SPANS_COLUMN
 from halo.data.conversation import chat_template_kwargs, reject_image_content, template_column_kwargs
 from halo.data.pipeline.coordinated_map import coordinated_map, resolve_map_num_proc
-from halo.data.pipeline.prompt_completion import render_prompt_completions
+from halo.data.pipeline.prompt_completion import render_assistant_spans, render_prompt_completions
 from halo.data.pipeline.text_rows import prepare_generative_row
 from halo.data.render_columns import alias_images_column, render_column_checks_across_ranks
 from halo.data.vlm_detection import reject_image_columns, reject_preprocessed_pixel_columns
@@ -59,17 +60,23 @@ from halo.trainers.grpo.offline.trainer import OfflineGRPOTrainer
 
 
 def render_offline_grpo_row(row, tokenizer, tools_field: str | None, reasoning_effort_field: str | None):
+    """The row's prompt and completions as template text, with each completion's assistant-turn character spans: a
+    multi-turn completion (assistant turns between tool or user turns) trains on its assistant turns alone."""
     reject_image_content(row["prompt"], "offline GRPO field 'prompt'")
     for completion in row["completions"]:
         reject_image_content(completion, "offline GRPO field 'completions'")
     template_kwargs = chat_template_kwargs(
         row, interleaved_thinking=False, tools_field=tools_field, reasoning_effort_field=reasoning_effort_field
     )
+    render = partial(render_chat_template, tokenizer, **template_kwargs)
+    prompt_messages, completions = row["prompt"], row["completions"]
     row["prompt"], row["completions"] = render_prompt_completions(
-        partial(render_chat_template, tokenizer, **template_kwargs),
-        row["prompt"],
-        [("completions", completion) for completion in row["completions"]],
+        render, prompt_messages, [("completions", completion) for completion in completions]
     )
+    row[COMPLETION_ASSISTANT_SPANS_COLUMN] = [
+        render_assistant_spans(render, prompt_messages, messages, row["prompt"], text)
+        for messages, text in zip(completions, row["completions"], strict=True)
+    ]
     return row
 
 

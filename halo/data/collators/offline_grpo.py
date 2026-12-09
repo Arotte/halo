@@ -22,8 +22,20 @@ REF_PER_TOKEN_LOGPS_COLUMN = "ref_per_token_logps"
 # An image run's rows: the rendered prompt the collator expands again, and a hash of the group's images.
 PROMPT_TEXT_COLUMN = "prompt_text"
 IMAGE_DIGEST_COLUMN = "image_digest"
+# A rendered text row's character spans of each completion's assistant turns, and the per-token 0/1 the tokenize map
+# reads off them, which keeps a multi-turn completion's tool and user turns out of the loss. Also the batch key of
+# that mask, which every layout's loss reads in place of the completion's attention mask.
+COMPLETION_ASSISTANT_SPANS_COLUMN = "completion_assistant_spans"
+COMPLETION_LOSS_MASK_COLUMN = "completion_loss_mask"
 # The batch key holding an image run's processor tensors, which the forward passes to the model as they are.
 VISION_INPUTS_KEY = "vision_inputs"
+
+
+def resolve_completion_loss_mask(batch: dict[str, Any]) -> torch.Tensor:
+    """The batch's completion loss mask, else its completion attention mask: a batch built without the loss-mask key
+    trains every real completion token."""
+    mask = batch.get(COMPLETION_LOSS_MASK_COLUMN)
+    return batch["completion_attention_mask"] if mask is None else mask
 
 
 def _group_tensors(features: list[dict[str, Any]]) -> dict[str, torch.Tensor]:
@@ -86,12 +98,21 @@ class OfflineGRPODataCollatorWithPadding:
             torch.zeros_like(input_ids) if substituted else torch.ones_like(input_ids)
             for input_ids, substituted in zip(completion_input_ids, substituted_completion, strict=True)
         ]
+        completion_loss_mask = [
+            torch.tensor(example[COMPLETION_LOSS_MASK_COLUMN], dtype=torch.long)
+            if COMPLETION_LOSS_MASK_COLUMN in example and not substituted
+            else attention
+            for example, attention, substituted in zip(
+                features, completion_attention_mask, substituted_completion, strict=True
+            )
+        ]
 
         output = {
             "prompt_input_ids": pad(prompt_input_ids, padding_value=self.pad_token_id, padding_side="left"),
             "prompt_attention_mask": pad(prompt_attention_mask, padding_value=0, padding_side="left"),
             "completion_input_ids": pad(completion_input_ids, padding_value=self.pad_token_id),
             "completion_attention_mask": pad(completion_attention_mask, padding_value=0),
+            COMPLETION_LOSS_MASK_COLUMN: pad(completion_loss_mask, padding_value=0),
             **_group_tensors(features),
         }
         if has_ref_logps:
@@ -172,8 +193,17 @@ class OfflineGRPOCPDataCollatorWithPadding:
             prompt = row["prompt_input_ids"]
             completion = row["completion_input_ids"]
             rows.append([*prompt, *(completion or [self.pad_token_id])])
+            loss_mask = row.get(COMPLETION_LOSS_MASK_COLUMN) or [1] * len(completion)
             labels.append(
-                [LABEL_IGNORE_INDEX] * len(prompt) + (list(completion) if completion else [LABEL_IGNORE_INDEX])
+                [LABEL_IGNORE_INDEX] * len(prompt)
+                + (
+                    [
+                        token if trained else LABEL_IGNORE_INDEX
+                        for token, trained in zip(completion, loss_mask, strict=True)
+                    ]
+                    if completion
+                    else [LABEL_IGNORE_INDEX]
+                )
             )
             if has_reference:
                 values = row[REF_PER_TOKEN_LOGPS_COLUMN]

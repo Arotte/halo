@@ -26,6 +26,7 @@ Three conversational columns. A group is one **row**: put every completion of a 
 - A singleton or exactly-tied group gets advantage 0 under every method, and so does any group whose IQR is 0 under `robust` (one success among seven failures).
 - A `completions`/`rewards` length mismatch, an empty tokenized prompt, or a non-finite reward raises, naming the row or group.
 - Strict templates (Qwen3.5) work: the script renders `prompt + completion` and strips the prompt.
+- A multi-turn completion (assistant turns between `tool` or `user` turns, such as an agent's tool loop) trains on its assistant turns alone: the script renders it one message longer at a time to find each turn's text, and the loss mask (`completion_loss_mask`) is 0 on the tool and user turns, which stay in the attention. A completion of assistant turns alone trains every token. It needs a fast tokenizer and a template that never rewrites an earlier turn; either miss raises. Image runs train every completion token.
 - A `tools_field` column is passed as `tools=`, and a `reasoning_effort_field` column as `reasoning_effort=`.
 - Every split, one passed to `evaluate()` included, must be a map-style `datasets.Dataset`: the sampler cuts rows by group, and anything else raises.
 

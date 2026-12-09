@@ -3,7 +3,7 @@
 import torch
 
 from halo.data.collators.fixed_shape import pad_to_fixed_length
-from halo.data.collators.offline_grpo import REF_PER_TOKEN_LOGPS_COLUMN
+from halo.data.collators.offline_grpo import REF_PER_TOKEN_LOGPS_COLUMN, resolve_completion_loss_mask
 from halo.data.completion_spans import completion_labels
 from halo.kernels.logprobs import LABEL_IGNORE_INDEX, loss_token_counts_per_row, token_logprobs
 from halo.runtime.consensus import DeferredRankFailure
@@ -63,7 +63,7 @@ class OfflineGRPOPipelineMixin:
         one position earlier. Only the reference sweep calls this before the column exists."""
         input_ids, attention_mask, _, _ = self._joined_rows(batch)
         prompt_ids = batch["prompt_input_ids"]
-        completion_ids, completion_mask = batch["completion_input_ids"], batch["completion_attention_mask"]
+        completion_ids, completion_mask = batch["completion_input_ids"], resolve_completion_loss_mask(batch)
         labels = torch.cat(
             [torch.full_like(prompt_ids, LABEL_IGNORE_INDEX), completion_labels(completion_ids, completion_mask)],
             dim=1,

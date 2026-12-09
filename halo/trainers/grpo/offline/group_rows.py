@@ -13,9 +13,15 @@ from datasets import Image as ImageFeature
 from PIL import Image
 
 from halo.data.chat_render import lacks_emitted_bos
-from halo.data.collators.offline_grpo import IMAGE_DIGEST_COLUMN, PROMPT_TEXT_COLUMN
+from halo.data.collators.offline_grpo import (
+    COMPLETION_ASSISTANT_SPANS_COLUMN,
+    COMPLETION_LOSS_MASK_COLUMN,
+    IMAGE_DIGEST_COLUMN,
+    PROMPT_TEXT_COLUMN,
+)
 from halo.data.pipeline.coordinated_map import coordinated_map, resolve_map_num_proc
 from halo.data.pipeline.prompt_completion import (
+    completion_loss_masks,
     render_prompt_completions,
     tokenize_completions_alone,
     tokenize_prompt_completions,
@@ -118,10 +124,15 @@ def tokenize_offline_grpo_rows(
     eos_token_ids: frozenset[int] = frozenset(),
     drop_degenerate_groups: bool = False,
 ) -> dict[str, list]:
+    """A text run's groups, each completion tokenized alone. Rows rendered with their assistant-turn spans
+    (:data:`COMPLETION_ASSISTANT_SPANS_COLUMN`) also carry each completion's loss mask."""
     tokenizer = resolve_tokenizer(processing_class)
+    masked = COMPLETION_ASSISTANT_SPANS_COLUMN in batch
     columns = {
         name: [] for name in ("prompt_input_ids", "completion_input_ids", "group_id", "group_size", "advantage")
     }
+    if masked:
+        columns[COMPLETION_LOSS_MASK_COLUMN] = []
     for position, idx, advantages_list in _scored_groups(
         batch,
         indices,
@@ -140,6 +151,16 @@ def tokenize_offline_grpo_rows(
             eos_token_ids=eos_token_ids,
         )
         _append_group(columns, idx, prompt_ids, completion_ids_list, advantages_list)
+        if masked:
+            columns[COMPLETION_LOSS_MASK_COLUMN].extend(
+                completion_loss_masks(
+                    batch["completions"][position],
+                    batch[COMPLETION_ASSISTANT_SPANS_COLUMN][position],
+                    completion_ids_list,
+                    tokenizer,
+                    max_completion_length=max_completion_length,
+                )
+            )
     return columns
 
 
