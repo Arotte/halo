@@ -1,0 +1,54 @@
+# Inkling-2-Mini RLM SFT (t1): Halo's examples/sft/inkling2/inkling2-mini-1gpu-lora.yaml on the sft-v2 contract rows.
+# One H200, LoRA r16/alpha 32 on the text tower's attention, every expert frozen, packed rows of up to 8192 tokens.
+# The data is halo-runs:/data/sft-v2/sft.jsonl with rows over 8192 tokens dropped and about 2% of the questions held
+# out for eval (recipes/rlm/modal_sft.py::prep writes that split). Each row is one assistant turn of an RLM trace,
+# trained on that turn alone. modal_sft.py::train sets max_steps from the measured step time and the cost cap.
+
+# --- Model ---
+model_name_or_path: /models/base/Inkling-2-Mini
+pad_token: "<|endoftext|>"
+moe_balancing: none
+
+# --- LoRA ---
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.0
+lora_target_modules: '.*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear'
+
+# --- Dataset ---
+dataset:
+- /runs/data/sft-v2/t1-split
+conversation_field: messages
+tools_field: tools
+reasoning_effort_field: reasoning_effort
+train_on_completions_only: true
+train_on_last_assistant_only: true
+assistant_message_template: "<|message_model|>"
+dataset_num_proc: 8
+
+# --- Sequence ---
+packing: true
+max_length: 8192
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 16
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+
+# --- Optimizer & LR ---
+learning_rate: 1.0e-04
+lr_scheduler_type: cosine
+warmup_steps: 0.05
+num_train_epochs: 2.0
+
+# --- Checkpointing & eval (every quarter of the run) ---
+output_dir: /runs/checkpoints/t1-sft
+save_strategy: steps
+save_steps: 0.25
+save_total_limit: 4
+eval_strategy: steps
+eval_steps: 0.25
+logging_steps: 1
+report_to: none
+seed: 17
