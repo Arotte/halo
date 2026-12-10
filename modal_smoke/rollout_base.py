@@ -12,6 +12,8 @@ the first pass's count):
         --only-ids ids-need.txt --extra-ids ids-r2c6.txt --extra-efforts "low low low low" --limit-min 75
     (one command; the ID files hold one question ID per line, read on this machine)
 
+--model-dir serves another model, e.g. a merged one: --model-dir /models/merged/M1 --output s1-m1
+
 rollout.py resumes from the traces already written, so a second call continues where the first stopped. One call
 stops itself after LIMIT_S. Outputs in halo-runs:/rollouts/s0-base/: traces.jsonl, meta.json, ledger.sqlite,
 vllm.log, progress.json, and invocations.jsonl (one line per call: start, end, GPU seconds, traces before/after).
@@ -70,8 +72,8 @@ def _sync(src_dir, dst_dir, final=False):
 
 @app.function(image=image, gpu="H100", volumes={"/models": models, "/runs": runs}, timeout=LIMIT_S + 10 * 60,
               cpu=8, memory=65536)
-def rollout(output="s0-base", seed=17, passes=None, limit_s=LIMIT_S):
-    """passes: a list of {"efforts": [...], "ids": [...] or None}, run in order. None: the whole split, 4x low."""
+def rollout(output="s0-base", seed=17, passes=None, limit_s=LIMIT_S, model_dir=MODEL_DIR):
+    """model_dir: the weights vLLM serves (a merged model under /models/merged, or the base). passes: a list of {"efforts": [...], "ids": [...] or None}, run in order. None: the whole split, 4x low."""
     import json, os, shutil, subprocess, threading, time
     t_start = time.time()
     OUT = f"/runs/rollouts/{output}"
@@ -86,9 +88,9 @@ def rollout(output="s0-base", seed=17, passes=None, limit_s=LIMIT_S):
     before = _count_lines(f"{local}/traces.jsonl")
     log_path = "/tmp/vllm.log"
     log = open(log_path, "w")
-    proc = subprocess.Popen(vllm_cmd(MODEL_DIR), stdout=log, stderr=subprocess.STDOUT)
+    proc = subprocess.Popen(vllm_cmd(model_dir), stdout=log, stderr=subprocess.STDOUT)
     stop = threading.Event()
-    record = {"start": t_start, "traces_before": before, "seed": seed,
+    record = {"start": t_start, "traces_before": before, "seed": seed, "model_dir": model_dir,
               "passes": [{"efforts": p["efforts"], "ids": len(p["ids"]) if p["ids"] else "all"} for p in passes]}
 
     def progress():
@@ -146,7 +148,7 @@ def rollout(output="s0-base", seed=17, passes=None, limit_s=LIMIT_S):
 
 @app.local_entrypoint()
 def main(output: str = "s0-base", seed: int = 17, efforts: str = "low low low low", only_ids: str = "",
-         extra_ids: str = "", extra_efforts: str = "", limit_min: int = 100):
+         extra_ids: str = "", extra_efforts: str = "", limit_min: int = 100, model_dir: str = MODEL_DIR):
     import json
 
     def ids(path):
@@ -155,5 +157,5 @@ def main(output: str = "s0-base", seed: int = 17, efforts: str = "low low low lo
     passes = [{"efforts": efforts.split(), "ids": ids(only_ids)}]
     if extra_ids:
         passes.append({"efforts": (extra_efforts or efforts).split(), "ids": ids(extra_ids)})
-    print(json.dumps(rollout.remote(output, seed, passes, limit_min * 60), indent=1, default=str))
+    print(json.dumps(rollout.remote(output, seed, passes, limit_min * 60, model_dir), indent=1, default=str))
 
