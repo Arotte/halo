@@ -4,6 +4,14 @@ whole train split (default efforts: four low-effort samples per question, seed 1
     modal run --detach rollout_base.py::main                              # start or resume; survives this machine
     modal volume get --force halo-runs /rollouts/s0-base/progress.json .   # progress, no container started
 
+A targeted run (only some questions, another seed, another output), with an optional second pass in the same
+container (more samples for a subset; samples are keyed by index, so the second pass adds only the indexes past
+the first pass's count):
+
+    modal run --detach rollout_base.py::main --output s0b-base --seed 18 --efforts "low low low"
+        --only-ids ids-need.txt --extra-ids ids-r2c6.txt --extra-efforts "low low low low" --limit-min 75
+    (one command; the ID files hold one question ID per line, read on this machine)
+
 rollout.py resumes from the traces already written, so a second call continues where the first stopped. One call
 stops itself after LIMIT_S. Outputs in halo-runs:/rollouts/s0-base/: traces.jsonl, meta.json, ledger.sqlite,
 vllm.log, progress.json, and invocations.jsonl (one line per call: start, end, GPU seconds, traces before/after).
@@ -28,7 +36,6 @@ image = (
     .add_local_python_source("common")
 )
 
-OUT = "/runs/rollouts/s0-base"
 LIMIT_S = 100 * 60
 SYNC_S = 120
 WORKERS = 64
@@ -63,9 +70,13 @@ def _sync(src_dir, dst_dir, final=False):
 
 @app.function(image=image, gpu="H100", volumes={"/models": models, "/runs": runs}, timeout=LIMIT_S + 10 * 60,
               cpu=8, memory=65536)
-def rollout():
+def rollout(output="s0-base", seed=17, passes=None, limit_s=LIMIT_S):
+    """passes: a list of {"efforts": [...], "ids": [...] or None}, run in order. None: the whole split, 4x low."""
     import json, os, shutil, subprocess, threading, time
     t_start = time.time()
+    OUT = f"/runs/rollouts/{output}"
+    limit_s = min(limit_s, LIMIT_S)
+    passes = passes or [{"efforts": ["low"] * 4, "ids": None}]
     local = "/tmp/out"
     os.makedirs(local, exist_ok=True)
     runs.reload()
@@ -77,7 +88,8 @@ def rollout():
     log = open(log_path, "w")
     proc = subprocess.Popen(vllm_cmd(MODEL_DIR), stdout=log, stderr=subprocess.STDOUT)
     stop = threading.Event()
-    record = {"start": t_start, "traces_before": before}
+    record = {"start": t_start, "traces_before": before, "seed": seed,
+              "passes": [{"efforts": p["efforts"], "ids": len(p["ids"]) if p["ids"] else "all"} for p in passes]}
 
     def progress():
         while not stop.wait(SYNC_S):
@@ -92,15 +104,25 @@ def rollout():
         record["vllm_startup_s"] = round(wait_healthy(proc, 25 * 60, log_path))
         print("vLLM healthy after", record["vllm_startup_s"], "s", flush=True)
         syncer.start()
-        cmd = ["/opt/evalenv/bin/python", "-m", "train_data.rollout", "--url", "http://localhost:8000",
-               "--tokenizer-dir", "/work/mini-tokenizer", "--split", "train", "--output", local,
-               "--workers", str(WORKERS)]
-        budget = LIMIT_S - (time.time() - t_start) - 120
-        try:
-            r = subprocess.run(cmd, cwd="/work", timeout=budget, capture_output=True, text=True)
-            record.update(rc=r.returncode, stdout_tail=r.stdout[-2000:], stderr_tail=r.stderr[-2000:])
-        except subprocess.TimeoutExpired:
-            record["rc"] = "timeout (resume with another call)"
+        record["rc"], record["stdout_tail"], record["stderr_tail"] = [], "", ""
+        for i, p in enumerate(passes):
+            cmd = ["/opt/evalenv/bin/python", "-m", "train_data.rollout", "--url", "http://localhost:8000",
+                   "--tokenizer-dir", "/work/mini-tokenizer", "--split", "train", "--output", local,
+                   "--workers", str(WORKERS), "--seed", str(seed), "--efforts", *p["efforts"]]
+            if p["ids"]:
+                ids_path = f"/tmp/ids-{i}.txt"
+                with open(ids_path, "w") as fh:
+                    fh.write("\n".join(p["ids"]) + "\n")
+                cmd += ["--only-ids", ids_path]
+            budget = limit_s - (time.time() - t_start) - 120
+            try:
+                r = subprocess.run(cmd, cwd="/work", timeout=budget, capture_output=True, text=True)
+                record["rc"].append(r.returncode)
+                record["stdout_tail"] += r.stdout[-1500:]
+                record["stderr_tail"] += r.stderr[-1000:]
+            except subprocess.TimeoutExpired:
+                record["rc"].append("timeout (resume with another call)")
+                break
     finally:
         stop.set()
         if syncer.is_alive():
@@ -123,7 +145,15 @@ def rollout():
 
 
 @app.local_entrypoint()
-def main():
+def main(output: str = "s0-base", seed: int = 17, efforts: str = "low low low low", only_ids: str = "",
+         extra_ids: str = "", extra_efforts: str = "", limit_min: int = 100):
     import json
-    print(json.dumps(rollout.remote(), indent=1, default=str))
+
+    def ids(path):
+        return open(path, encoding="utf-8").read().split() if path else None
+
+    passes = [{"efforts": efforts.split(), "ids": ids(only_ids)}]
+    if extra_ids:
+        passes.append({"efforts": (extra_efforts or efforts).split(), "ids": ids(extra_ids)})
+    print(json.dumps(rollout.remote(output, seed, passes, limit_min * 60), indent=1, default=str))
 
