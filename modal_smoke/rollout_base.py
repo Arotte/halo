@@ -1,8 +1,8 @@
 """Base rollouts for SFT data: serve base Inkling-2-Mini on vLLM nightly (one H100) and run train_data.rollout over the
 whole train split (default efforts: four low-effort samples per question, seed 17).
 
-    modal run --detach modal_smoke/rollout_base.py           # start or resume; survives the local machine
-    modal run modal_smoke/rollout_base.py::status            # progress and GPU time so far (CPU only)
+    modal run --detach rollout_base.py::main                              # start or resume; survives this machine
+    modal volume get --force halo-runs /rollouts/s0-base/progress.json .   # progress, no container started
 
 rollout.py resumes from the traces already written, so a second call continues where the first stopped. One call
 stops itself after LIMIT_S. Outputs in halo-runs:/rollouts/s0-base/: traces.jsonl, meta.json, ledger.sqlite,
@@ -122,26 +122,8 @@ def rollout():
     return record
 
 
-@app.function(volumes={"/runs": runs}, timeout=300)
-def read_status():
-    import json, os
-    runs.reload()
-    out = {"traces": _count_lines(f"{OUT}/traces.jsonl")}
-    if os.path.exists(f"{OUT}/progress.json"):
-        out["progress"] = json.load(open(f"{OUT}/progress.json"))
-    if os.path.exists(f"{OUT}/invocations.jsonl"):
-        out["invocations"] = [{k: v for k, v in json.loads(line).items() if not k.endswith("_tail")}
-                              for line in open(f"{OUT}/invocations.jsonl") if line.strip()]
-    return out
-
-
 @app.local_entrypoint()
 def main():
     import json
     print(json.dumps(rollout.remote(), indent=1, default=str))
 
-
-@app.local_entrypoint()
-def status():
-    import json
-    print(json.dumps(read_status.remote(), indent=1, default=str))
