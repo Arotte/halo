@@ -1,0 +1,60 @@
+# Inkling-2-Mini RLM offline GRPO, round 1: a fresh LoRA (the t1 recipe's r16/alpha 32 attention targets) over the merged
+# M1 weights (halo-models:/merged/M1, t1 checkpoint-120 folded), on M1's own samples of 550 partly-right train questions,
+# 8 low-effort runs each (halo-runs:/data/grpo-r1/grpo.jsonl). Each completion is the whole tool loop; the turn mask
+# trains its assistant turns (reasoning and tool call) and keeps the console output out of the loss.
+# recipes/rlm/modal_grpo.py::prep writes the split and sets max_prompt_length / max_completion_length from the
+# measured lengths; ::train sets max_steps from the probed step time and the cost cap.
+
+# --- Model ---
+model_name_or_path: /models/merged/M1
+pad_token: "<|endoftext|>"
+moe_balancing: none
+
+# --- LoRA ---
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.0
+lora_target_modules: '.*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear'
+
+# --- Dataset ---
+dataset:
+- /runs/data/grpo-r1/r1-split
+tools_field: tools
+reasoning_effort_field: reasoning_effort
+dataset_num_proc: 8
+generate_eval_examples: false
+remove_unused_columns: false
+
+# --- Offline GRPO ---
+loss_type: dr_grpo
+advantage_method: z_norm
+drop_degenerate_groups: true
+kl_beta: 0.0
+use_chunked_grpo_logprobs: true
+max_prompt_length: 2048        # overridden by prep's measurement
+max_completion_length: 12288   # overridden by prep's measurement (covers >= 95% of completions)
+
+# --- Training ---
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 16  # two groups of 8 per step
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+# 10x Halo's full fine-tuning GRPO rate: the run trains a LoRA, which takes a higher rate (the t1 SFT LoRA ran 1e-4).
+learning_rate: 5.0e-05
+lr_scheduler_type: cosine
+warmup_steps: 0.05
+num_train_epochs: 1.0
+
+# --- Checkpointing (every quarter of the run) ---
+output_dir: /runs/checkpoints/t2-grpo-r1
+save_strategy: steps
+save_steps: 0.25
+save_total_limit: 4
+eval_strategy: "no"
+logging_steps: 1
+logging_first_step: true
+report_to: none
+seed: 17
