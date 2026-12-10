@@ -44,7 +44,7 @@ SOURCE = "/runs/data/sft-v2/sft.jsonl"
 SPLIT = "/runs/data/sft-v2/t1-split"
 RECIPE = "/workspace/recipes/rlm/sft-mini-rlm.yaml"
 OUT = "/runs/checkpoints/t1-sft"
-LOGS = f"{OUT}/logs"
+LOGS = "/runs/logs/t1-sft"  # outside OUT: Halo refuses a non-empty output_dir unless it resumes
 MAX_LENGTH = 8192
 EVAL_SHARE = 0.02
 SEED = 17
@@ -133,9 +133,23 @@ def halo_tests():
     files = ["tests/cpu/grpo/test_offline_grpo_step_normalizer.py", "tests/cpu/grpo/test_offline_grpo_reference_sweep.py",
              "tests/cpu/data/test_offline_grpo_turn_mask.py"]
     env = dict(os.environ, HF_HUB_OFFLINE="0")
-    r = subprocess.run(["python", "-m", "pytest", "-q", "-rA", "-p", "no:cacheprovider", *files], cwd="/workspace",
-                       env=env, capture_output=True, text=True)
-    text = r.stdout + r.stderr
+    # Modal's sandbox starts the ephemeral port range at 16000, under the test pool's floor of 20000. Widen it if the
+    # sandbox allows; otherwise let the pool sit below the range (a quiet one-test-process container).
+    sysctl = subprocess.run(["sysctl", "-w", "net.ipv4.ip_local_port_range=32768 60999"], capture_output=True, text=True)
+    plugin = []
+    if sysctl.returncode != 0:
+        Path("/tmp/port_floor_plugin.py").write_text(
+            "import tests.common.ports as p\np.ephemeral_floor = lambda: 32768\n")
+        env["PYTHONPATH"] = "/tmp:" + env.get("PYTHONPATH", "")
+        plugin = ["-p", "port_floor_plugin"]
+    # The turn-mask test reads the release's tokenizer from the HF cache only.
+    fetch = subprocess.run(["python", "-c", "from huggingface_hub import snapshot_download; snapshot_download("
+                            "'thinkingmachines/Inkling-2-Mini', allow_patterns=['*.json', '*.jinja', '*.txt', '*.model'])"],
+                           env=env, capture_output=True, text=True)
+    r = subprocess.run(["python", "-m", "pytest", "-q", "-rA", "-p", "no:cacheprovider", *plugin, *files],
+                       cwd="/workspace", env=env, capture_output=True, text=True)
+    text = (f"sysctl rc={sysctl.returncode} {sysctl.stderr.strip()}\ntokenizer fetch rc={fetch.returncode} "
+            f"{fetch.stderr.strip()[-500:]}\n" + r.stdout + r.stderr)
     Path(f"{LOGS}/halo-tests.log").write_text(text)
     runs.commit()
     return {"rc": r.returncode, "summary": text.strip().splitlines()[-1] if text.strip() else "", "tail": text[-4000:]}
@@ -180,7 +194,9 @@ def _write_status(status):
 
 @app.function(image=image, gpu="H200", cpu=8.0, memory=98304, volumes={"/models": models, "/runs": runs},
               timeout=TRAIN_TIMEOUT_S)
-def train(resume: bool = False):
+def train(resume: bool = False, max_steps: int = 0, budget_s: int = TRAIN_TIMEOUT_S - 150):
+    """Probe the step time and size the run to the cap, or take max_steps from an earlier probe (no probe).
+    budget_s is the wall time after which the trainer is stopped (a checkpoint every quarter allows a resume)."""
     t0 = time.time()
     os.makedirs(LOGS, exist_ok=True)
     stats = json.loads(Path(f"{SPLIT}-stats.json").read_text())
@@ -188,10 +204,10 @@ def train(resume: bool = False):
     threading.Thread(target=_commit_loop, args=(stop,), daemon=True).start()
     status_path = Path(f"{LOGS}/status.json")
     status = json.loads(status_path.read_text()) if resume and status_path.exists() else {}
-    status.update(phase="probe" if not resume else "resume", started=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()))
+    status.update(phase="resume" if resume else "train" if max_steps else "probe", started=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()))
     _write_status(status)
 
-    if not resume:
+    if not resume and not max_steps:
         rc, lines = _run_sft([f"--max_steps={PROBE_STEPS}", "--save_strategy=no", "--eval_strategy=steps",
                               "--eval_steps=1000", "--eval_on_start=true", "--output_dir=/tmp/probe",
                               "--log_decoded_samples=true"], f"{LOGS}/probe.log", t0 + 1800)
@@ -230,12 +246,16 @@ def train(resume: bool = False):
             runs.commit()
             return status
         overrides = [f"--max_steps={max_steps}"]
+    elif not resume:
+        status.update(max_steps=max_steps, epochs=round(max_steps / status.get("steps_per_epoch", 319), 3))
+        _write_status(status)
+        overrides = [f"--max_steps={max_steps}"]
     else:
         checkpoints = sorted(Path(OUT).glob("checkpoint-*"), key=lambda p: int(p.name.split("-")[1]))
         overrides = [f"--max_steps={status['max_steps']}", f"--resume_from_checkpoint={checkpoints[-1]}"]
         status["resumed_from"] = str(checkpoints[-1])
 
-    rc, lines = _run_sft(overrides, f"{LOGS}/train{'-resume' if resume else ''}.log", t0 + TRAIN_TIMEOUT_S - 150)
+    rc, lines = _run_sft(overrides, f"{LOGS}/train{'-resume' if resume else ''}.log", t0 + min(budget_s, TRAIN_TIMEOUT_S - 150))
     losses = _floats(lines, "loss")
     status.update(phase="done" if rc == 0 else "train_failed", train_rc=rc,
                   first_losses=[v for _, v in losses[:5]], last_losses=[v for _, v in losses[-5:]],
