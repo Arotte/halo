@@ -19,31 +19,32 @@ Inkling 2 Mini has to stay inside a 32k context to run locally, so it reads long
 
 ## Result
 
-Mean task score on 1,400 held-out contract questions (locked test + fresh splits, 8k to 512k tokens): **49.7 for base Mini, 74.1 for the tuned model** (points, 0 to 100). RLM harness with an 8k window, low reasoning effort, temperature 0.6, top-p 0.95, seed 17, one sample per question, vLLM 0.35 nightly on 1x H100. Repeats: 1 per model.
+Mean task score on 1,400 held-out contract questions (locked test + fresh splits, 8k to 512k tokens): **49.0 for base Mini, 73.1 for the tuned model** (points, 0 to 100). These are means over 3 seeds (17, 18 and 19), with one run per seed for each model. The setup is the RLM harness with an 8k window, low reasoning effort, temperature 0.6, top-p 0.95, one sample per question, and vLLM 0.35.0 on 1x H100. Repeats: 3 per model. Every contract row below is a 3-seed mean. The public-suite rows come from seed 17 only.
 
 | Point | Base | Tuned |
 |---|---:|---:|
-| Locked test 8k–128k (600 q), overall mean | 52.4 | 73.7 |
-| Locked test 512k (200 q), overall mean | 48.9 | 75.1 |
-| Fresh 8k–128k (450 q), overall mean | 46.5 | 72.6 |
-| Fresh 512k (150 q), overall mean | 49.6 | 79.2 |
-| Locked test Find risks (C3) headline F1 (32k+128k) | 65.2 | 91.2 |
-| Fresh Find risks (C3) headline F1 (32k+128k) | 59.6 | 98.5 |
-| Find risks (C3) false flags on clean contracts (of 92, lower is better) | 0 | 0 |
-| Compare documents (C6) false accusations on clean contracts (of 92, lower is better) | 4 | 9 |
-| GSM8K / IFEval | 86.0 / 89.7 | 88.7 / 90.7 |
-| MMLU-Pro / OOLONG coarse (8,192-token reasoning budget) | 82.3\* / 52.5 | 83.6 / 53.8 |
-| ContractNLI / CUAD / S-NIAH | 80.0 / 25.2 / 98.0 | 76.0 / 26.4 / 98.0 |
+| Locked test 8k–128k (600 q), overall mean | 50.1 | 73.3 |
+| Locked test 512k (200 q), overall mean | 47.8 | 73.4 |
+| Fresh 8k–128k (450 q), overall mean | 48.3 | 72.3 |
+| Fresh 512k (150 q), overall mean | 48.2 | 74.5 |
+| Locked test Find risks (C3) headline F1 (32k+128k) | 70.3 | 93.3 |
+| Fresh Find risks (C3) headline F1 (32k+128k) | 63.0 | 97.0 |
+| Find risks (C3) false flags on clean contracts (of 92, lower is better) | 0.7 | 0.0 |
+| FINAL rate (% of 1,400 questions) | 68.7 | 99.5 |
+| Compare documents (C6) false accusations on clean contracts (of 92, lower is better) | 3.3 | 9.3 |
+| GSM8K / IFEval (seed 17) | 86.0 / 89.7 | 88.7 / 90.7 |
+| MMLU-Pro / OOLONG coarse (8,192-token reasoning budget, seed 17) | 82.3\* / 52.5 | 83.6 / 53.8 |
+| ContractNLI / CUAD / S-NIAH (seed 17) | 80.0 / 25.2 / 98.0 | 76.0 / 26.4 / 98.0 |
 
 \*Two base MMLU-Pro items were not rerun and count as wrong, so base would be at most 82.9.
 
 ## How to reproduce
 
 ```bash
-bash recipes/rlm/reproduce.sh evals
+MODEL=Arotte2/inkling2-mini-rlm-contracts SEED=17 bash recipes/rlm/eval_local.sh
 ```
 
-This runs the evaluation on 1x H100 through Modal, in about 135 minutes. The whole training chain is `MINI=<folder with the Inkling-2-Mini tokenizer> bash recipes/rlm/reproduce.sh all`. Training seed: 17. Every stage, seed and cost is in `recipes/rlm/REPRODUCE.md`.
+This scores a model on one local GPU, with no Modal and no tokens. For base Mini, use `MODEL=thinkingmachines/Inkling-2-Mini`. We ran seeds 17, 18 and 19. The script installs vLLM 0.35.0 and the evaluation's requirements in their own venvs, downloads the eval data and checks its hashes, serves the model, runs the 1,400 contract questions and prints the summary. It takes about 30 minutes on 1x H100. We tested it once in the Halo image (`hopper-1.3.1`). `bash recipes/rlm/reproduce.sh evals` reruns every evaluation we ran, through Modal. The whole training chain is `MINI=<folder with the Inkling-2-Mini tokenizer> bash recipes/rlm/reproduce.sh all`. Training seed: 17. Every stage, seed and cost is in `recipes/rlm/REPRODUCE.md`.
 
 ## What it builds on
 
@@ -56,14 +57,14 @@ This runs the evaluation on 1x H100 through Modal, in about 135 minutes. The who
 
 ## Limits
 
-- **Evaluation:** one seed per model, and seed noise on dev is large.
+- **Evaluation:** 3 seeds per model on the contract splits. The public suites were run once, at seed 17. The overall mean changed little between seeds, but the per-split Find risks (C3) headlines changed much more, base's most of all. Each seed is in `recipes/rlm/evals/final/seeds/seeds.md`.
 - **Model choice:** M2 (after round 1) was the dev pick. M3, the submitted model, was chosen after the locked test results were seen.
 - **Weak spots:**
   - Compare documents (C6) false accusations rose in round 2.
   - Find all fees (R2) stays below 50 F1.
   - ContractNLI fell.
   - OOLONG pairs is unusable for every model.
-- **Running the scripts:** they run on Modal. Their local-path constants must be pointed at the checkout.
+- **Running the scripts:** `eval_local.sh` runs anywhere with one GPU. The training and Modal scripts run on Modal, and their local-path constants must be pointed at the checkout.
 
 ## Acknowledgment
 

@@ -1,4 +1,4 @@
-"""Final eval, inside the GPU container: one split of contracts, or the public suites, against a local vLLM server.
+"""Seed rerun of the final eval (--seed; seed 17 = the original). Final eval, inside the GPU container: one split of contracts, or the public suites, against a local vLLM server.
 
 Same RLM, settings and scorer as E1/E2/E3 (train_data.rollout.run_one: low effort, temperature 0.6, top-p 0.95,
 request seed 17000). rollout.main refuses test/fresh because it makes training data; this is evaluation only, so it
@@ -15,6 +15,7 @@ ap.add_argument("--what", choices=["test", "fresh", "dev", "suites"], required=T
 ap.add_argument("--output", type=Path, required=True); ap.add_argument("--url", default="http://localhost:8000")
 ap.add_argument("--workers", type=int, default=64); ap.add_argument("--limit", type=int)
 ap.add_argument("--mock", action="store_true")
+ap.add_argument("--seed", type=int, default=17)
 a = ap.parse_args()
 sys.path.insert(0, a.work)
 from train_data import rollout, vllm_router                      # noqa: E402
@@ -25,7 +26,7 @@ from halo_eval.methods import run_method                         # noqa: E402
 from halo_eval.models.ledger import Ledger                       # noqa: E402
 from halo_eval.models.tokenizer import MiniTokens                # noqa: E402
 
-SEED, TEMPERATURE, TOP_P, EFFORT = 17, 0.6, 0.95, "low"
+SEED, TEMPERATURE, TOP_P, EFFORT = a.seed, 0.6, 0.95, "low"
 SUITES = ("gsm8k", "ifeval", "mmlu_pro", "contractnli", "cuad", "oolong_trec_coarse", "oolong_pairs", "s_niah")
 DOC = {"contractnli", "cuad", "oolong_trec_coarse", "oolong_pairs", "s_niah"}
 R = vllm_router.VLLMRouter

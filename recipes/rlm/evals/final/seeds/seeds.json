@@ -1,0 +1,306 @@
+{
+ "per_seed": {
+  "base": {
+   "17": {
+    "All 1,400 questions, overall mean": 49.71071428571429,
+    "Test 8k-128k (600 q), overall mean": 52.384126984126986,
+    "Test 512k (200 q), overall mean": 48.93452380952381,
+    "Fresh 8k-128k (450 q), overall mean": 46.53756613756614,
+    "Fresh 512k (150 q), overall mean": 49.57142857142857,
+    "Test Find risks (C3) headline F1 (32k+128k)": 65.20247083047359,
+    "Fresh Find risks (C3) headline F1 (32k+128k)": 59.59349593495935,
+    "Find risks (C3) false flags, clean contracts (of 92)": 0,
+    "Compare documents (C6) false accusations, clean contracts (of 92)": 4,
+    "FINAL rate (%)": 68.64285714285714
+   },
+   "18": {
+    "All 1,400 questions, overall mean": 48.51037414965986,
+    "Test 8k-128k (600 q), overall mean": 48.91626984126984,
+    "Test 512k (200 q), overall mean": 47.43333333333333,
+    "Fresh 8k-128k (450 q), overall mean": 48.80582010582011,
+    "Fresh 512k (150 q), overall mean": 47.43650793650793,
+    "Test Find risks (C3) headline F1 (32k+128k)": 76.45833333333334,
+    "Fresh Find risks (C3) headline F1 (32k+128k)": 55.00000000000001,
+    "Find risks (C3) false flags, clean contracts (of 92)": 0,
+    "Compare documents (C6) false accusations, clean contracts (of 92)": 4,
+    "FINAL rate (%)": 69.14285714285714
+   },
+   "19": {
+    "All 1,400 questions, overall mean": 48.80766852195424,
+    "Test 8k-128k (600 q), overall mean": 49.09166666666667,
+    "Test 512k (200 q), overall mean": 46.958333333333336,
+    "Fresh 8k-128k (450 q), overall mean": 49.61327561327561,
+    "Fresh 512k (150 q), overall mean": 47.72063492063492,
+    "Test Find risks (C3) headline F1 (32k+128k)": 69.38775510204081,
+    "Fresh Find risks (C3) headline F1 (32k+128k)": 74.48287007110537,
+    "Find risks (C3) false flags, clean contracts (of 92)": 2,
+    "Compare documents (C6) false accusations, clean contracts (of 92)": 2,
+    "FINAL rate (%)": 68.21428571428571
+   }
+  },
+  "m3": {
+   "17": {
+    "All 1,400 questions, overall mean": 74.13553509982081,
+    "Test 8k-128k (600 q), overall mean": 73.7192612942613,
+    "Test 512k (200 q), overall mean": 75.05119047619047,
+    "Fresh 8k-128k (450 q), overall mean": 72.59386662719997,
+    "Fresh 512k (150 q), overall mean": 79.2047619047619,
+    "Test Find risks (C3) headline F1 (32k+128k)": 91.16710875331565,
+    "Fresh Find risks (C3) headline F1 (32k+128k)": 98.48189112990676,
+    "Find risks (C3) false flags, clean contracts (of 92)": 0,
+    "Compare documents (C6) false accusations, clean contracts (of 92)": 9,
+    "FINAL rate (%)": 99.71428571428571
+   },
+   "18": {
+    "All 1,400 questions, overall mean": 72.32327870542157,
+    "Test 8k-128k (600 q), overall mean": 74.44700114700115,
+    "Test 512k (200 q), overall mean": 71.98809523809524,
+    "Fresh 8k-128k (450 q), overall mean": 69.52089885423219,
+    "Fresh 512k (150 q), overall mean": 72.68243978243979,
+    "Test Find risks (C3) headline F1 (32k+128k)": 94.81671265273945,
+    "Fresh Find risks (C3) headline F1 (32k+128k)": 94.60699942627653,
+    "Find risks (C3) false flags, clean contracts (of 92)": 0,
+    "Compare documents (C6) false accusations, clean contracts (of 92)": 12,
+    "FINAL rate (%)": 99.57142857142857
+   },
+   "19": {
+    "All 1,400 questions, overall mean": 72.90116114044686,
+    "Test 8k-128k (600 q), overall mean": 71.74873552373552,
+    "Test 512k (200 q), overall mean": 73.08690476190476,
+    "Fresh 8k-128k (450 q), overall mean": 74.7963036963037,
+    "Fresh 512k (150 q), overall mean": 71.57777777777777,
+    "Test Find risks (C3) headline F1 (32k+128k)": 94.01709401709401,
+    "Fresh Find risks (C3) headline F1 (32k+128k)": 97.81714647263524,
+    "Find risks (C3) false flags, clean contracts (of 92)": 0,
+    "Compare documents (C6) false accusations, clean contracts (of 92)": 7,
+    "FINAL rate (%)": 99.35714285714286
+   }
+  }
+ },
+ "summary": {
+  "base": {
+   "All 1,400 questions, overall mean": {
+    "mean": 49.009585652442794,
+    "sd": 0.6251255923767163,
+    "min": 48.51037414965986,
+    "max": 49.71071428571429,
+    "seeds": [
+     49.71071428571429,
+     48.51037414965986,
+     48.80766852195424
+    ]
+   },
+   "Test 8k-128k (600 q), overall mean": {
+    "mean": 50.13068783068783,
+    "sd": 1.9535050614931242,
+    "min": 48.91626984126984,
+    "max": 52.384126984126986,
+    "seeds": [
+     52.384126984126986,
+     48.91626984126984,
+     49.09166666666667
+    ]
+   },
+   "Test 512k (200 q), overall mean": {
+    "mean": 47.775396825396825,
+    "sd": 1.0315463024016365,
+    "min": 46.958333333333336,
+    "max": 48.93452380952381,
+    "seeds": [
+     48.93452380952381,
+     47.43333333333333,
+     46.958333333333336
+    ]
+   },
+   "Fresh 8k-128k (450 q), overall mean": {
+    "mean": 48.318887285553956,
+    "sd": 1.594623740363703,
+    "min": 46.53756613756614,
+    "max": 49.61327561327561,
+    "seeds": [
+     46.53756613756614,
+     48.80582010582011,
+     49.61327561327561
+    ]
+   },
+   "Fresh 512k (150 q), overall mean": {
+    "mean": 48.24285714285714,
+    "sd": 1.1593138342957532,
+    "min": 47.43650793650793,
+    "max": 49.57142857142857,
+    "seeds": [
+     49.57142857142857,
+     47.43650793650793,
+     47.72063492063492
+    ]
+   },
+   "Test Find risks (C3) headline F1 (32k+128k)": {
+    "mean": 70.34951975528259,
+    "sd": 5.689231372249684,
+    "min": 65.20247083047359,
+    "max": 76.45833333333334,
+    "seeds": [
+     65.20247083047359,
+     76.45833333333334,
+     69.38775510204081
+    ]
+   },
+   "Fresh Find risks (C3) headline F1 (32k+128k)": {
+    "mean": 63.025455335354906,
+    "sd": 10.184758983224189,
+    "min": 55.00000000000001,
+    "max": 74.48287007110537,
+    "seeds": [
+     59.59349593495935,
+     55.00000000000001,
+     74.48287007110537
+    ]
+   },
+   "Find risks (C3) false flags, clean contracts (of 92)": {
+    "mean": 0.6666666666666666,
+    "sd": 1.1547005383792515,
+    "min": 0,
+    "max": 2,
+    "seeds": [
+     0,
+     0,
+     2
+    ]
+   },
+   "Compare documents (C6) false accusations, clean contracts (of 92)": {
+    "mean": 3.3333333333333335,
+    "sd": 1.1547005383792515,
+    "min": 2,
+    "max": 4,
+    "seeds": [
+     4,
+     4,
+     2
+    ]
+   },
+   "FINAL rate (%)": {
+    "mean": 68.66666666666666,
+    "sd": 0.46474336418912326,
+    "min": 68.21428571428571,
+    "max": 69.14285714285714,
+    "seeds": [
+     68.64285714285714,
+     69.14285714285714,
+     68.21428571428571
+    ]
+   }
+  },
+  "m3": {
+   "All 1,400 questions, overall mean": {
+    "mean": 73.11999164856309,
+    "sd": 0.9257339808076822,
+    "min": 72.32327870542157,
+    "max": 74.13553509982081,
+    "seeds": [
+     74.13553509982081,
+     72.32327870542157,
+     72.90116114044686
+    ]
+   },
+   "Test 8k-128k (600 q), overall mean": {
+    "mean": 73.30499932166599,
+    "sd": 1.3960190112882345,
+    "min": 71.74873552373552,
+    "max": 74.44700114700115,
+    "seeds": [
+     73.7192612942613,
+     74.44700114700115,
+     71.74873552373552
+    ]
+   },
+   "Test 512k (200 q), overall mean": {
+    "mean": 73.37539682539682,
+    "sd": 1.551792145370587,
+    "min": 71.98809523809524,
+    "max": 75.05119047619047,
+    "seeds": [
+     75.05119047619047,
+     71.98809523809524,
+     73.08690476190476
+    ]
+   },
+   "Fresh 8k-128k (450 q), overall mean": {
+    "mean": 72.30368972591195,
+    "sd": 2.6496463985725947,
+    "min": 69.52089885423219,
+    "max": 74.7963036963037,
+    "seeds": [
+     72.59386662719997,
+     69.52089885423219,
+     74.7963036963037
+    ]
+   },
+   "Fresh 512k (150 q), overall mean": {
+    "mean": 74.48832648832648,
+    "sd": 4.121728013126374,
+    "min": 71.57777777777777,
+    "max": 79.2047619047619,
+    "seeds": [
+     79.2047619047619,
+     72.68243978243979,
+     71.57777777777777
+    ]
+   },
+   "Test Find risks (C3) headline F1 (32k+128k)": {
+    "mean": 93.33363847438304,
+    "sd": 1.9183940587947856,
+    "min": 91.16710875331565,
+    "max": 94.81671265273945,
+    "seeds": [
+     91.16710875331565,
+     94.81671265273945,
+     94.01709401709401
+    ]
+   },
+   "Fresh Find risks (C3) headline F1 (32k+128k)": {
+    "mean": 96.96867900960618,
+    "sd": 2.0721050179901175,
+    "min": 94.60699942627653,
+    "max": 98.48189112990676,
+    "seeds": [
+     98.48189112990676,
+     94.60699942627653,
+     97.81714647263524
+    ]
+   },
+   "Find risks (C3) false flags, clean contracts (of 92)": {
+    "mean": 0,
+    "sd": 0.0,
+    "min": 0,
+    "max": 0,
+    "seeds": [
+     0,
+     0,
+     0
+    ]
+   },
+   "Compare documents (C6) false accusations, clean contracts (of 92)": {
+    "mean": 9.333333333333334,
+    "sd": 2.516611478423583,
+    "min": 7,
+    "max": 12,
+    "seeds": [
+     9,
+     12,
+     7
+    ]
+   },
+   "FINAL rate (%)": {
+    "mean": 99.54761904761905,
+    "sd": 0.17975796274453654,
+    "min": 99.35714285714286,
+    "max": 99.71428571428571,
+    "seeds": [
+     99.71428571428571,
+     99.57142857142857,
+     99.35714285714286
+    ]
+   }
+  }
+ }
+}

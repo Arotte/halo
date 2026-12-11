@@ -44,6 +44,24 @@ Every evaluation uses the evaluation's RLM with the 8k-window settings: window 8
 
 Model choice: on dev, M2 was the pick. M3 falsely accused clean contracts on C6 in 11 of 54 cases over two seeds, against 0 of 54 for M2 (`evals/seed2/report.md`). M3 was chosen as the final model after the locked test results were seen. On test and fresh together, M3's C6 false accusations were 9 of 92, against 7 of 92 for M2.
 
+Seeds 18 and 19 repeat the contract part of the final eval for base and M3, with the same image, settings and driver; only the request seed changes. `evals/final/seeds/seeds.md` has each seed and the mean over seeds 17, 18 and 19.
+
+## Scoring a model on one GPU, without Modal
+
+`eval_local.sh` runs the contract evaluation on the local GPU, for example inside the Halo image (`public.ecr.aws/whitecircle/halo:hopper-1.3.1`, mounted at `/workspace`):
+
+    MODEL=Arotte2/inkling2-mini-rlm-contracts SEED=17 bash recipes/rlm/eval_local.sh
+    MODEL=thinkingmachines/Inkling-2-Mini     SEED=17 bash recipes/rlm/eval_local.sh
+
+It needs internet access but no tokens, once the model and the evalsets repo are public. It installs vLLM 0.35.0 in its own venv, because the Halo trainer image has no vLLM, and the evaluation's requirements in a second venv, both under `~/.cache/rlm-eval`. It downloads the test and fresh splits from `Arotte2/inkling2-mini-rlm-contracts-evalsets` and checks them against the recorded sha256. It then downloads the model, serves it with the same vLLM flags as the final eval, and runs the same driver (`evals/final/final_driver.py`) at the 8k-window settings with the given seed. Finally it prints the summary that `score_local.py` computes: the overall mean, each task, each size bin, the Find risks (C3) headline and false flags, the Compare documents (C6) false accusations and the FINAL rate. On the seed-17 traces, `score_local.py` gives the same numbers as `evals/final/score_final.py`.
+
+- `SEED`: we ran 17, 18 and 19.
+- `SPLITS`: defaults to `test fresh`, which is 1,400 questions. `dev` is also available.
+- `LIMIT`: runs a sample of N questions per split.
+- `OUT`: the result folder. It defaults to `recipes/rlm/runs/<model>-s<SEED>`.
+
+One H100 takes about 30 minutes per model and seed: about 8 minutes of setup on the first run, then about 20 minutes for the questions. We tested the script once in the Halo image on 1x H100, with base Mini and 10 dev questions.
+
 ## Data
 
 The data in git and the data on Hugging Face:

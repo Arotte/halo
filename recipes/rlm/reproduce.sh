@@ -95,6 +95,9 @@ evals() {  # M2 vs M3 dev check at seed 18 (~$0.95), final eval of base/M2/M3 on
   python recipes/rlm/evals/final/score_final.py
   modal run recipes/rlm/evals/final/oolong-fix/modal_fix.py
   python recipes/rlm/evals/final/oolong-fix/score_fix.py
+  # Seeds 18 and 19 of the contract eval for base and M3 (~$8), then the three-seed table (evals/final/seeds/seeds.md).
+  modal run recipes/rlm/evals/final/seeds/modal_seeds.py
+  python recipes/rlm/evals/final/seeds/aggregate.py
 }
 
 case "${1:-all}" in
