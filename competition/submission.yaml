@@ -37,7 +37,7 @@ title: "Inkling 2 Mini learns to read 512k-token contract packages through an 8k
 description: >-
   Inkling 2 Mini must stay inside a 32k context to run locally, so it reads long contract packages as a recursive
   language model: the package sits in a Python console and the model reads it through tool calls with an 8k window.
-  Base Mini is poor at driving the console (28% of locked-test runs hit the turn limit). We trained it on its own
+  Base Mini is poor at driving the console (27% of locked-test runs hit the turn limit). We trained it on its own
   traces with Halo: SFT on the shortest correct base traces (one row per assistant turn, 15% UltraChat), then two
   rounds of offline GRPO on its own samples (reward = eval scorer score, minus penalties for no final answer, false
   flags on clean contracts and extra turns), folding each LoRA into the weights between rounds. Two Halo changes:
@@ -94,10 +94,10 @@ result:
     - {label: "locked test 512k (200 q), overall mean", baseline: 48.9, value: 75.1}
     - {label: "fresh 8k-128k (450 q), overall mean", baseline: 46.5, value: 72.6}
     - {label: "fresh 512k (150 q), overall mean", baseline: 49.6, value: 79.2}
-    - {label: "locked test C3 headline F1 (32k+128k)", baseline: 65.2, value: 91.2}
-    - {label: "fresh C3 headline F1 (32k+128k)", baseline: 59.6, value: 98.5}
-    - {label: "C3 false flags on clean contracts, test+fresh (count of 92, lower is better)", baseline: 0, value: 0}
-    - {label: "C6 false accusations on clean contracts, test+fresh (count of 92, lower is better)", baseline: 4, value: 9}
+    - {label: "locked test Find risks (C3) headline F1 (32k+128k)", baseline: 65.2, value: 91.2}
+    - {label: "fresh Find risks (C3) headline F1 (32k+128k)", baseline: 59.6, value: 98.5}
+    - {label: "Find risks (C3) false flags on clean contracts, test+fresh (count of 92, lower is better)", baseline: 0, value: 0}
+    - {label: "Compare documents (C6) false accusations on clean contracts, test+fresh (count of 92, lower is better)", baseline: 4, value: 9}
     - {label: "GSM8K (300)", baseline: 86.0, value: 88.7}
     - {label: "IFEval (300)", baseline: 89.7, value: 90.7}
     - {label: "MMLU-Pro (299), 8,192-token reasoning budget", baseline: 82.3, value: 83.6}
@@ -191,17 +191,18 @@ artifacts: ["recipes/rlm/evals/final/report.md", "recipes/rlm/evals/final/oolong
 agents: [{name: "Claude Code", model: "Claude Opus 5.5"}]          # coding agents used: - {name: "Claude Code", model: "..."}
 # free form: anything else the judges should know
 notes: >-
-  Model choice: on dev, M2 (after GRPO round 1) was the pick, because M3 falsely accused clean contracts on C6 in 11
+  Model choice: on dev, M2 (after GRPO round 1) was the pick, because M3 falsely accused clean contracts on Compare documents (C6) in 11
   of 54 runs over two seeds, against 0 of 54 for M2. M3 was chosen as the final model after the locked test results
-  were seen (all 1,400 questions: M2 71.3, M3 74.1; C6 false accusations M2 7/92, M3 9/92). M2 is reproducible from
+  were seen (all 1,400 questions: M2 71.3, M3 74.1; Compare documents (C6) false accusations M2 7/92, M3 9/92). M2 is reproducible from
   the same recipe (stop after round 1). The full training data is in three Hugging Face datasets: -sft, -grpo-r1
   and -grpo-r2. The locked test and fresh splits are only on Hugging Face (-evalsets), hashed in
   recipes/rlm/evals/final/data-sha256.txt. OOLONG and MMLU-Pro were rerun with an 8,192-token reasoning budget for
   every model, because the suite output limits count reasoning and left most answers empty.
+  Base MMLU-Pro (82.3) counts 2 items that were not rerun as wrong; it would be at most 82.9.
 # free form: where it does not help, what it costs, what you did not test
 limitations: >-
-  One evaluation seed per model; seed noise on dev is large (M2's C3 headline was 93.3 at seed 17 and 83.9 at seed
-  18). C6 false accusations rose in GRPO round 2. R2 (find all fees) stays below 50 F1. Neither model uses the
+  One evaluation seed per model; seed noise on dev is large (M2's Find risks (C3) headline was 93.3 at seed 17 and 83.9 at seed
+  18). Compare documents (C6) false accusations rose in GRPO round 2. Find all fees (R2) stays below 50 F1. Neither model uses the
   harness's reader call. ContractNLI fell from 80 to 76. OOLONG pairs is unusable for every model. The training and
   eval scripts run on Modal; their local-path constants must be pointed at the checkout (REPRODUCE.md).
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same

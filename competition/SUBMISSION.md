@@ -27,13 +27,15 @@ Mean task score on 1,400 held-out contract questions (locked test + fresh splits
 | Locked test 512k (200 q), overall mean | 48.9 | 75.1 |
 | Fresh 8k–128k (450 q), overall mean | 46.5 | 72.6 |
 | Fresh 512k (150 q), overall mean | 49.6 | 79.2 |
-| Locked test C3 headline F1 (32k+128k) | 65.2 | 91.2 |
-| Fresh C3 headline F1 (32k+128k) | 59.6 | 98.5 |
-| C3 false flags on clean contracts (of 92, lower is better) | 0 | 0 |
-| C6 false accusations on clean contracts (of 92, lower is better) | 4 | 9 |
+| Locked test Find risks (C3) headline F1 (32k+128k) | 65.2 | 91.2 |
+| Fresh Find risks (C3) headline F1 (32k+128k) | 59.6 | 98.5 |
+| Find risks (C3) false flags on clean contracts (of 92, lower is better) | 0 | 0 |
+| Compare documents (C6) false accusations on clean contracts (of 92, lower is better) | 4 | 9 |
 | GSM8K / IFEval | 86.0 / 89.7 | 88.7 / 90.7 |
-| MMLU-Pro / OOLONG coarse (8,192-token reasoning budget) | 82.3 / 52.5 | 83.6 / 53.8 |
+| MMLU-Pro / OOLONG coarse (8,192-token reasoning budget) | 82.3\* / 52.5 | 83.6 / 53.8 |
 | ContractNLI / CUAD / S-NIAH | 80.0 / 25.2 / 98.0 | 76.0 / 26.4 / 98.0 |
+
+\*Two base MMLU-Pro items were not rerun and count as wrong, so base would be at most 82.9.
 
 ## How to reproduce
 
@@ -57,8 +59,8 @@ This runs the evaluation on 1x H100 through Modal, in about 135 minutes. The who
 - **Evaluation:** one seed per model, and seed noise on dev is large.
 - **Model choice:** M2 (after round 1) was the dev pick. M3, the submitted model, was chosen after the locked test results were seen.
 - **Weak spots:**
-  - C6 false accusations rose in round 2.
-  - R2 (find all fees) stays below 50 F1.
+  - Compare documents (C6) false accusations rose in round 2.
+  - Find all fees (R2) stays below 50 F1.
   - ContractNLI fell.
   - OOLONG pairs is unusable for every model.
 - **Running the scripts:** they run on Modal. Their local-path constants must be pointed at the checkout.
