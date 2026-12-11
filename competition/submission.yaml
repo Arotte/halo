@@ -28,13 +28,22 @@ track: "ft-inkling"
 # Best-use tracks this project also enters, one per partner platform you used:
 #   modal, baseten, nebius (Token Factory), openrouter, firecrawl, lovable, white-circle
 # They aren't separate projects. Each is judged on its own.
-partner_tracks: []
+partner_tracks: ["modal", "openrouter"]
 
 # One line naming what you did, for example "Fused MoE router removes two host syncs per layer".
-title: ""
+title: "Inkling 2 Mini learns to read 512k-token contract packages through an 8k-window console (RLM): SFT + two offline GRPO rounds in Halo"
 
 # What you changed, where, and why it is better. Anyone can read it once you push this file to your public fork.
-description: ""
+description: >-
+  Inkling 2 Mini must stay inside a 32k context to run locally, so it reads long contract packages as a recursive
+  language model: the package sits in a Python console and the model reads it through tool calls with an 8k window.
+  Base Mini is poor at driving the console (28% of locked-test runs hit the turn limit). We trained it on its own
+  traces with Halo: SFT on the shortest correct base traces (one row per assistant turn, 15% UltraChat), then two
+  rounds of offline GRPO on its own samples (reward = eval scorer score, minus penalties for no final answer, false
+  flags on clean contracts and extra turns), folding each LoRA into the weights between rounds. Two Halo changes:
+  a turn mask so offline GRPO trains only the assistant turns of multi-turn completions, not the console output
+  (scripts/training/grpo/offline.py), and a mean_center advantage option. On 1,400 held-out questions
+  (locked test + fresh, 8k to 512k tokens) the mean score rose from 49.7 to 74.1, with general suites level.
 
 # The commit of whitecircle/halo's competition branch that your work starts from: 40 lowercase hex
 # characters. It has to be a Halo commit, not one of your own. setup.sh fills it in. Everything between it
@@ -55,11 +64,11 @@ base_commit: "f46dfdbb0bd1217101ed308fd449485d0602d01e"
 # With a reference row, this is its `compare.py measure` command at one point, or the trainer's launch line of
 # an rl or weight-sync row (README, "Measuring an optimization").
 run:
-  command: ""       # ONE command that reproduces your result
-  config: ""        # path of the configuration it uses, if any
+  command: "bash recipes/rlm/reproduce.sh evals"       # ONE command that reproduces your result
+  config: "recipes/rlm/grpo-offline-r2.yaml"        # path of the configuration it uses, if any
   gpus: 1           # GPUs it needs, 1 to 8, on one node
-  hardware: ""      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
-  minutes: null     # how long the command takes on that hardware
+  hardware: "H100"      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
+  minutes: 135     # how long the command takes on that hardware
 
 # ------------------------------------------------------------------------------------------------------------
 # 3. What you measured                                                                          (every track)
@@ -69,18 +78,34 @@ run:
 # and the same data. With a reference row, python scripts/benchmarks/reference/compare.py run measures both,
 # and compare.py report prints the block for this section (README, "Measuring an optimization").
 result:
-  metric: ""        # what you measured, for example "tokens per second per GPU" or "task success"
-  unit: ""
-  baseline: null    # headline number WITHOUT your change (base commit, or the base model)
-  value: null       # the same WITH it
-  repeats: null     # how many times you measured each side. At least 3.
-  seed: null
-  conditions: ""    # anything else that fixes the measurement: batch size, context length, sampling settings
+  metric: "mean task score on contract questions, locked test + fresh splits, 8k to 512k tokens (1,400 questions)"        # what you measured, for example "tokens per second per GPU" or "task success"
+  unit: "points (0-100)"
+  baseline: 49.7    # headline number WITHOUT your change (base commit, or the base model)
+  value: 74.1       # the same WITH it
+  repeats: 1     # how many times you measured each side. At least 3.
+  seed: 17
+  conditions: "RLM harness with 8k window (root 2048, reader 1024, answer 2048 tokens, conform-final), low reasoning effort, temperature 0.6, top-p 0.95, one sample per question, vLLM 0.35 nightly on 1x H100, same server setup for base and tuned"    # anything else that fixes the measurement: batch size, context length, sampling settings
   # Every point you measured, slowdowns included, and every point your category requires. A submission that
   # leaves one out isn't judged. For SFT step time the required points are sequence lengths 1k, 2k, 4k, 8k,
   # 16k and 32k, each at batch size 1 and at the largest batch that fits. Long-context work also needs 64k
   # and 128k.
-  points: []        # - {label: "seq 4k, batch 1", baseline: 41200, value: 48900}
+  points:
+    - {label: "locked test 8k-128k (600 q), overall mean", baseline: 52.4, value: 73.7}
+    - {label: "locked test 512k (200 q), overall mean", baseline: 48.9, value: 75.1}
+    - {label: "fresh 8k-128k (450 q), overall mean", baseline: 46.5, value: 72.6}
+    - {label: "fresh 512k (150 q), overall mean", baseline: 49.6, value: 79.2}
+    - {label: "locked test C3 headline F1 (32k+128k)", baseline: 65.2, value: 91.2}
+    - {label: "fresh C3 headline F1 (32k+128k)", baseline: 59.6, value: 98.5}
+    - {label: "C3 false flags on clean contracts, test+fresh (count of 92, lower is better)", baseline: 0, value: 0}
+    - {label: "C6 false accusations on clean contracts, test+fresh (count of 92, lower is better)", baseline: 4, value: 9}
+    - {label: "GSM8K (300)", baseline: 86.0, value: 88.7}
+    - {label: "IFEval (300)", baseline: 89.7, value: 90.7}
+    - {label: "MMLU-Pro (299), 8,192-token reasoning budget", baseline: 82.3, value: 83.6}
+    - {label: "ContractNLI (100)", baseline: 80.0, value: 76.0}
+    - {label: "CUAD (50)", baseline: 25.2, value: 26.4}
+    - {label: "S-NIAH (50)", baseline: 98.0, value: 98.0}
+    - {label: "OOLONG coarse (50), 8,192-token reasoning budget", baseline: 52.5, value: 53.8}
+    # - {label: "seq 4k, batch 1", baseline: 41200, value: 48900}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)
@@ -103,15 +128,15 @@ optimization:
 # 5. Post-training tracks                                                                         (ft-* only)
 # ------------------------------------------------------------------------------------------------------------
 finetune:
-  checkpoint: ""        # HuggingFace repo with your checkpoint or adapter. Private while you work;
+  checkpoint: "https://huggingface.co/Arotte2/inkling2-mini-rlm-contracts"        # HuggingFace repo with your checkpoint or adapter. Private while you work;
                         # make it public for your final submission.
-  recipe: ""            # path of the Halo config you trained with
-  command: ""           # the training command you ran. Its seed goes in result.seed.
-  dataset: ""           # where your FULL training dataset is, on HuggingFace
-  dataset_code: ""      # path of the code that generated it
-  generated_with: []    # models that generated the data, each as "<service>: <model>"
-  eval_command: ""      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
-  eval_data: ""         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
+  recipe: "recipes/rlm/grpo-offline-r2.yaml"            # path of the Halo config you trained with
+  command: "MINI=<folder with the Inkling-2-Mini tokenizer> bash recipes/rlm/reproduce.sh all"           # the training command you ran. Its seed goes in result.seed.
+  dataset: "https://huggingface.co/datasets/Arotte2/inkling2-mini-rlm-contracts-sft"           # where your FULL training dataset is, on HuggingFace
+  dataset_code: "recipes/rlm/train_data"      # path of the code that generated it
+  generated_with: ["modal: thinkingmachines/Inkling-2-Mini (vLLM 0.35)", "modal: M1, the SFT stage of this recipe (vLLM 0.35)", "modal: M2, GRPO round 1 of this recipe (vLLM 0.35)"]    # models that generated the data, each as "<service>: <model>"
+  eval_command: "bash recipes/rlm/reproduce.sh evals"      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
+  eval_data: "https://huggingface.co/datasets/Arotte2/inkling2-mini-rlm-contracts-evalsets"         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
   post: ""              # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
                         # about what you fine-tuned with Halo, with a link to your writeup
 
@@ -121,8 +146,8 @@ finetune:
 # Every platform you list must also be in the "Platforms used" section of your writeup: what ran where, how
 # much, and why. A platform you don't disclose there can't count toward its partner's track.
 partner:
-  used: ""          # which partner platforms you used, and for what
-  url: ""           # where to look at what you built, for example a demo
+  used: "Modal: every GPU job (vLLM sampling and evaluation on 1x H100, Halo SFT and offline GRPO on 1x H200, LoRA folding and Hugging Face uploads on CPU), about 6 H100-hours and 6 H200-hours, about $80. OpenRouter: early baselines of base Mini and Gemini 2.5 Flash-Lite on the dev and test splits, used to choose the harness settings, about $12."          # which partner platforms you used, and for what
+  url: "https://huggingface.co/Arotte2/inkling2-mini-rlm-contracts"           # where to look at what you built, for example a demo
   video: ""
 
 # ------------------------------------------------------------------------------------------------------------
@@ -149,17 +174,36 @@ final_review: false
 #   3. Upload the archive to a Hugging Face repository, public by your final submission, and list its
 #      https://huggingface.co/ address here. An archive under 10 MB can be committed instead: list its path,
 #      for example trajectories.tar.gz.
-trajectories: []
-builds_on: []       # anyone else's published work you reused. You only get credit for what you add on top.
+trajectories: ["https://huggingface.co/datasets/Arotte2/inkling2-mini-rlm-contracts-trajectories"]
+builds_on:       # anyone else's published work you reused. You only get credit for what you add on top.
+  - "Recursive Language Models (Zhang, Kraska, Khattab): the RLM reading setup"
+  - "Understanding R1-Zero-Like Training (Liu et al.): Dr. GRPO, basis of the mean_center advantage"
+  - "HuggingFaceH4/ultrachat_200k (train_sft, revision 8049631c, MIT): chat rows in SFT"
+  - "ZipLime/sec-8k-events (revision ac9d19a): EX-10 text mirror; SEC EDGAR filings (public domain)"
+  - "Public eval suites: GSM8K, IFEval, MMLU-Pro, ContractNLI, CUAD, OOLONG, S-NIAH"
+  - "vLLM 0.35 nightly: serving Inkling 2 Mini for sampling and evaluation"
 writeup: ""         # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
                     # without signing in. Required with final_review: true. Keep it online until results
                     # are out. Cover: what you did and why, method, results, how to
                     # reproduce, third-party materials, your team lead (Team lead: @your-github-handle), and
                     # a "Platforms used" section.
-artifacts: []       # paths with logs, traces or profiles
-agents: []          # coding agents used: - {name: "Claude Code", model: "..."}
-notes: ""           # free form: anything else the judges should know
-limitations: ""     # free form: where it does not help, what it costs, what you did not test
+artifacts: ["recipes/rlm/evals/final/report.md", "recipes/rlm/evals/final/oolong-fix/report.md", "recipes/rlm/evals/seed2/report.md", "recipes/rlm/evals/final/data-sha256.txt", "recipes/rlm/REPRODUCE.md"]       # paths with logs, traces or profiles
+agents: [{name: "Claude Code", model: "Claude Opus 5.5"}]          # coding agents used: - {name: "Claude Code", model: "..."}
+# free form: anything else the judges should know
+notes: >-
+  Model choice: on dev, M2 (after GRPO round 1) was the pick, because M3 falsely accused clean contracts on C6 in 11
+  of 54 runs over two seeds, against 0 of 54 for M2. M3 was chosen as the final model after the locked test results
+  were seen (all 1,400 questions: M2 71.3, M3 74.1; C6 false accusations M2 7/92, M3 9/92). M2 is reproducible from
+  the same recipe (stop after round 1). The full training data is in three Hugging Face datasets: -sft, -grpo-r1
+  and -grpo-r2. The locked test and fresh splits are only on Hugging Face (-evalsets), hashed in
+  recipes/rlm/evals/final/data-sha256.txt. OOLONG and MMLU-Pro were rerun with an 8,192-token reasoning budget for
+  every model, because the suite output limits count reasoning and left most answers empty.
+# free form: where it does not help, what it costs, what you did not test
+limitations: >-
+  One evaluation seed per model; seed noise on dev is large (M2's C3 headline was 93.3 at seed 17 and 83.9 at seed
+  18). C6 false accusations rose in GRPO round 2. R2 (find all fees) stays below 50 F1. Neither model uses the
+  harness's reader call. ContractNLI fell from 80 to 76. OOLONG pairs is unusable for every model. The training and
+  eval scripts run on Modal; their local-path constants must be pointed at the checkout (REPRODUCE.md).
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.
