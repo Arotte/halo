@@ -1,0 +1,353 @@
+Exhibit 10.1
+
+AMENDED AND RESTATED MASTER SERVICES AGREEMENT
+
+This AMENDED AND RESTATED MASTER SERVICES AGREEMENT (this “Agreement” ), dated as of December 1, 2026 (the “A&R Effective Date” ), is by and between ARK Capital Investments LLC, a Texas limited liability company ( “ARK” ), and Eightco Holdings Inc., a Texas corporation (NASDAQ: ORBS) (the “Company” ). ARK and the Company are each referred to herein as a “Party” and together as the “Parties” . ARK Capital Markets LLC, a Texas limited liability company ( “ACM” ), joins this Agreement solely for purposes of Section 1.3(d) and Article IX, and references to ARK as a party to the Term Sheet, the Original Agreement or the Letter Agreement shall be deemed to refer to ACM.
+
+WHEREAS , pursuant to that certain Letter of Intent / Term Sheet, dated March 8, 2026, by and between ARK and the Company (the “Term Sheet” ), ARK agreed to enter into an agreement to provide certain services to the Company on the terms and conditions set forth therein;
+
+WHEREAS , ARK and the Company entered into that certain Master Services Agreement, dated as of May 19, 2026 (the “Original Effective Date” and such agreement, the “Original Agreement” ), pursuant to which the Company retained ARK to provide certain services to the Company;
+
+WHEREAS , ARK and the Company entered into that certain letter agreement, dated May 19, 2026, regarding a common stock investment commitment of not less than $25,000,000 (the “Letter Agreement” ), including the Investment Commitment (as defined in the Letter Agreement); and
+
+WHEREAS , the Parties desire to (i) amend and restate the Original Agreement in its entirety to, among other things, set forth the terms on which ARK will provide services to the Company from and after the A&R Effective Date, and (ii) terminate the Letter Agreement, in each case on the terms and subject to the conditions set forth herein.
+
+NOW, THEREFORE , for good and valuable consideration, the receipt and sufficiency of which is hereby acknowledged, and intending to be legally bound hereby, the Parties agree that the Original Agreement is hereby amended and restated in its entirety as follows:
+
+ARTICLE I
+
+APPOINTMENT AND COMPENSATION
+
+Section 1.1 – Appointment
+
+The Company hereby appoints ARK to provide the Services (as defined in Section 2.1) on a non-exclusive basis, and ARK hereby accepts such appointment.
+
+* Certain portions of this exhibit have been redacted in accordance with Item 6.01 (b)(10) of Regulations S-K. This information is not material and would likely cause competitive harm to the registrant if publicly disclosed. “[***]” indicates that information has been redacted.
+
+Section 1.2 – Relationship of the Parties
+
+Nothing in this Agreement shall be construed as creating a partnership, joint venture, agency, or employment relationship between ARK and the Company. Except as expressly provided herein, neither Party shall have any authority to contract or in any manner incur any liability or obligation for or in the name of the other Party. Each Party is and shall be solely liable for any federal, state, and local income and withholding taxes, unemployment taxes, FICA taxes, and workers’ compensation payments and premiums applicable to the services provided by such Party’s personnel pursuant to this Agreement.
+
+Section 1.3 – Compensation
+
+The Company agrees to provide ARK with the following compensation for the Services:
+
+(a) Equity Awards. As compensation for the Services to be rendered from and after the A&R Effective Date, the Company shall grant and issue to ARK, within thirty (30) days following the A&R Effective Date, the following (collectively, the “Equity Awards” ), in each case pursuant to a warrant agreement substantially in the form attached hereto as Exhibit A or a restricted stock award agreement substantially in the form attached hereto as Exhibit B, as applicable (each, an “Award Agreement” ):
+
+(i) Restricted Shares . 1,000,000 shares of restricted common stock of the Company, $0.001 par value per share ( “Common Stock” ) (the “Restricted Shares” ), which shall vest in eight (8) equal quarterly installments of 125,000 Restricted Shares each on the last day of each three (3)-month period following the A&R Effective Date, such that the Restricted Shares are fully vested on the second (2nd) anniversary of the A&R Effective Date.
+
+(ii) Warrants . One or more warrants to purchase an aggregate of 1,000,000 shares of Common Stock at an exercise price of $1.01 per share (the “ARK Warrants” and the shares of Common Stock issuable upon exercise thereof, the “Warrant Shares” ), which shall vest and become exercisable in eight (8) equal quarterly installments of 125,000 Warrant Shares each on the last day of each three (3)-month period following the A&R Effective Date, such that the ARK Warrants are fully vested and exercisable on the second (2nd) anniversary of the A&R Effective Date. The ARK Warrants shall expire at 5:00 p.m., New York City time, on the tenth (10th) anniversary of the A&R Effective Date. In lieu of payment of the aggregate exercise price in cash, ARK may elect to exercise the vested portion of the ARK Warrants, in whole or in part, on a cashless (net) basis, in which event the Company shall issue to ARK a number of shares of Common Stock equal to the net value of the portion of the ARK Warrants being exercised, determined by reference to the fair market value of the Common Stock as of the date of exercise as set forth in the applicable Award Agreement, with the exercise price satisfied by withholding a portion of the shares otherwise issuable upon such exercise. Any fractional shares shall be rounded down to the nearest whole share. The number of Warrant Shares and the exercise price shall be subject to equitable adjustment for stock splits, reverse stock splits, stock dividends, recapitalizations and similar events as set forth in the applicable Award Agreement.
+
+(iii) Continued Service; Forfeiture . Vesting of each installment of the Equity Awards is subject to this Agreement remaining in effect, and ARK not being in material breach of this Agreement, on the applicable vesting date. Except as provided in Section 3.4(a), any portion of the Equity Awards that is unvested as of the date of termination or expiration of this Agreement shall be automatically forfeited and cancelled for no consideration as of such date.
+
+Page 2
+
+(iv) Securities Law Matters . The Equity Awards are being issued in reliance on the exemption from registration provided by Section 4(a)(2) of the Securities Act of 1933, as amended (the “Securities Act” ). ARK represents and warrants that it is an “accredited investor” within the meaning of Rule 501(a) under the Securities Act and is acquiring the Equity Awards for its own account for investment and not with a view to distribution in violation of the Securities Act. The Restricted Shares and the Warrant Shares shall bear customary restrictive legends until registered for resale or eligible for resale without restriction. To the extent necessary to permit the resale of the Restricted Shares and the Warrant Shares by ARK without restriction, the Company shall use commercially reasonable efforts to file, within one hundred eighty (180) days following the A&R Effective Date (or, if later, the date on which any Stockholder Approval (as defined below) is obtained), a registration statement registering the resale of the Restricted Shares and the Warrant Shares under the Securities Act, and to cause such registration statement to become effective as promptly as reasonably practicable thereafter.
+
+(v) Exchange Compliance . Notwithstanding anything herein to the contrary, the grant and issuance of the Equity Awards are subject to compliance with the rules of The Nasdaq Stock Market LLC ( “Nasdaq” ). If stockholder approval is required under the Nasdaq rules for the grant or issuance of all or any portion of the Equity Awards ( “Stockholder Approval” ), the Company shall seek such Stockholder Approval at its next annual or special meeting of stockholders, and the portion of the Equity Awards requiring Stockholder Approval shall not be issued, vest or become exercisable unless and until such Stockholder Approval is obtained. If Stockholder Approval is not obtained at such meeting, the Company shall settle such portion of the Equity Awards in cash by paying ARK, for each installment as it vests (and, for installments vested as of such meeting, within ten (10) business days thereafter), its fair value based on the closing price of the Common Stock on Nasdaq on the applicable vesting date (less, for ARK Warrants, the exercise price).
+
+(vi) Taxes . ARK shall be solely responsible for all taxes arising from the grant, vesting, exercise or disposition of the Equity Awards, including any determination as to whether to make an election under Section 83(b) of the Internal Revenue Code of 1986, as amended.
+
+(b) Board Advisor. Brett Winton shall serve, as ARK’s designated representative, as an advisor to the Company’s Board of Directors (the “Advisor” ). ARK shall have the right to change its designated Advisor representative at any time, subject to the consent of the Company, such consent not to be unreasonably withheld, conditioned, or delayed. No separate compensation, cash or equity, shall be payable to ARK, the Advisor or any of their respective affiliates in respect of the Advisor’s services, which are included in the Services compensated under Sections 1.3(a) and 1.3(c). The Company does not expect to provide the Advisor with material non-public information. If the Company determines that providing such information is necessary for a particular assignment, the Company will notify ARK in advance and ARK will implement appropriate information barriers and trading restrictions for the relevant personnel. The Advisor shall comply with the Company’s insider trading policy and other policies applicable to advisors to the Board of Directors, as in effect from time to time and provided to ARK.
+
+Page 3
+
+(c) Strategic Advisory Fee.
+
+(i) Commencing on the A&R Effective Date, the Company shall pay ARK, in cash, a fee (the “Strategic Advisory Fee” ) for each calendar month (or portion thereof) during the Term equal to the greater of (A) one-twelfth (1/12) of one-half of one percent (0.50%) of the amount, if any, by which the Treasury NAV as of the last day of such month exceeds $400,000,000, and (B) $25,000. For any partial month during the Term, the Strategic Advisory Fee shall be prorated based on the number of days in such month during which this Agreement was in effect.
+
+(ii) For purposes of this Agreement: (A) “Treasury Assets” means the digital assets, cash, cash equivalents, marketable securities and equity investments held by the Company and its consolidated subsidiaries as treasury reserve assets, as reflected on the Company’s books and records; and (B) “Treasury NAV” means, as of any date of determination, (1) the aggregate value of the Treasury Assets, less (2) the outstanding principal amount of, and accrued interest on, any indebtedness of the Company or its subsidiaries secured by, or incurred to acquire, any Treasury Assets. For purposes of clause (B)(1), (x) digital assets and marketable securities shall be valued at fair value in accordance with U.S. generally accepted accounting principles ( “GAAP” ), consistently applied, and (y) equity investments (including private company investments) shall be valued at their carrying value as reflected in the Company’s books and records in accordance with GAAP, consistently applied, as of the most recent date for which such value has been determined.
+
+(iii) Within fifteen (15) business days following the end of each calendar month, the Company shall deliver to ARK a written statement setting forth the Treasury NAV as of the last day of such month and the Strategic Advisory Fee payable for such month, and shall pay such Strategic Advisory Fee concurrently with the delivery of such statement. Each statement shall be in the form of Exhibit C, prepared consistently with the presentation of the Company’s financial statements filed with the SEC, with such supporting detail as ARK may reasonably request. Each statement shall be final unless ARK objects in writing within fifteen (15) business days after receipt or after the Company files financial statements with the SEC that are inconsistent with such statement, in which case the Parties shall resolve the objection in good faith or, failing resolution within fifteen (15) business days, through a mutually agreed independent accounting firm whose determination shall be binding and whose fees shall be shared equally; the undisputed amount, and in any event the minimum under Section 1.3(c)(i), shall be paid when due. Any Treasury NAV determination may be updated in the Company’s next monthly statement to reflect any subsequent adjustment to the Company’s financial statements, and any resulting overpayment or underpayment shall be credited or paid, as applicable, in the next monthly payment.
+
+(iv) The Strategic Advisory Fee is compensation for the Services described in Section 2.1 and is not compensation for investment advisory, asset management or brokerage services. The Strategic Advisory Fee shall not accrue or be payable with respect to any period prior to the A&R Effective Date or following the termination or expiration of this Agreement, and no portion of the Strategic Advisory Fee shall be subject to deferral or acceleration.
+
+Page 4
+
+(d) Prior Compensation. The Equity Awards are granted in full substitution for, and in complete satisfaction of, any warrants, restricted shares or other equity-based awards granted, issued or contemplated under the Original Agreement (collectively, the “Prior Equity Awards” ). Effective as of the A&R Effective Date, (i) all Prior Equity Awards, to the extent issued, whether vested or unvested, are cancelled and forfeited in their entirety for no consideration other than the Equity Awards, and any related warrant agreement or award agreement is terminated, and (ii) to the extent not issued, the Company shall have no obligation to grant or issue any Prior Equity Awards. ARK shall promptly deliver to the Company, or authorize the Company’s transfer agent to cancel, any certificates, book-entry positions or instruments evidencing any Prior Equity Awards. ARK acknowledges and agrees that no fees, bonuses or other compensation of any kind, cash or equity, are owed by the Company to ARK or any of its affiliates under the Original Agreement or otherwise with respect to any period prior to the A&R Effective Date.
+
+(e) No Other Compensation. The compensation set forth in this Section 1.3 constitutes the sole and exclusive compensation payable to ARK and its affiliates for the Services and any other services provided under this Agreement. No element of ARK’s compensation under this Agreement is or has been conditioned upon, measured by or earned in respect of any capital raise, investment, securities placement or investor introduction by ARK or any of its affiliates, and ARK shall not be entitled to any transaction-based compensation in connection with any offering or sale of securities by the Company.
+
+ARTICLE II
+
+DUTIES AND RESPONSIBILITIES
+
+Section 2.1 – Services
+
+ARK shall provide the following services (collectively, the “Services” ) to the Company:
+
+(a) Strategic Advisory Services. ARK shall serve as a strategic advisor to the Company, on a non-exclusive basis, providing guidance on business origination, capital markets strategy, corporate development, and long-term value creation, including guidance in anticipation of any liquidity event or future capital markets transaction.
+
+(b) Access to Team, Resources, Network, and Brand. In furtherance of the strategic objectives described above, ARK shall provide reasonable access to relevant members of its internal team and internal resources, and, where appropriate and subject to availability, access to executives of ARK and their respective networks, in each case as may be reasonably necessary to support business origination, strategic development, capital markets strategy, strategic positioning, and related initiatives contemplated under this Agreement. Any such access shall be subject to ARK’s internal policies, compliance requirements, and scheduling constraints.
+
+(c) Strategic Positioning and Market Narrative. ARK shall support the development of strategic positioning, investor-facing frameworks, and market narrative intended to support the Company’s capitalization, liquidity, and long-term value creation, including publication of research, public commentary, and institutional engagement.
+
+(d) Public Engagement. ARK shall support public engagement concerning the Company and its products, services and investor relations, including but not limited to media appearances, social media posts, public statements and quotes for Company press and media materials.
+
+(e) Additional Services. Such other consulting and business advisory services as may be agreed upon in writing between the Parties from time to time.
+
+Page 5
+
+(f) Regulatory Compliance. Notwithstanding the foregoing, the Parties agree that the Services will be provided only to the extent consistent with applicable law, including any registration and licensing requirements. To the extent any Services would constitute broker-dealer activity under the Securities Exchange Act of 1934, as amended (the “Exchange Act” ), such activities shall be performed exclusively by and through an entity that is a registered broker-dealer, subject to all applicable regulatory approvals, oversight, and internal compliance policies, and pursuant to a separate written agreement between the Company and such broker-dealer.
+
+(g) Scope. The frequency and level of the Services shall be determined by ARK, with engagement no less than quarterly. Any research or public statements under Sections 2.1(c) and 2.1(d) shall be at ARK’s discretion and subject to ARK’s compliance policies.
+
+Section 2.2 – No Investment Advisory or Asset Management Services
+
+ARK shall have no role in managing, or providing investment advice with respect to, the Company’s Treasury Assets or balance sheet, and shall have no authority, discretion or responsibility with respect to the management, investment or custody of the Treasury Assets. The Services do not include investment advisory, asset management or treasury management services, and no investment management agreement shall be entered into between the Company and ARK or any of its affiliates in connection with this Agreement.
+
+ARTICLE III
+
+TERM AND TERMINATION
+
+Section 3.1 – Term
+
+(a) Unless earlier terminated pursuant to this Section 3.1, this Agreement shall continue in full force and effect for a term commencing on the A&R Effective Date and ending on the second (2nd) anniversary of the A&R Effective Date (the “Term” ). This Agreement shall not renew automatically. The Term may be extended only by a written agreement signed by both the Company and ARK.
+
+(b) Notwithstanding the foregoing, this Agreement shall terminate upon: (i) delivery by either Party of written notice of termination for material breach by the other Party, which breach is not able to be cured or otherwise remains uncured ninety (90) calendar days following delivery of written notice of such breach; or (ii) mutual written agreement of the Parties.
+
+(c) Neither Party shall have the right to terminate this Agreement for convenience during the Term. For the avoidance of doubt, the failure to achieve any particular financial result or investment return shall not constitute grounds for termination by either Party.
+
+Section 3.2 – Effect of Termination
+
+Upon termination or expiration of this Agreement, all rights and obligations of the Parties shall cease; provided, however, that: (a) any vested Equity Awards, and any accrued and unpaid compensation under Section 1.3, shall survive such termination or expiration; and (b) Section 1.3(d), Section 3.3, and Articles IV through X shall survive such termination or expiration.
+
+Page 6
+
+Section 3.3 – Survival of Economic Rights
+
+Termination or expiration of this Agreement shall not result in the forfeiture of any Equity Awards that are vested as of the date of such termination or expiration, which shall survive in accordance with their terms and the applicable Award Agreement, or of any Strategic Advisory Fee accrued and unpaid as of such date.
+
+Section 3.4 – Change of Control
+
+(a) Upon the occurrence of a Change of Control (as defined below) while this Agreement is in effect, all unvested Equity Awards shall immediately and automatically vest in full as of the date of the closing of such Change of Control transaction (the “CoC Closing Date”).
+
+(b) For purposes of this Agreement, “Change of Control” shall mean: (A) any merger, consolidation, or business combination in which the Company’s stockholders immediately prior to such transaction hold less than fifty percent (50%) of the voting power of the surviving or resulting entity; (B) the sale, lease, exchange, or other transfer of all or substantially all of the Company’s assets; (C) any transaction or series of related transactions resulting in any person or group (as such terms are used in Section 13(d) of the Exchange Act) becoming the beneficial owner of more than fifty percent (50%) of the Company’s outstanding voting securities; or (D) any liquidation, dissolution, or winding up of the Company.
+
+(c) In the event of a Change of Control (other than a Change of Control described in clause (D) of Section 3.4(b)), the Company (or its successor) shall cause the surviving or acquiring entity to assume the obligations of the Company under this Agreement and the Award Agreements, to the extent such obligations are then outstanding.
+
+Section 3.5 – Board Advisor
+
+The Company shall not remove or take any action to cause the removal of ARK’s designated Advisor without ARK’s prior written consent, except (a) in the event of the commission of a felony or other criminal act rising to the level of theft, fraud, embezzlement, or similar conduct by such Advisor, or (b) upon written notice to ARK if the Advisor materially breaches the confidentiality obligations of this Agreement or any applicable Company policy regarding insider trading or the handling of material non-public information. The Advisor’s service as an advisor to the Company’s Board of Directors shall automatically terminate, without any further action by the Company or ARK, upon the termination or expiration of this Agreement.
+
+ARTICLE IV
+
+NATURE OF AGREEMENT
+
+Section 4.1 – Nature of Agreement
+
+(a) During the Term, the Company, on behalf of itself and its subsidiaries, agrees that ARK shall be the Company’s non-exclusive provider of the types of services comprising the Services. Nothing contained herein shall restrict ARK or any of its affiliates, including investment funds and other entities managed by or otherwise affiliated with ARK ( “Affiliated Entities” ), or any of its or their respective equityholders, managers, directors, officers, employees, representatives, or agents (collectively, the “ARK Parties” ) from engaging in any other business or devoting time and attention to any other business, including rendering services of any kind to any other entity, firm, individual, or association. Nothing in this Agreement shall be interpreted to provide that ARK shall be the exclusive financial, management, strategic planning, and/or business operations advisor to the Company.
+
+Page 7
+
+(b) Each of the ARK Parties: (i) shall have the right to, and shall have no duty (contractual or otherwise) not to, directly or indirectly engage in the same or similar business activities or lines of business as the Company or do business with any supplier, vendor, client, or customer of the Company; (ii) shall not have any liability to the Company for breach of any duty by reason of any of the activities set forth in the preceding clause (i); (iii) shall not have any duty (contractual or otherwise) to communicate or present any corporate or business opportunity to the Company except as otherwise provided in the provision of the Services; and (iv) shall not have any liability to the Company for breach of any duty by reason of the fact that any member of the ARK Parties directly or indirectly pursues or acquires such opportunity for itself or directs such opportunity to another person.
+
+(c) The Company, on behalf of itself and its affiliates, hereby renounces and waives any right to require the ARK Parties to act in a manner inconsistent with the provisions of this Section 4.1. Notwithstanding the foregoing, the ARK Parties’ rights to engage in competing business activities are conditioned upon ARK’s compliance with Articles V and VI of this Agreement. ARK agrees to implement and maintain standard, commercially reasonable information barriers to ensure that the Company’s non-public information is not accessible to or shared with any ARK personnel who are actively advising direct competitors of the Company. Further, the Company acknowledges and agrees that ARK may possess material non-public information about third parties, and agrees that ARK is excluded from any duty to disclose that information to the Company or to provide advice to the Company based on such information.
+
+ARTICLE V
+
+CONFIDENTIALITY
+
+Section 5.1 – Confidentiality
+
+(a) The content of this Agreement and any discussions, correspondence, or documentation heretofore or hereafter occurring pertaining to proposed transactions between ARK and the Company will be held by ARK and the Company in strict confidence and will not be disclosed to nor discussed with any person other than ARK’s or the Company’s respective agents, employees, management, board of directors, affiliates, and respective agents and advisors, without the prior written consent of the other Party. Notwithstanding the foregoing, ARK and the Company (1) shall comply with applicable disclosure requirements, including, for example, ownership disclosure in connection with any offering or any filings required under the Securities Act or the Exchange Act, including any filings with the U.S. Securities and Exchange Commission, and the Company may disclose this Agreement and its terms, and file this Agreement as an exhibit, to the extent the Company determines in good faith that such disclosure or filing is required under the Securities Act, the Exchange Act or the Nasdaq rules, and (2) shall be permitted, in each Party’s reasonable judgment, to disclose their relationship in connection with any publication of research reports or statements concerning the Company made by ARK or any of its affiliates. In addition, ARK may, in its discretion, disclose its participation in any non-confidential transaction, including the placement of announcements in financial and other newspapers and periodicals describing its services.
+
+Page 8
+
+(b) Except as required by law or regulation, or pursuant to order of a court of competent jurisdiction, no analysis, information, or advice, whether communicated in written, electronic, oral, or other form, provided by ARK or its affiliates in connection with the Services (the “ARK Information” ) shall be disclosed by the Company, in whole or in part, to any third party or circulated or referred to publicly, without the prior written consent of ARK. Notwithstanding anything herein to the contrary, the fact of ARK’s services and the advice of ARK may be disclosed by the Company to its affiliates and its directors, officers, accountants, financial and legal advisors, and employees (the “Company Representatives” ) to the extent required in connection with ARK’s provision of the Services.
+
+(c) Each Party acknowledges and agrees that irreparable damage may occur to the other in the event any of the provisions of this Article V were not performed in accordance with their specific terms or were otherwise breached and monetary damages may not be a sufficient remedy for any such non-performance or breach. Accordingly, each Party shall be entitled to seek specific performance of the terms of this Article V, including, without limitation, an injunction or injunctions to prevent breaches of the provisions of this Article V in any court of competent jurisdiction located in New York, New York, in addition to any other remedy to which such Party may be entitled at law or in equity.
+
+ARTICLE VI
+
+INFORMATION PROVIDED TO ARK
+
+Section 6.1 – Information Provided to ARK
+
+(a) The Company, at its sole discretion, will furnish ARK with certain information concerning the Company (collectively, the “Information” ) as ARK reasonably requests in connection with this Agreement and, where appropriate and subject to availability, will provide ARK with reasonable access to the Company’s officers, directors, employees, accountants, counsel, and other representatives. To the best of the Company’s knowledge, the Information will be true and correct in all material respects.
+
+(b) In performing the Services, ARK shall be entitled to use and rely upon the Information as well as publicly available information without independent verification. ARK shall not bear responsibility for the accuracy or completeness of the Information furnished by the Company and shall not be liable for any claims or losses resulting from any inaccuracy or lack of completeness of such information. The Company shall be solely responsible for the information in any prospectus, registration statement, or other materials provided to investors in connection with any offering of securities, except as otherwise provided in any agreement between ARK and the Company.
+
+Page 9
+
+ARTICLE VII
+
+EXCULPATION AND INDEMNIFICATION
+
+Section 7.1 – Exculpation
+
+(a) None of the ARK Parties shall have any liability to the Company or its affiliates, equity holders, managers, directors, officers, employees, representatives, or agents for any losses, fees, damages, liabilities, costs, expenses, or equitable relief arising out of or relating to this Agreement, the transactions contemplated hereby, or the Services to be rendered hereunder, except to the extent that it is determined by an arbitrator, adjudicator, or court of competent jurisdiction that such losses resulted from the fraud, bad faith, gross negligence, or willful misconduct of one or more of the ARK Parties. In no event shall any of the ARK Parties be liable: (i) for incidental, indirect, special, consequential, or punitive damages, including lost profits or savings, whether or not foreseeable; or (ii) in the aggregate for any liability in excess of the aggregate amount of fees and compensation paid to ARK hereunder.
+
+(b) Neither the Company nor any Company Representative shall have any liability to ARK or the ARK Parties, or their respective affiliates, equity holders, managers, directors, officers, employees, representatives, or agents for any losses, fees, damages, liabilities, costs, expenses, or equitable relief arising out of or relating to this Agreement, the transactions contemplated hereby, or the Services to be rendered hereunder, except to the extent that it is determined by an arbitrator, adjudicator, or court of competent jurisdiction that such losses resulted from the fraud, gross negligence, or willful misconduct of the Company. In no event shall the Company or any Company Representative be liable: (i) for incidental, indirect, special, consequential, or punitive damages, including lost profits or savings, whether or not foreseeable; or (ii) in the aggregate for any liability in excess of the aggregate amount of fees payable under this Agreement.
+
+Section 7.2 – Indemnification
+
+(a) In the event that either Party, or any of its respective current or former directors, officers, partners, managers, agents, representatives, or employees, or those of any of its affiliates, or any other person controlling such Party or any of its affiliates (collectively, “Indemnified Persons” ) becomes involved in any capacity in any actual or threatened action, claim, suit, investigation, or proceeding against the other Party (an “Action” ) arising out of, related to, or in connection with this Agreement or any matter referred to herein, the other Party (the “Indemnifying Party” ) will reimburse such Indemnified Person for the reasonable out-of-pocket costs and expenses actually incurred in connection with such Action (including the reasonable fees and disbursements of one (1) legal counsel for all Indemnified Persons) of investigating, preparing for, and responding to such Action, as they are incurred; provided that such Indemnified Person agrees in writing to promptly refund such reimbursed expenses to the Indemnifying Party if it is ultimately determined that such Indemnified Person is not entitled to indemnification under this Agreement.
+
+(b) Each Party, on its own behalf and in the event that it is the Indemnifying Party, agrees to indemnify and hold harmless any Indemnified Person from and against any losses, claims, damages, or liabilities (collectively, “Losses” ): (A) related to or arising out of (i) the Indemnifying Party’s actions or failures to act (including oral or written statements or omissions made) or information provided by or on behalf of the Indemnifying Party or its agents, except to the extent such statement, omission, or information is based upon and made in conformity with information furnished in writing to the Indemnifying Party expressly for use therein, or (ii) actions or failures to act by an Indemnified Person with the Indemnifying Party’s written consent or in reasonable reliance on written information furnished by or on behalf of the Indemnifying Party; or (B) otherwise arising out of, related to, or in connection with this Agreement or the Indemnifying Party’s performance hereof. Notwithstanding anything to the contrary herein, neither Party shall have any obligation to reimburse, indemnify, exculpate, or hold harmless any Indemnified Person for any Losses determined by a court of competent jurisdiction to have arisen from the fraud or willful misconduct of such Indemnified Person.
+
+Page 10
+
+(c) Promptly after receipt by an Indemnified Person of notice of the commencement of any Action, such Indemnified Person shall notify the Indemnifying Party in writing. The Indemnifying Party shall have the right, upon written notice to the Indemnified Person, to assume the defense of any Action for which indemnification is sought with counsel reasonably satisfactory to the Indemnified Person.
+
+(d) The Indemnifying Party will not, without the other Party’s prior written consent (not to be unreasonably withheld), settle, compromise, or consent to the entry of any judgment in any Action in respect of which indemnification is or may be sought hereunder unless such settlement includes a release of each Indemnified Person from any Losses arising out of such Action.
+
+ARTICLE VIII
+
+TRANSFER RIGHTS
+
+Section 8.1 – Transfer Rights
+
+ARK may, without the prior consent of the Company, transfer ownership of any Equity Awards, or any shares of Common Stock issued in respect thereof, to an affiliate of ARK, including an entity that has beneficial owners other than ARK; provided that (a) such transfer complies with the Securities Act and other applicable securities laws, (b) ARK provides the Company with prior written notice of such transfer, and (c) the transferee agrees in writing to be bound by the terms of the applicable Award Agreement.
+
+ARTICLE IX
+
+AMENDMENT AND RESTATEMENT; TERMINATION OF LETTER AGREEMENT
+
+Section 9.1 – Amendment and Restatement
+
+Effective as of the A&R Effective Date, this Agreement amends, restates and supersedes the Original Agreement in its entirety, and the Original Agreement shall be of no further force or effect. From and after the A&R Effective Date, the rights and obligations of the Parties shall be governed solely by this Agreement, and any rights or obligations of the Parties arising under or in connection with the Original Agreement are waived and released as set forth in Section 9.4.
+
+Section 9.2 – Termination of Letter Agreement
+
+Effective as of the A&R Effective Date, the Letter Agreement is terminated in its entirety by mutual written agreement of the Parties and shall be of no further force or effect, and the Investment Commitment is extinguished. Neither Party, nor any Purchasing Party (as defined in the Letter Agreement), shall have any further right, obligation or liability under the Letter Agreement, whether arising before, on or after the A&R Effective Date.
+
+Section 9.3 – Mutual Release
+
+Each Party, on behalf of itself and its affiliates, successors and assigns, hereby irrevocably and unconditionally releases and forever discharges the other Party and its affiliates, and their respective equityholders, managers, directors, officers, employees and agents, from any and all claims, demands, liabilities and causes of action of any kind, whether known or unknown, arising out of or relating to the Letter Agreement or the Investment Commitment, including any purchase, or failure to purchase, shares of Common Stock thereunder.
+
+Page 11
+
+Section 9.4 – Mutual Waiver and Release of Claims Under the Original Agreement
+
+Effective as of the A&R Effective Date, each Party, on behalf of itself and its affiliates, successors and assigns (collectively, the “Releasing Parties” ), hereby fully, irrevocably and unconditionally waives, releases and forever discharges the other Party and its affiliates, and their respective current and former equityholders, managers, directors, officers, employees, agents and representatives (collectively, the “Released Parties” ), from any and all claims, demands, obligations, liabilities, damages, losses, costs, expenses (including attorneys’ fees), actions and causes of action of any kind or nature whatsoever, whether known or unknown, suspected or unsuspected, fixed or contingent, at law or in equity (collectively, “Claims” ), that any Releasing Party ever had, now has or may hereafter have against any Released Party arising out of, relating to or in connection with (a) the Original Agreement or any of the terms thereof, (b) the other Party’s performance or non-performance under or pursuant to the Original Agreement during the period from the Original Effective Date through the A&R Effective Date, or (c) any other act, omission, matter or event occurring prior to the A&R Effective Date that relates to the Original Agreement or the transactions contemplated thereby, including any compensation contemplated thereby. Each Party acknowledges that it may hereafter discover facts different from or in addition to those it now knows or believes to be true with respect to the Claims released hereby, and agrees that this waiver and release shall be and remain effective in all respects notwithstanding any such different or additional facts. Each Party represents that it has not assigned or transferred any Claim released hereby. Nothing in this Section 9.4 shall waive, release or otherwise limit any right or obligation of either Party arising under this Agreement or any Award Agreement.
+
+Section 9.5 – Representations
+
+Each Party represents and warrants to the other that (a) it is duly organized, validly existing and in good standing under the laws of its jurisdiction of organization, (b) it has full power and authority to execute, deliver and perform this Agreement, (c) the execution, delivery and performance of this Agreement have been duly authorized by all necessary corporate or limited liability company action, as applicable, and (d) this Agreement constitutes its legal, valid and binding obligation, enforceable against it in accordance with its terms, subject to applicable bankruptcy, insolvency and similar laws affecting creditors’ rights generally and to general principles of equity.
+
+ARTICLE X
+
+MISCELLANEOUS
+
+Section 10.1 – Entire Agreement
+
+This Agreement (including the Exhibits hereto) and the Award Agreements constitute the entire understanding of the Parties with respect to the subject matter hereof and supersede all prior agreements and understandings with respect thereto, including the Term Sheet, the Original Agreement and the Letter Agreement. For the avoidance of doubt, each of the Investment Commitment Letter dated March 11, 2026 and the Letter Agreement between the Parties has been terminated and is of no further force or effect.
+
+Page 12
+
+Section 10.2 – Governing Law
+
+This Agreement, and any claim, controversy, or dispute arising under or related to this Agreement, shall be governed by and construed in accordance with the laws of the State of New York, without regard to conflicts-of-law principles. Each of the Company and ARK irrevocably and unconditionally submits to the exclusive jurisdiction and venue of any State or Federal court sitting in New York City over any action, suit, or proceeding arising out of or relating to this Agreement. ARK and the Company each waive any right to trial by jury in any action, claim, suit, or proceeding arising hereunder.
+
+Section 10.3 – Assignment; Third-Party Rights
+
+This Agreement and all of the provisions hereof shall be binding upon and inure to the benefit of the Parties and their respective successors and permitted assigns, but neither this Agreement nor any of the rights, interests, or obligations hereunder shall be assigned by any Party without the prior written consent of the other Party, except as provided in Article VIII. The ARK Parties shall be third-party beneficiaries of Article VII, but otherwise this Agreement is for the sole benefit of the Parties and their successors and permitted assigns.
+
+Section 10.4 – Amendment and Modification; Waiver
+
+This Agreement may be amended, modified, or supplemented only by an agreement in writing signed by the Company and ARK. No provision of this Agreement may be waived unless in writing executed by the Party against whom such waiver is sought.
+
+Section 10.5 – Further Assurances
+
+At any time or from time to time after the A&R Effective Date, each Party shall cooperate in good faith with the other Party and, at the reasonable request of a Party, execute and deliver any further instruments or documents, including the Award Agreements, and take all such further action as the requesting Party may reasonably deem necessary to evidence or effectuate the transactions contemplated hereby.
+
+Section 10.6 – Severability
+
+If any provision contained in this Agreement shall for any reason be held invalid, illegal, or unenforceable in any respect, such invalidity, illegality, or unenforceability shall not affect any other provision of this Agreement, and this Agreement shall be construed as if such invalid, illegal, or unenforceable provision had never been contained herein.
+
+Section 10.7 – Construction
+
+Each Party acknowledges that such Party and its attorneys have been given an equal opportunity to negotiate the terms and conditions of this Agreement and that any rule of construction to the effect that ambiguities are to be resolved against the drafting party shall not be applicable to the construction or interpretation of this Agreement.
+
+Section 10.8 – Expenses
+
+Except as otherwise expressly provided herein, each Party shall bear its own costs and expenses, including legal fees, incurred in connection with the negotiation, preparation and execution of this Agreement.
+
+Page 13
+
+Section 10.9 – Counterparts; Electronic Delivery
+
+This Agreement may be executed in multiple counterparts, each of which shall be deemed an original, but all of which together shall constitute one and the same instrument. Signatures delivered by electronic means (including PDF or any electronic signature complying with the U.S. federal ESIGN Act of 2000) shall be treated as original signatures with full binding legal effect.
+
+Section 10.10 – Notices
+
+All notices, consents, waivers, and other communications hereunder shall be in writing and shall be: (i) delivered by hand, (ii) sent by email, or (iii) sent by a nationally recognized overnight delivery service, charges prepaid, to the address set forth below (or to such other address as a Party may designate by notice given in accordance with this Section 10.10):
+
+If to the Company:
+
+Eightco Holdings Inc.
+
+101 Larry Holmes Drive, Suite 313
+
+Easton, PA 18042
+
+Attn: Kevin O’Donnell, Chief Executive Officer
+
+Email: [***]
+
+with a copy (which shall not constitute notice) to:
+
+Winston Taylor LLP
+
+800 Capitol St., Suite 2400
+
+Houston, TX 77002
+
+Attn: Michael Blankenship; Jordan Saddoris
+
+Email: [***]
+
+If to ARK:
+
+ARK Capital Investments LLC
+
+200 Central Avenue
+
+St. Petersburg, FL 33701
+
+Attn: Paul Wilson, Forest Wolfe
+
+Email: [***]
+
+with a copy (which shall not constitute notice) to:
+
+Proskauer Rose LLP
+
+Eleven Times Square
+
+New York, NY 10036
+
+Attn: Boris Dolgonos
+
+Email: [***]
+
+[Remainder of page intentionally left blank. Signature page follows.]
+
+Page 14
+
+IN WITNESS WHEREOF , ARK and the Company have duly executed this Amended and Restated Master Services Agreement as of the A&R Effective Date.
+
+EIGHTCO HOLDINGS INC. By: | /s/ Kevin O’Donnell Name: | Kevin O’Donnell Title: | Chief Executive Officer ARK CAPITAL INVESTMENTS LLC By: | /s/ Paul Wilson Name: | Paul Wilson Title: | Chief Financial Officer and Chief Strategy Officer ARK CAPITAL MARKETS LLC, solely for purposes of Section 1.3(d) and Article IX By: | /s/ Paul Wilson Name: | Paul Wilson Title: | Chief Financial Officer and Chief Strategy Officer
+
+[Signature Page to Amended and Restated Master Services Agreement]
+
+Page 15
+
+EXHIBIT A
+
+[Form of Warrant Agreement]
+
+Page 16
+
+EXHIBIT B
+
+[Form of Restricted Stock Award Agreement]
+
+Page 17
+
+EXHIBIT C
+
+[Form of Monthly Treasury NAV Statement]
+
+Page 18

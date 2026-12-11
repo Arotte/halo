@@ -1,0 +1,4 @@
+tokenizers==0.22.2
+pyarrow>=14
+Jinja2==3.1.6
+-r scorer-requirements.txt

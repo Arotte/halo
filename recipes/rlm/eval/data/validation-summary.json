@@ -1,0 +1,38 @@
+{
+  "independent_gold_rescore": {
+    "dev": 400,
+    "test": 800,
+    "fresh": 600,
+    "all_full_score": true
+  },
+  "new_source_pool_smoke": {
+    "extra_source_exhibits": 24,
+    "target_bins": [
+      8192,
+      32768,
+      131072,
+      524288
+    ],
+    "reused_item_ids": 0,
+    "source_pool_sha256": "a70909cdef4f25978985f3643a5776cdfffed74ee1ba9be972c875f8d0be0f6c"
+  },
+  "canary_question_form_controls": {
+    "dev": {
+      "no": 10,
+      "yes": 5,
+      "not_in_contract": 6
+    },
+    "test": {
+      "not_in_contract": 19,
+      "no": 9,
+      "yes": 15
+    },
+    "fresh": {
+      "not_in_contract": 14,
+      "yes": 9,
+      "no": 13
+    }
+  },
+  "pairwise_readability_items": 100,
+  "human_readability_items": 30
+}

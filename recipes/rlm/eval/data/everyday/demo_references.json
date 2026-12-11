@@ -1,0 +1,38 @@
+[
+  {
+    "id": "pure-gym",
+    "category": "gym_membership",
+    "title": "PureGym membership terms",
+    "source_url": "https://www.puregym.com/membership-terms-conditions/",
+    "source_sha256": "9a63b9e54e7092f68d420f423f4d5cfb548219ae1c00372c8e22fd089f59f088",
+    "retrieved_on": "2026-12-08",
+    "redistribution": "private_demo_reference_only",
+    "rights_evidence": "No public text redistribution licence established; document and evidence text excluded.",
+    "suggested_question": "Do fixed-term memberships renew automatically?",
+    "verified_answer": "no"
+  },
+  {
+    "id": "giffgaff",
+    "category": "phone_service",
+    "title": "giffgaff mobile terms",
+    "source_url": "https://www.giffgaff.com/terms?app=1",
+    "source_sha256": "66dbf2cade25be47dd6385095789b2aa49b373591cf753bef2d49579051da956",
+    "retrieved_on": "2026-12-08",
+    "redistribution": "private_demo_reference_only",
+    "rights_evidence": "No public text redistribution licence established; document and evidence text excluded.",
+    "suggested_question": "Does entering 141 before a number prevent your number being displayed on the receiving phone?",
+    "verified_answer": "yes"
+  },
+  {
+    "id": "st-helens",
+    "category": "gym_membership",
+    "title": "St Helens Go Active terms of membership",
+    "source_url": "https://goactive.sthelens.gov.uk/media/9259/Membership-T-Cs/pdf/Go_Active_Membership_T_CS.pdf",
+    "source_sha256": "ae4bf0b1ae91fd619613017a0f8c37e8b3fb594b3f525e5f05d7ab41883b158f",
+    "retrieved_on": "2026-12-08",
+    "redistribution": "private_demo_reference_only",
+    "rights_evidence": "No public text redistribution licence established; document and evidence text excluded.",
+    "suggested_question": "Can the council assign the benefit of its membership terms to someone else without serving notice?",
+    "verified_answer": "yes"
+  }
+]

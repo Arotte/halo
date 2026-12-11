@@ -1,0 +1,141 @@
+Exhibit 10.2
+
+EXECUTION VERSION
+
+EXTENSION AND SECOND AMENDMENT TO CREDIT AGREEMENT
+
+This EXTENSION AND SECOND AMENDMENT TO CREDIT AGREEMENT (this “ Agreement ”), dated as of December 7, 2026, is entered into among IDAHO POWER COMPANY , an Idaho corporation (“ Idaho Power ” or the “ Borrower ”), the Lenders party hereto, and WELLS FARGO BANK, NATIONAL ASSOCIATION , as administrative agent for the Lenders (the “ Administrative Agent ”).
+
+RECITALS
+
+Idaho Power, the Lenders and the Administrative Agent are parties to that certain Credit Agreement, dated as of December 8, 2023 (as amended by that certain Extension Agreement, dated as of December 9, 2024, and that certain Extension and First Amendment to Credit Agreement, dated as of December 8, 2025, and as further amended, supplemented or otherwise modified from time to time prior to the date hereof, the “ Credit Agreement ”). Capitalized terms used herein without definition shall have the meanings ascribed to such terms in the Credit Agreement.
+
+Idaho Power has requested a one-year extension of the Facility Termination Date pursuant to Section 2.21(a) of the Credit Agreement and each Lender executing this Agreement as a “Consenting Lender” (each, a “ Consenting Lender ”) has approved such request pursuant to Section 2.21(a) of the Credit Agreement.
+
+Idaho Power has further requested that the Aggregate Commitment be increased from $400,000,000 to $500,000,000, and each Lender executing this Agreement as an “Increasing Lender” (each, an “ Increasing Lender ”) has agreed to increase its Commitment to the amount set forth opposite its name on Schedule II attached hereto, in each case on the terms and subject to the conditions set forth herein.
+
+Idaho Power has further requested that the Lenders make certain amendments to the Credit Agreement on the terms and conditions set forth herein and each Lender executing this Agreement as an “Amending Lender” (each, an “ Amending Lender ”, and each Lender executing this Agreement as both a Consenting Lender and an Amending Lender, an “ Approving Lender ”) has approved such amendments.
+
+NOW, THEREFORE , in consideration of the foregoing and other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the parties hereto agree as follows:
+
+1. Extension . Pursuant to Section 2.21(a) of the Credit Agreement, the Borrower requested an extension of the Facility Termination Date for a period of one year from December 6, 2030 to December 5, 2031 (the “ Extension ”). As of the date hereof, Consenting Lenders holding Commitments that aggregate more than 50% of the Aggregate Commitments have agreed to extend (such agreement evidenced by their execution of this Agreement) the Facility Termination Date as to the Consenting Lenders for a period of one year from December 6, 2030 to December 5, 2031. Subject to the satisfaction of the conditions in Section 4 hereof, the Facility Termination Date as to the Consenting Lenders is hereby extended to December 5, 2031. The Facility Termination Date as to each Non-Consenting Lender remains unchanged, subject to the right of the Borrower pursuant to Section 2.21(b) of the Credit Agreement to require any Non-Consenting Lender to assign to one or more Eligible Replacement Lenders all of its rights and obligations under the Credit Agreement. The Consenting Lenders (constituting the Required Lenders) hereby waive any timing, notice or other similar requirement (other than the requirement that the Borrower obtain all required approval orders of any public utilities commission or
+
+any other regulatory body having jurisdiction over the Borrower) pursuant to Section 2.21(a) of the Credit Agreement required in connection with the Extension. The Extension as set forth in this Section 1 shall be deemed to constitute an exercise of the Borrower’s right to request an extension of the Facility Termination Date pursuant to Section 2.21(a) of the Credit Agreement and the effective date of such Extension shall be deemed to be the Extension Date.
+
+2. Increase in Commitments .
+
+a. Subject to the satisfaction of the conditions in Section 4 hereof, effective as of the Second Amendment Effective Date (as defined below), (i) the Commitment of each Increasing Lender is hereby increased to the amount set forth opposite its name on Schedule II attached hereto, and (ii) after giving effect thereto, the Aggregate Commitment shall be $500,000,000 (the increase in the Aggregate Commitment effected pursuant to this Section 2, the “Idaho Power Increase”).
+
+b. The Idaho Power Increase is being effected pursuant to Section 8.2 of the Credit Agreement and this Agreement and not pursuant to Section 2.20 of the Credit Agreement. Accordingly, the Idaho Power Increase shall not constitute a “Commitment Increase” for any purpose of the Credit Agreement and shall not reduce the amount of Commitment Increases available to the Borrower under Section 2.20 of the Credit Agreement (as amended hereby). Each of the Administrative Agent, each LC Issuer and the Swingline Lender hereby consents to the Idaho Power Increase.
+
+c. On the Second Amendment Effective Date, the Borrower shall (i) prepay the then outstanding Advances (if any) in full prior to giving effect to the Idaho Power Increase, (ii) if the Borrower shall so request, request new Advances from the Lenders in an aggregate amount at least equal to such prepayment, so that, after giving effect thereto, the Advances are held ratably by the Lenders in accordance with their respective Commitments (after giving effect to the Idaho Power Increase) and (iii) pay to the Lenders any funding indemnification amounts required by Section 3.3 of the Credit Agreement; provided that the Administrative Agent may, with the consent of the Borrower, instead make such other arrangements as it determines are necessary to cause the Advances to be held ratably as aforesaid. Effective upon the Second Amendment Effective Date, each Lender’s participation in each Facility LC and each Swingline Loan then outstanding shall be adjusted to reflect its Pro Rata Share after giving effect to the Idaho Power Increase in accordance with Sections 2.7(b) and 2.18(b) of the Credit Agreement.
+
+3. Amendments to the Credit Agreement .
+
+a. Section 1.1 of the Credit Agreement is hereby amended by adding the following definitions in the appropriate alphabetical order:
+
+“ Second Amendment ” means that certain Extension and Second Amendment to Credit Agreement, dated as of December 7, 2026, among the Borrower, the Lenders party thereto and the Administrative Agent.
+
+“ Second Amendment Effective Date ” has the meaning assigned to such term in the Second Amendment.
+
+b. Clause (ii) of the second proviso to Section 2.20(a) of the Credit Agreement is hereby amended and restated in its entirety as follows:
+
+“(ii) immediately after giving effect to any Commitment Increase, the Aggregate Commitment shall not exceed $800,000,000 and the aggregate amount of all
+
+Commitment Increases effected after the Second Amendment Effective Date shall not exceed $300,000,000;”
+
+c. Section 2.21(a) of the Credit Agreement is hereby amended by replacing the phrase “not more than two (2) times during the term of this Agreement” with the phrase “not more than two (2) times after the Second Amendment Effective Date”. From and after the Second Amendment Effective Date, the number of extensions of the Facility Termination Date that the Borrower may request shall be determined solely by reference to Section 2.21(a) of the Credit Agreement, as amended hereby, and the proviso to the last sentence of Section 1 of the Extension and First Amendment to Credit Agreement, dated as of December 8, 2025, among the Borrower, the Lenders party thereto and the Administrative Agent, shall be of no further force or effect.
+
+d. Schedule II to the Credit Agreement is hereby amended and restated in its entirety in the form of Schedule II attached hereto.
+
+4. Conditions to Effectiveness . The Extension set forth in Section 1, the Idaho Power Increase set forth in Section 2 and the amendments set forth in Section 3 shall become effective as of the date (the “ Second Amendment Effective Date ”) on which each of the following conditions precedent shall have been satisfied:
+
+a. The Administrative Agent shall have received counterparts of this Agreement duly executed by Idaho Power, the Administrative Agent, each LC Issuer, the Swingline Lender, Consenting Lenders holding Commitments that aggregate more than 50% of the Aggregate Commitments, Amending Lenders holding Commitments that aggregate more than 50% of the Aggregate Commitments, and each Increasing Lender.
+
+b. Idaho Power shall have paid the fees and reasonable expenses required to be paid on or prior to the Second Amendment Effective Date under (i) that certain fee letter, dated as of November 11, 2026, among Idaho Power, IDACORP, Inc., Wells Fargo Securities, LLC and Wells Fargo Bank, National Association, and (ii) that certain fee letter, dated as of November 11, 2026, among Idaho Power, IDACORP, Inc. and JPMorgan Chase Bank, N.A.
+
+c. The Administrative Agent shall have received a certificate (the statements contained in which shall be true) of an Authorized Officer of Idaho Power, dated as of the Second Amendment Effective Date, stating that both before and after giving effect to the Extension, the Idaho Power Increase and the amendments set forth herein (i) no Default or Unmatured Default has occurred and is continuing and (ii) all representations and warranties contained in Article 5 of the Credit Agreement and Section 5 of this Agreement are true and correct in all material respects (except to the extent any such representation and warranty is qualified by materiality or reference to Material Adverse Effect, in which case, such representation and warranty shall be true, correct and complete in all respects) on and as of the Second Amendment Effective Date, except for such representations or warranties which by their terms are made as of a specified date, which shall be true and correct as of such specified date.
+
+d. The Administrative Agent shall have received (i) a certificate of the Secretary or an Assistant Secretary of Idaho Power, dated as of the Second Amendment Effective Date, (A) attaching copies of the resolutions of the board of directors of Idaho Power approving the Idaho Power Increase, the Extension and authorizing the execution, delivery and performance of this Agreement, (B) certifying that the articles of incorporation and bylaws of Idaho Power delivered to the Administrative Agent on December 8, 2023 have not been amended or modified since such date and remain in full force and effect and (C) certifying the names and true signatures of the officers of Idaho Power authorized to sign this
+
+Agreement and (ii) a certificate of good standing of the Borrower certified by the appropriate governmental officer in its jurisdiction of incorporation.
+
+e. The Administrative Agent shall have received copies (certified to be true and complete by an Authorized Officer of the Borrower) of all approval orders (if any) of the Idaho Public Utilities Commission and any other public utilities commission or other regulatory body having jurisdiction over the Borrower required for the Borrower in connection with this Agreement and the Idaho Power Increase, and such orders shall be in full force and effect.
+
+f. The Administrative Agent shall have received a written opinion of Ashurst Perkins Coie LLP, counsel to the Borrower, and of the General Counsel of the Borrower, in each case addressed to the Administrative Agent and the Lenders and in form and substance reasonably satisfactory to the Administrative Agent.
+
+g. The Administrative Agent shall have received, at least five (5) Business Days prior to the Second Amendment Effective Date, (i) all documentation and other information reasonably requested in writing by the Administrative Agent or any Lender at least ten (10) Business Days prior to the Second Amendment Effective Date that is required to satisfy applicable “know your customer” and anti-money laundering rules and regulations, including the PATRIOT Act, and (ii) to the extent the Borrower qualifies as a “legal entity customer” under the Beneficial Ownership Regulation, a Beneficial Ownership Certification in relation to the Borrower.
+
+h. If requested by any Increasing Lender at least three (3) Business Days prior to the Second Amendment Effective Date, the Administrative Agent shall have received a Revolving Note (or an amended and restated Revolving Note) payable to the order of the requesting Lender in a principal amount equal to its Commitment after giving effect to this Agreement.
+
+5. Representations and Warranties . The Borrower hereby represents and warrants, on and as of the Second Amendment Effective Date, that (i) the representations and warranties contained in the Credit Agreement are true and correct, both immediately before and after giving effect to this Agreement (except to the extent any such representation or warranty is expressly stated to have been made as of a specific date, in which case such representation or warranty is true and correct only on and as of such specific date), (ii) this Agreement has been duly authorized, executed and delivered by the Borrower and constitutes the legal, valid and binding obligation of the Borrower enforceable against it in accordance with its terms, except as enforceability may be limited by bankruptcy, insolvency, reorganization, moratorium or other similar laws affecting creditors’ rights generally, by general equitable principles or by principles of good faith and fair dealing (regardless of whether enforcement is sought in equity or at law), (iii) all approvals of the Idaho Public Utilities Commission and any other Governmental Authority required in connection with this Agreement and the Idaho Power Increase have been obtained and are in full force and effect and (iv) no Default or Unmatured Default has occurred and is continuing on the Second Amendment Effective Date, both immediately before and immediately after giving effect to this Agreement.
+
+6. Full Force and Effect . Except as expressly modified hereby, the Credit Agreement and the Loan Documents shall continue in full force and effect in accordance with the provisions thereof on the date hereof. As used in the Credit Agreement, “hereunder,” “hereto,” “hereof,” and words of similar import shall, unless the context otherwise requires, mean the Credit Agreement after giving effect to this Agreement. Any reference to the Credit Agreement or any of the other Loan Documents herein or in any such documents shall refer to the Credit Agreement and Loan Documents as modified hereby. This Agreement is limited as specified and shall not (i) constitute or be deemed to constitute an amendment, modification or waiver of any provision of the Credit Agreement or any Loan Document except as
+
+expressly set forth herein or (ii) be construed to constitute payment of, or impair, limit, cancel or extinguish, or constitute a novation in respect of, the obligations of the Borrower evidenced by or arising under the Credit Agreement or the other Loan Documents. This Agreement shall constitute a Loan Document under the terms of the Credit Agreement.
+
+7. Severability of Provisions . Any provision in this Agreement that is held to be inoperative, unenforceable, or invalid in any jurisdiction shall, as to that jurisdiction, be inoperative, unenforceable, or invalid without affecting the remaining provisions in that jurisdiction or the operation, enforceability, or validity of that provision in any other jurisdiction.
+
+8. Successors and Assigns . The terms and provisions of this Agreement shall be binding upon and inure to the benefit of and be enforceable by the respective successors and assigns of the parties hereto.
+
+9. Expenses . The Borrower agrees on demand (i) to pay all reasonable fees and expenses of counsel to the Administrative Agent, and (ii) to reimburse the Administrative Agent for all reasonable out-of-pocket costs and expenses, in each case, in connection with the preparation, negotiation, execution and delivery of this Agreement. The provisions of Section 9.5 of the Credit Agreement are incorporated herein by reference, mutatis mutandis .
+
+10. Applicable Law . This Agreement shall be construed in accordance with and governed by the laws of the State of New York. The provisions of Article 14 of the Credit Agreement are incorporated herein by reference, mutatis mutandis .
+
+11. Construction . The headings of the various sections and subsections of this Agreement have been inserted for convenience only and shall not in any way affect the meaning or construction of any of the provisions hereof.
+
+12. Counterparts; Electronic Delivery . This Agreement may be executed in any number of counterparts, each of which shall be an original, but all of which taken together shall constitute one and the same instrument. Delivery by any party to this Agreement of its signatures hereon through facsimile or other electronic image file (including .pdf) may be relied upon as if this Agreement were physically delivered with an original hand-written signature of such party and shall be binding on such party for all purposes.
+
+[ remainder of page intentionally blank ]
+
+IN WITNESS WHEREOF , the parties hereto have caused this Agreement to be executed by their duly authorized officers as of the date first above written.
+
+IDAHO POWER COMPANY
+
+By: /s/ Brian R. Buckham Name: Brian R. Buckham Title: Executive Vice President, Chief Financial Officer, and Treasurer
+
+SIGNATURE PAGE TO EXTENSION AND SECOND AMENDMENT TO CREDIT AGREEMENT
+
+WELLS FARGO BANK, NATIONAL ASSOCIATION , as Administrative Agent, an LC Issuer, the Swingline Lender, an Amending Lender, a Consenting Lender and an Increasing Lender
+
+By: /s/ Patrick Engel Name: Patrick Engel Title: Managing Director
+
+SIGNATURE PAGE TO EXTENSION AND SECOND AMENDMENT TO CREDIT AGREEMENT
+
+JPMORGAN CHASE BANK, N.A. , as an LC Issuer, an Amending Lender, a Consenting Lender and an Increasing Lender
+
+By: /s/ Khawaja Tariq Name: Khawaja Tariq Title: Executive Director
+
+SIGNATURE PAGE TO EXTENSION AND SECOND AMENDMENT TO CREDIT AGREEMENT
+
+BANK OF AMERICA, N.A. , as an Amending Lender, a Consenting Lender and an Increasing Lender
+
+By: /s/ Candice Sanders Name: Candice Sanders Title: SVP; Credit Officer
+
+SIGNATURE PAGE TO EXTENSION AND SECOND AMENDMENT TO CREDIT AGREEMENT
+
+MIZUHO BANK, LTD , as an Amending Lender, a Consenting Lender and an Increasing Lender
+
+By: /s/ Edward Sacks Name: Edward Sacks Title: Managing Director SIGNATURE PAGE TO EXTENSION AND SECOND AMENDMENT TO CREDIT AGREEMENT
+
+MORGAN STANLEY BANK, N.A. , as an Amending Lender, a Consenting Lender and an Increasing Lender
+
+By: /s/ Michael King Name: Michael King Title: Authorized Signatory SIGNATURE PAGE TO EXTENSION AND SECOND AMENDMENT TO CREDIT AGREEMENT
+
+MUFG BANK, LTD. , as an Amending Lender, a Consenting Lender and an Increasing Lender
+
+By: /s/ Hazuki Watanabe Name: Hazuki Watanabe Title: Vice President SIGNATURE PAGE TO EXTENSION AND SECOND AMENDMENT TO CREDIT AGREEMENT
+
+U.S. BANK NATIONAL ASSOCIATION , as an Amending Lender, a Consenting Lender and an Increasing Lender
+
+By: /s/ Eugene Butera Name: Eugene Butera Title: Vice President SIGNATURE PAGE TO EXTENSION AND SECOND AMENDMENT TO CREDIT AGREEMENT
+
+SCHEDULE II
+
+COMMITMENTS
+
+Lender | Commitment Wells Fargo Bank, National Association | $81,250,000 JPMorgan Chase Bank, N.A. | $81,250,000 Bank of America, N.A. | $67,500,000 Mizuho Bank, Ltd. | $67,500,000 Morgan Stanley Bank, N.A. | $67,500,000 MUFG Bank, Ltd. | $67,500,000 U.S. Bank National Association | $67,500,000 TOTAL | $500,000,000
+
+LC COMMITMENTS
+
+Lender | LC Commitment Wells Fargo Bank, National Association | $32,000,000 JPMorgan Chase Bank, N.A. | $18,000,000 TOTAL | $50,000,000

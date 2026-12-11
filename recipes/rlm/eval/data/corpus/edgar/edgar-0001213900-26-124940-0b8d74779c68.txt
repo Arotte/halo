@@ -1,0 +1,517 @@
+Exhibit 10.6
+
+FORM OF REGISTRATION RIGHTS AGREEMENT
+
+THIS REGISTRATION RIGHTS AGREEMENT (this “ Agreement ”), dated as of [●], is made and entered into by and among FrenchFry Holdings, Inc., a Texas corporation (the “ Company ”), SPAC (as defined below), solely for purposes of Section 5.14, Fog Cutter Holdings LLC, a Delaware limited liability company (the “ Sponsor ”), the other Persons identified on the signature pages hereto under “Other Sponsor Holders” (such Persons, together with the Sponsor, the “ Sponsor Holders ”), Tavia Sponsor Pte. Ltd., a Singapore private limited company (the “ Former Sponsor ”), the members of the Former Sponsor identified on the signature pages hereto under “Other Former Sponsor Holders” (such members, together with the Former Sponsor, the “ Former Sponsor Holders ”), EarlyBirdCapital, Inc. (“ EBC ”), and each of the undersigned Sellers (as defined in the Business Combination Agreement referred to below) listed on the signature page hereto under “Seller Holders” (the “ Seller Holders ” and each such party, together with the Sponsor, the Sponsor Holders, the Former Sponsor Holders, EBC, and any Person who hereafter becomes a party to this Agreement pursuant to Section 5.2 or Section 5.11, a “ Holder ” and collectively the “ Holders ”).
+
+RECITALS
+
+WHEREAS , Tavia Acquisition Corp., a Cayman Islands exempted company (“ SPAC ”), the Former Sponsor and EBC are party to that certain Registration Rights Agreement, dated as of December 3, 2024 (the “ Original RRA ”), to which the Sponsor became a party effective October 1, 2026 pursuant to a joinder;
+
+WHEREAS , the Company is party to that certain Business Combination Agreement, dated as of [●], 2026 (as the same may be amended, restated, amended and restated, supplemented or otherwise modified from time to time, the “ Business Combination Agreement ”), by and among SPAC, the Company, FrenchFry Merger Sub I LLC, a Delaware limited liability company and a wholly owned subsidiary of the Company (“ SPAC Merger Sub ”), FrenchFry Merger Sub II LLC, a Delaware limited liability company and a wholly owned subsidiary of the Company (“ Company Merger Sub ”), and FrenchFry Acquisitions LLC, a Delaware limited liability company (the “ FrenchFry Acquisitions ”);
+
+WHEREAS , pursuant to the Purchase and Sponsor Handover Agreement, dated as of September 29, 2026, among SPAC, the Sponsor and the Former Sponsor (the “ Sponsor Handover Agreement ”), on October 1, 2026, the Sponsor acquired from the Former Sponsor, in aggregate, (i) 2,243,333 ordinary shares of SPAC and (ii) 249,107 private placement units of SPAC, each consisting of one ordinary share of SPAC and one right to receive one-tenth of one ordinary share of SPAC upon consummation of SPAC’s initial business combination, and the Former Sponsor retained 1,500,000 ordinary shares of SPAC;
+
+WHEREAS , on the day immediately preceding the Closing Date and pursuant to the Contribution Agreement (as defined in the Business Combination Agreement), (i) the holders of all of the issued and outstanding membership interests of FrenchFry AI LLC contributed such membership interests to FrenchFry Acquisitions in exchange for Class A units of FrenchFry Acquisitions, (ii) the holders of all of the issued and outstanding membership interests of Catalyst Holdings, LLC contributed such membership interests to FrenchFry Acquisitions in exchange for Class A units and Class C units of FrenchFry Acquisitions, and (iii) the Sponsor contributed the Fog Cutter Contributed Assets (as defined in the Business Combination Agreement) to FrenchFry Acquisitions in exchange for Class B units and Class C units of FrenchFry Acquisitions (collectively, the “ Reorganization ”);
+
+WHEREAS , pursuant to the Business Combination Agreement, (i) on the day immediately prior to the date hereof, SPAC merged with and into SPAC Merger Sub, with SPAC Merger Sub continuing as the surviving entity (the “ SPAC Merger ”), and (ii) on the date hereof, Company Merger Sub merged with and into FrenchFry Acquisitions, with FrenchFry Acquisitions continuing as the surviving entity (the “ Company Merger ” and, together with the SPAC Merger, the “ Mergers ”), as a result of which SPAC Merger Sub and FrenchFry Acquisitions each became a wholly owned subsidiary of the Company (the SPAC Merger and the Company Merger, together, the “ Business Combination ”);
+
+WHEREAS , at the effective time of the SPAC Merger, (x) each then issued and outstanding ordinary share of SPAC, par value $0.0001 per share (each, an “ Ordinary Share ”), including each Ordinary Share underlying a SPAC Unit or private placement unit of SPAC (“ Private Placement Unit ”), was automatically cancelled and converted, on a one-for-one basis, for one share of Class A common stock of the Company, par value $0.0001 per share, which entitles the holder thereof to one (1) vote per share (the “ Class A Common Stock ”); (y) each then issued and outstanding right of SPAC entitling the holder thereof to receive one-tenth (1/10) of one Ordinary Share upon consummation of SPAC’s initial business combination (each, a “ SPAC Right ”), including each SPAC Right underlying a SPAC Unit or Private Placement Unit, automatically converted, on a one-for-one basis, into a right of the Company entitling the holder thereof to receive one-tenth (1/10) of one share of Class A Common Stock upon consummation of the Company Merger (each, a “ Company Right ”); and (z) each then issued and outstanding public unit of SPAC (each, a “ SPAC Unit ”), each consisting of one Ordinary Share and one SPAC Right, automatically converted, on a one-for-one basis, into a unit of the Company consisting of one share of Class A Common Stock and one Company Right (each, a “ Company Unit ”);
+
+WHEREAS , at the effective time of the Company Merger, (x) each then issued and outstanding Company Right, including each Company Right issued in respect of a SPAC Right underlying a Private Placement Unit, automatically converted into one-tenth (1/10) of one share of Class A Common Stock pursuant to the Rights Agreement (as defined in the Business Combination Agreement), and (y) each then issued and outstanding Company Unit was cancelled and thereafter entitled the holder thereof to one and one-tenth (1.1) shares of Class A Common Stock, in each case with any fractional shares of Class A Common Stock rounded down to the nearest whole share, and no Company Units or Company Rights remained outstanding following the Company Merger;
+
+WHEREAS , on the date hereof, in connection with the Closing of the Business Combination, the Company issued (i) 30,000,000 shares of Class A common stock and (ii) 15,000,000 shares of Class B common stock of the Company, par value $0.0001 per share (the “ Class B Common Stock ”) to the Seller Holders, together with the Pubco Notes (as defined in the Business Combination Agreement);
+
+WHEREAS , pursuant to Section 6.7 of the Original RRA, no amendment, modification or termination of the Original RRA shall be binding upon any party thereto unless executed in writing by such party (each party to the Original RRA, including the Sponsor, an “ Original RRA Party ”); and
+
+WHEREAS , in connection with the consummation of the transactions described above, the Original RRA Parties desire to terminate the Original RRA in its entirety as set forth herein, and the Company and the Holders desire to enter into this Agreement, pursuant to which the Company shall grant the Holders certain registration rights with respect to the Registrable Securities (as defined below) on the terms and conditions set forth in this Agreement.
+
+- 2 -
+
+NOW , THEREFORE , in consideration of the representations, covenants and agreements contained herein, and certain other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the parties hereto, intending to be legally bound, hereby agree as follows:
+
+Article I
+
+DEFINITIONS
+
+1.1 Definitions. The terms defined in this Article I shall, for all purposes of this Agreement, have the respective meanings set forth below:
+
+“ Additional Holder ” shall have the meaning given in Section 5.11 .
+
+“ Additional Holder Common Stock ” shall have the meaning given in Section 5.11 .
+
+“ Adverse Disclosure ” shall mean any public disclosure of material non-public information, which disclosure, in the good faith judgment of the Chief Executive Officer or Chief Financial Officer of the Company or the Board, in each case, after consultation with counsel to the Company, (i) would be required to be made in any Registration Statement or Prospectus in order for the applicable Registration Statement or Prospectus not to contain any untrue statement of a material fact or omit to state a material fact required to be stated therein or necessary to make the statements contained therein (in the case of any prospectus and any preliminary prospectus, in the light of the circumstances under which they were made) not misleading, (ii) would not be required to be made at such time if the Registration Statement were not being filed, declared effective or used, as the case may be, and (iii) the Company has a bona fide business purpose for not making such information public.
+
+“ Agreement ” shall have the meaning given in the Preamble hereto.
+
+“ Board ” shall mean the board of directors of the Company.
+
+“ Business Combination Agreement ” shall have the meaning given in the Recitals hereto.
+
+“ Business Day ” means a day other than a Saturday, Sunday or other day on which commercial banks in New York, New York are authorized or required by Law to close.
+
+“ Closing ” shall have the meaning given in the Business Combination Agreement.
+
+“ Closing Date ” shall have the meaning given in the Business Combination Agreement.
+
+“ Commission ” shall mean the U.S. Securities and Exchange Commission.
+
+“ Common Stock ” shall mean, collectively, the Class A Common Stock and the Class B Common Stock, each as defined in the Recitals hereto.
+
+“ Company ” shall have the meaning given in the Preamble hereto and includes the Company’s successors by recapitalization, merger, consolidation, spin-off, reorganization or similar transaction.
+
+“ Competing Registration Rights ” shall have the meaning given in Section 5.8 .
+
+“ Demand Registration ” shall have the meaning given in Section 2.2.1 .
+
+“ Demand Requesting Holder ” shall have the meaning given in Section 2.2.1 .
+
+“ Demanding Holder ” shall have the meaning given in Section 2.2.3 .
+
+“ Exchange Act ” shall mean the U.S. Securities Exchange Act of 1934, as it may be amended from time to time.
+
+- 3 -
+
+“ FINRA ” shall mean the Financial Industry Regulatory Authority, Inc.
+
+“ Form S-1 Shelf ” shall have the meaning given in Section 2.1.1 .
+
+“ Form S-3 Shelf ” shall have the meaning given in Section 2.1.1 .
+
+“ Former Sponsor ” shall have the meaning given in the Preamble hereto.
+
+“ Former Sponsor Holders ” shall have the meaning given in the Preamble hereto.
+
+“ Governmental Authority ” means any federal, state, local, foreign or other governmental, quasi-governmental or administrative body, instrumentality, department or agency or any court, tribunal, administrative hearing body, arbitration panel, commission, or other similar dispute-resolving panel or body.
+
+“ Holder Information ” shall have the meaning given in Section 4.1.2 .
+
+“ Holders ” shall have the meaning given in the Preamble hereto, for so long as such Person holds any Registrable Securities.
+
+“ Joinder ” shall have the meaning given in Section 5.11 .
+
+“ Law ” shall mean any federal, state, local, municipal, foreign or other law, statute, legislation, principle of common law, ordinance, code, edict, decree, proclamation, treaty, convention, rule, regulation, directive, requirement, writ, injunction, settlement, order or consent that is or has been issued, enacted, adopted, passed, approved, promulgated, made, implemented or otherwise put into effect by or under the authority of any Governmental Authority.
+
+“ Legal Proceeding ” means any notice of noncompliance or violation, or any claim, demand, charge, action, suit, litigation, audit, settlement, complaint, stipulation, assessment or arbitration, or any request (including any request for information), inquiry, hearing, proceeding or investigation, by or before any Governmental Authority.
+
+“ Lock-Up Agreements ” means the Seller Lock-Up Agreement and the Sponsor Lock-Up Agreement, collectively.
+
+“ Lock-Up Period ” shall mean (a) with respect to the Sponsor Holders and their respective Permitted Transferees, the lock-up period specified with respect to a party in the Sponsor Lock-Up Agreement, and (b) with respect to the Seller Holders and their respective Permitted Transferees, the lock-up period specified with respect to a party in the Seller Lock-Up Agreement.
+
+“ Maximum Number of Securities ” shall have the meaning given in Section 2.2.4 .
+
+“ Minimum Takedown Threshold ” shall have the meaning given in Section 2.2.3 .
+
+“ Misstatement ” shall mean an untrue statement of a material fact or an omission to state a material fact required to be stated in a Registration Statement or Prospectus, or necessary to make the statements in a Registration Statement or Prospectus (in the case of a Prospectus, in the light of the circumstances under which they were made) not misleading.
+
+“ Original RRA ” shall have the meaning given in the Recitals hereto.
+
+- 4 -
+
+“ Original RRA Party ” shall have the meaning given in the Recitals hereto.
+
+“ Other Coordinated Offering ” shall have the meaning given in Section 2.5.1 .
+
+“ Permitted Transferees ” means Persons to whom a holder of Registrable Securities is permitted to transfer such Registrable Securities prior to the expiration of the applicable Lock-Up Period pursuant to the applicable Lock-Up Agreement.
+
+“ Person ” means an individual, corporation, partnership (including a general partnership, limited partnership or limited liability partnership), limited liability company, association, trust or other entity or organization, including a government, domestic or foreign, or political subdivision thereof, or an agency or instrumentality thereof.
+
+“ Piggyback Registration ” shall have the meaning given in Section 2.3.1 .
+
+“ Prospectus ” shall mean the prospectus included in any Registration Statement, as supplemented by any and all prospectus supplements and as amended by any and all post-effective amendments and including all material incorporated by reference in such prospectus.
+
+“ Registrable Security ” shall mean (i) any outstanding shares of Common Stock held by a Holder immediately following the Closing, including but not limited to shares of Common Stock issuable to a Holder pursuant to the Business Combination Agreement, (ii) any shares of Common Stock that may be acquired by Holders upon the exercise, conversion or redemption of any other security of the Company or other right to acquire Common Stock held by a Holder immediately following the Closing, (iii) any outstanding shares of Common Stock or any other equity security of the Company held by a Holder following the date hereof to the extent that such securities are “restricted securities” (as defined in Rule 144) or are otherwise held by an “affiliate” (as defined in Rule 144) of the Company and (iv) any other equity security of the Company issued or issuable with respect to any securities referenced in clause (i), (ii) or (iii) above by way of a stock dividend or stock split or in connection with a combination of shares, recapitalization, merger, consolidation, spin-off, reorganization or similar transaction; provided, however, that, as to any particular Registrable Security, such securities shall cease to be Registrable Securities upon the earliest to occur of the following events: (i) a Registration Statement with respect to the sale of such securities shall have become effective under the Securities Act and such securities shall have been sold, transferred, disposed of or exchanged in accordance with such Registration Statement by the applicable Holder to a Person that is not an “affiliate” (as defined in Rule 144) of the Company and new certificates for such securities not bearing (or book-entry positions not subject to) a legend restricting further transfer shall have been delivered by the Company and subsequent public distribution of such securities shall not require registration under the Securities Act; (ii) such securities shall have been otherwise transferred, new certificates for such securities not bearing (or book-entry positions not subject to) a legend restricting further transfer shall have been delivered by the Company and subsequent public distribution of such securities shall not require registration under the Securities Act; (iii) such securities shall have ceased to be outstanding; (iv) such securities may be sold without registration pursuant to Rule 144 (but with no volume or other restrictions or limitations including as to manner or timing of sale or current public information requirements); and (v) such securities have been sold to, or through, a broker, dealer or underwriter in a public distribution or other public securities transaction.
+
+“ Registration ” shall mean a registration, including any related Shelf Takedown, effected by preparing and filing a Registration Statement, Prospectus or similar document in compliance with the requirements of the Securities Act, and the applicable rules and regulations promulgated thereunder, and such registration statement becoming effective.
+
+- 5 -
+
+“ Registration Expenses ” shall mean the documented, out-of-pocket expenses of a Registration, including, without limitation, the following:
+
+(A) all registration, listing and filing fees (including fees with respect to filings required to be made with FINRA) and any national securities exchange on which the Common Stock is then listed;
+
+(B) fees and expenses of compliance with securities or blue sky laws (including reasonable fees and disbursements of counsel for the Underwriters in connection with blue sky qualifications of Registrable Securities);
+
+(C) printing, messenger, telephone and delivery expenses;
+
+(D) reasonable fees and disbursements of counsel for the Company;
+
+(E) reasonable fees and disbursements of all independent registered public accountants of the Company incurred specifically in connection with such Registration; and
+
+(F) reasonable fees and expenses of one (1) legal counsel selected by the majority in interest of the Demanding Holders in an Underwritten Offering or Other Coordinated Offering.
+
+“ Registration Statement ” shall mean any registration statement that covers Registrable Securities pursuant to the provisions of this Agreement, including any Shelf, and, in each case, including the Prospectus included in such registration statement, amendments (including post-effective amendments) and supplements to such registration statement and all exhibits to, and all material incorporated by reference in, such registration statement.
+
+“ Requesting Holders ” shall have the meaning given in Section 2.2.4 .
+
+“ Rule 144 ” shall mean Rule 144 promulgated under the Securities Act, as amended from time to time, or any similar successor rule thereto that may be promulgated by the Commission.
+
+“ Securities Act ” shall mean the U.S. Securities Act of 1933, as amended from time to time.
+
+“ Seller Holders ” shall have the meaning given in the Preamble hereto.
+
+“ Seller Lock-Up Agreement ” means the lock-up agreement, dated [●] , entered into by the Company and the Seller Holders.
+
+“ Seller Majority Holders ” shall mean the Seller Holders holding in the aggregate a majority of the Registrable Securities then held by the Seller Holders.
+
+“ Shelf ” shall mean the Form S-1 Shelf, the Form S-3 Shelf, or any Subsequent Shelf Registration, as the case may be.
+
+“ Shelf Registration ” shall mean a registration of securities pursuant to a registration statement filed with the Commission in accordance with and pursuant to Rule 415 promulgated under the Securities Act, as amended from time to time, or any similar successor rule thereto that may be promulgated by the Commission.
+
+“ Shelf Takedown ” shall mean an Underwritten Shelf Takedown or any proposed transfer or sale using a Registration Statement, including a Piggyback Registration.
+
+- 6 -
+
+“ Sponsor ” shall have the meaning given in the Preamble hereto.
+
+“ Sponsor Handover Agreement ” shall have the meaning given in the Recitals hereto.
+
+“ Sponsor Holders ” shall have the meaning given in the Preamble hereto.
+
+“ Sponsor Lock-Up Agreement ” means the lock-up agreement, dated [●], entered into by the Company, the Sponsor and the other parties thereto.
+
+“ Sponsor Majority Holders ” shall mean the Sponsor Holders holding in the aggregate a majority of the Registrable Securities then held by the Sponsor Holders.
+
+“ Subsequent Shelf Registration ” shall have the meaning given in Section 2.1.2 .
+
+“ Transfer ” shall mean the (i) sale or assignment of, offer to sell, contract or agreement to sell, hypothecation, pledge, grant of any option to purchase or otherwise dispose of or agreement to dispose of, directly or indirectly, or establishment or increase of a put equivalent position or liquidation with respect to or decrease of a call equivalent position within the meaning of Section 16 of the Exchange Act with respect to, any security, (ii) entry into any swap or other arrangement that transfers to another, in whole or in part, any of the economic consequences of ownership of any security, whether any such transaction is to be settled by delivery of such securities, in cash or otherwise, or (iii) public announcement of any intention to effect any transaction specified in clause (i) or (ii).
+
+“ Underwriter ” shall mean a securities dealer who purchases any Registrable Securities as principal in an Underwritten Offering and not as part of such dealer’s market-making activities.
+
+“ Underwritten Lock-Up Period ” shall have the meaning given in Section 2.4 .
+
+“ Underwritten Registration ” or “ Underwritten Offering ” shall mean a Registration in which securities of the Company are sold to an Underwriter in a firm commitment underwriting for distribution to the public.
+
+“ Underwritten Shelf Takedown ” shall have the meaning given in Section 2.2.3 .
+
+“ Withdrawal Notice ” shall have the meaning given in Section 2.2.5 .
+
+“ Yearly Limit ” shall have the meaning given in Section 2.2.1 .
+
+- 7 -
+
+Article II
+
+REGISTRATIONS AND OFFERINGS
+
+2.1 Shelf Registration.
+
+2.1.1 Filing . The Company shall, subject to Section 3.4, submit or file within 30 days of the Closing Date a Registration Statement for a Shelf Registration on Form S-1 (the “ Form S-1 Shelf ”) or, if the Company is eligible to use a Registration Statement on Form S-3, a Shelf Registration on Form S-3 (the “ Form S-3 Shelf ”), in each case, covering the resale of all Registrable Securities (determined as of two (2) Business Days prior to such submission or filing) on a delayed or continuous basis and shall use its commercially reasonable efforts to have such Shelf declared effective as soon as reasonably practicable after the filing thereof, but no later than the earlier of (a) the 60th calendar day following the filing date thereof if the Commission notifies the Company that it will “review” the Registration Statement and (b) the fifth (5 th ) Business Day after the date the Company is notified (orally or in writing, whichever is earlier) by the Commission that the Registration Statement will not be “reviewed” or will not be subject to further review. Such Shelf shall provide for the resale of the Registrable Securities included therein pursuant to any method or combination of methods legally available to, and requested by, any Holder named therein. Subject to Sections 2.1.3 and 3.4 , the Company shall maintain a Shelf in accordance with the terms hereof, and shall prepare and file with the Commission such amendments, including post-effective amendments, and supplements as may be necessary to keep a Shelf continuously effective, available for use to permit the Holders named therein to sell their Registrable Securities included therein and in compliance with the provisions of the Securities Act until such time as there are no longer any Registrable Securities. In the event the Company files a Form S-1 Shelf, the Company shall use its commercially reasonable efforts to convert the Form S-1 Shelf (and any Subsequent Shelf Registration) to a Form S-3 Shelf as soon as reasonably practicable after the Company is eligible to use Form S-3.
+
+2.1.2 Subsequent Shelf Registration . If any Shelf ceases to be effective under the Securities Act for any reason at any time while Registrable Securities are still outstanding, the Company shall, subject to Section 3.4 , use its commercially reasonable efforts to, as promptly as is reasonably practicable, cause such Shelf to again become effective under the Securities Act (including using its commercially reasonable efforts to obtain the prompt withdrawal of any order suspending the effectiveness of such Shelf), and shall use its commercially reasonable efforts to, as promptly as is reasonably practicable, amend such Shelf in a manner reasonably expected to result in the withdrawal of any order suspending the effectiveness of such Shelf or file an additional registration statement as a Shelf Registration (a “ Subsequent Shelf Registration ”) registering the resale of all Registrable Securities under such Shelf (determined as of two (2) Business Days prior to such filing), and pursuant to any method or combination of methods legally available to, and requested by, any Holder named therein. If a Subsequent Shelf Registration is filed, the Company shall use its commercially reasonable efforts to (i) cause such Subsequent Shelf Registration to become effective under the Securities Act as promptly as is reasonably practicable after the filing thereof (it being agreed that the Subsequent Shelf Registration shall be an automatic shelf registration statement (as defined in Rule 405 promulgated under the Securities Act) if the Company is a well-known seasoned issuer (as defined in Rule 405 promulgated under the Securities Act) at the most recent applicable eligibility determination date) and (ii) keep such Subsequent Shelf Registration continuously effective, available for use to permit the Holders named therein to sell their Registrable Securities included therein and in compliance with the provisions of the Securities Act until such time as there are no longer any Registrable Securities. Any such Subsequent Shelf Registration shall be on Form S-3 to the extent that the Company is eligible to use such form. Otherwise, such Subsequent Shelf Registration shall be on another appropriate form.
+
+2.1.3 New Registrable Securities . Subject to Section 3.4 , in the event that any Holder holds Registrable Securities that are not registered for resale on a delayed or continuous basis, the Company shall, upon the written request of such Holder, promptly use its commercially reasonable efforts to cause the resale of such Registrable Securities to be covered by either, at the Company’s option, any then-available Shelf (including by means of a post-effective amendment) or a Subsequent Shelf Registration and cause the same to become effective as soon as practicable after such filing and such Shelf or Subsequent Shelf Registration shall be subject to the terms hereof; provided, however , that the Company shall only be required to cause such Registrable Securities to be so covered twice per calendar year for each of (i) the Sponsor Holders, collectively, [(ii) the Former Sponsor Holders, collectively,] and (iii) the Seller Holders, collectively.
+
+- 8 -
+
+2.2 Demand Registration
+
+2.2.1 Request for Registration . Subject to the provisions of Section 2.2.4 and Section 3.4 and provided that the Company does not have an effective Registration Statement pursuant to Section 2.1 covering Registrable Securities, (i) the Sponsor Holders holding at least a majority-in-interest of the then-outstanding number of Registrable Securities held by Sponsor Holders, [(ii) the Former Sponsor Holders holding at least a majority-in-interest of the then-outstanding number of Registrable Securities held by Former Sponsor Holders,] or (iii) the Seller Holders holding at least a majority-in-interest of the then-outstanding number of Registrable Securities held by Seller Holders, may, after the date on which no Registrable Securities held by such Holders are subject to the Lock-Up Period, make one (1) written demand for Registration of all or part of their Registrable Securities on (a) Form S-1, or such other form of registration statement as is then available to effect a registration for resale of such Registrable Securities, covering such Registrable Securities or (b) if available, Form S-3, which in the case of either clause (a) or (b), may be a shelf registration statement filed pursuant to Rule 415 under the Securities Act, which written demand shall describe the amount and type of securities to be included in such Registration and the intended methods of distribution thereof (such registration pursuant to a written demand a “ Demand Registration ”), provided that such Holders reasonably expect to sell Registrable Securities yielding aggregate proceeds in excess of the Minimum Takedown Threshold. The Company shall, within ten (10) days following the Company’s receipt of a Demand Registration, notify, in writing, all other Holders of Registrable Securities of such demand, and each Holder of Registrable Securities who thereafter wishes to include all or a portion of such Holder’s Registrable Securities in a Registration pursuant to a Demand Registration (each such Holder that includes all or a portion of such Holder’s Registrable Securities in such Registration, a “ Demand Requesting Holder ”) shall so notify the Company, in writing, within five (5) days after the receipt by the Holder of the notice from the Company. Upon receipt by the Company of any such written notification from a Demand Requesting Holder to the Company, subject to Section 2.2.4 below, such Demand Requesting Holder shall be entitled to have their Registrable Securities included in a Registration pursuant to a Demand Registration and the Company shall file a Registration Statement, as soon thereafter as practicable, but not more than forty-five (45) days immediately after the Company’s receipt of the Demand Registration, and the Company shall use reasonable best efforts to effect the Registration of all Registrable Securities requested by the Demanding Holders and Demand Requesting Holders pursuant to such Demand Registration as soon as practicable. The Company shall not be obligated to effect more than two (2) Registrations in any 12-month period (the “ Yearly Limit ”), in each case pursuant to a Demand Registration or an Underwritten Shelf Takedown under Section 2.2.3 with respect to any or all Registrable Securities; provided , however , that a Registration shall not be counted for such purposes unless a Registration Statement that may be available at such time has become effective and all of the Registrable Securities requested by the Demanding Holders and the Demand Requesting Holders (or in the case of an Underwritten Shelf Takedown, the Demanding Holders and the Requesting Holders) to be registered on behalf of the Demanding Holders and the Demand Requesting Holders (or in the case of an Underwritten Shelf Takedown, the Demanding Holders and the Requesting Holders) in such Registration have been sold, in accordance with Section 2.1 of this Agreement.
+
+2.2.2 Effective Registration . Notwithstanding the provisions of Section 2.2.1 above or any other part of this Agreement, a Registration pursuant to a Demand Registration shall not count as a Registration unless and until (i) the Registration Statement filed with the Commission with respect to a Registration pursuant to a Demand Registration has been declared effective by the Commission and (ii) the Company has complied with all of its obligations under this Agreement with respect thereto; provided , further , that if, after such Registration Statement has been declared effective, an offering of Registrable Securities in a Registration pursuant to a Demand Registration is subsequently interfered with by any stop order or injunction of the Commission, federal or state court or any other Governmental Authority, the Registration Statement with respect to such Registration shall be deemed not to have been declared effective, unless and until, (i) such stop order or injunction is removed, rescinded or otherwise terminated, and (ii) a majority-in-interest of the Demanding Holders initiating such Demand Registration thereafter affirmatively elect to continue with such Registration and accordingly notify the Company in writing, but in no event later than five (5) days after the removal, rescission or other termination of such stop order or injunction, of such election; provided , further , that the Company shall not be obligated or required to file another Registration Statement until the Registration Statement that has been previously filed with respect to a Registration pursuant to a Demand Registration by a Demanding Holder becomes effective or is subsequently terminated.
+
+- 9 -
+
+2.2.3 Requests for Underwritten Shelf Takedowns . Subject to Section 3.4 , at any time and from time to time when an effective Shelf is on file with the Commission, any Holder (a “ Demanding Holder ”) may request to sell all or any portion of its Registrable Securities in an Underwritten Offering or other coordinated offering that is registered pursuant to the Shelf (each, an “ Underwritten Shelf Takedown ”); provided that the Company shall only be obligated to effect an Underwritten Shelf Takedown if such offering shall include Registrable Securities proposed to be sold by the Demanding Holder, either individually or together with other Demanding Holders, with a total offering price reasonably expected to exceed, in the aggregate, $25 million (the “ Minimum Takedown Threshold ”). All requests for Underwritten Shelf Takedowns shall be made by giving written notice to the Company (the “ Shelf Takedown Notice ”), which shall specify the approximate number of Registrable Securities proposed to be sold in the Underwritten Shelf Takedown. Within three (3) Business Days after receipt of any Shelf Takedown Notice, the Company shall give written notice of such requested Underwritten Shelf Takedown to all other Holders of Registrable Securities (the “ Company Shelf Takedown Notice ”) and each Holder of Registrable Securities who thereafter wishes to include all or a portion of such Holder’s Registrable Securities in a Registration pursuant to an Underwritten Shelf Takedown (each such Holder that includes all or a portion of such Holder’s Registrable Securities in such Underwritten Shelf Takedown, a “ Shelf Requesting Holder ”) shall so notify the Company of its intent to participate in such Underwritten Shelf Takedown, in writing, within two (2) Business Days after the receipt by such Holder of the Company Shelf Takedown Notice. Upon receipt by the Company of any such written notification from a Shelf Requesting Holder to the Company, subject to the provisions of Section 2.2.4 , the Company shall include in such Underwritten Shelf Takedown all Registrable Securities of such Shelf Requesting Holder. Subject to Section 2.5.4 , the Company shall have the right to select the Underwriters for such offering (which shall consist of one or more reputable nationally recognized investment banks), subject to the initial Demanding Holder’s prior approval (which approval shall not be unreasonably withheld, conditioned or delayed). Any Underwritten Shelf Takedown effected pursuant to this Section 2.2.3 shall be counted as a Registration for purposes of the limit on the number of Registrations that can be effected under Section 2.2.1. Notwithstanding anything to the contrary in this Agreement, the Company may effect any Underwritten Offering pursuant to any then-effective Registration Statement, including a Form S-3, that is then available for such offering.
+
+2.2.4 Reduction of Underwritten Offering . If the managing Underwriter or Underwriters in an Underwritten Shelf Takedown, in good faith, advises the Company, the Demanding Holders and the Holders requesting piggyback rights pursuant to this Agreement with respect to such Underwritten Shelf Takedown (the “ Requesting Holders ”) (if any) in writing that the dollar amount or number of Registrable Securities that the Demanding Holders and the Requesting Holders (if any) desire to sell, taken together with all other shares of Common Stock or other equity securities that the Company desires to sell and all other shares of Common Stock or other equity securities, if any, that have been requested to be sold in such Underwritten Offering pursuant to separate written contractual piggyback registration rights held by any other stockholders who desire to sell, exceeds the maximum dollar amount or maximum number of equity securities that can be sold in the Underwritten Offering without adversely affecting the proposed offering price, the timing, the distribution method or the probability of success of such offering (such maximum dollar amount or maximum number of such securities, as applicable, the “ Maximum Number of Securities ”), then the Company shall include in such Underwritten Offering, before including any shares of Common Stock or other equity securities proposed to be sold by the Company or by other holders of Common Stock or other equity securities, the Registrable Securities of the Demanding Holders and the Requesting Holders (if any) ( pro rata , as nearly as practicable, based on the respective number of Registrable Securities that each Demanding Holder and Requesting Holder (if any) has requested be included in such Underwritten Shelf Takedown and the aggregate number of Registrable Securities that the Demanding Holders and Requesting Holders (if any) have requested be included in such Underwritten Shelf Takedown) that can be sold without exceeding the Maximum Number of Securities. To facilitate the allocation of Registrable Securities in accordance with the above provisions, the Company or the Underwriters may round the number of shares allocated to any Holder to the nearest 10 Registrable Securities.
+
+- 10 -
+
+2.2.5 Underwritten Shelf Takedown Withdrawal . Prior to the filing of the applicable “red herring” prospectus or prospectus supplement used for marketing such Underwritten Shelf Takedown, a majority in interest of the Demanding Holders initiating an Underwritten Shelf Takedown shall have the right to withdraw from such Underwritten Shelf Takedown for any or no reason whatsoever upon written notification (a “ Withdrawal Notice ”) to the Company and the Underwriter or Underwriters (if any) of their intention to withdraw from such Underwritten Shelf Takedown; provided that any other Demanding Holder(s) may elect to have the Company continue an Underwritten Shelf Takedown if the Minimum Takedown Threshold would still be satisfied by the Registrable Securities proposed to be sold in the Underwritten Shelf Takedown by the Demanding Holder(s). If withdrawn, a demand for an Underwritten Shelf Takedown shall constitute a demand for Registration by the withdrawing Demanding Holder for purposes of Section 2.2.1 and shall count toward the Yearly Limit, unless either (i) the Demanding Holder(s) making the withdrawal has not previously withdrawn any Underwritten Shelf Takedown or (ii) the Demanding Holder(s) making the withdrawal reimburses the Company for all Registration Expenses with respect to such Underwritten Shelf Takedown (or, if there is more than one Demanding Holder, a pro rata portion of such Registration Expenses based on the respective number of Registrable Securities that each Demanding Holder has requested be included in such Underwritten Shelf Takedown); provided that, if any other Demanding Holder(s) elects to continue an Underwritten Shelf Takedown pursuant to the proviso in the immediately preceding sentence, such Underwritten Shelf Takedown shall instead count as an Underwritten Shelf Takedown demanded by such Demanding Holder(s) for purposes of Section 2.2.3 and shall count toward the Yearly Limit. Following the receipt of any Withdrawal Notice, the Company shall promptly forward such Withdrawal Notice to any other Requesting Holders. Notwithstanding anything to the contrary in this Agreement, the Company shall be responsible for the Registration Expenses incurred in connection with a Shelf Takedown prior to its withdrawal under this Section 2.2.5 , other than if a Demanding Holder elects to pay such Registration Expenses pursuant to clause (ii) of the second sentence of this Section 2.2.5 .
+
+2.3 Piggyback Registration.
+
+2.3.1 Piggyback Rights . If the Company or any Holder proposes to conduct a registered offering of, or if the Company proposes to file a Registration Statement under the Securities Act with respect to the Registration of, equity securities, or securities or other obligations exercisable or exchangeable for, or convertible into equity securities, for its own account or for the account of securityholders of the Company (or by the Company and by the securityholders of the Company including, without limitation, an Underwritten Shelf Takedown pursuant to Section 2.2 ), other than a Registration Statement (or any registered offering with respect thereto) (i) filed in connection with any employee stock option or other benefit plan, (ii) for an exchange offer or offering of securities solely to the Company’s existing stockholders, (iii) pursuant to a Registration Statement on Form S-4 (or similar form that relates to a transaction subject to Rule 145 under the Securities Act or any successor rule thereto), (iv) for an offering of debt that is convertible into equity securities of the Company, (v) for a dividend reinvestment plan, or (vi) a Block Trade or an Other Coordinated Offering (which shall be subject to Section 2.5 ), then the Company shall give written notice of such proposed offering to all of the Holders of Registrable Securities as soon as practicable but not less than ten (10) days before the anticipated filing date of such Registration Statement or, in the case of an Underwritten Offering pursuant to a Shelf Registration, the applicable “red herring” prospectus or prospectus supplement used for marketing such offering, which notice shall (A) describe the amount and type of securities to be included in such offering, the intended method(s) of distribution, and the name of the proposed managing Underwriter or Underwriters, if any, in such offering, and (B) offer to all of the Holders of Registrable Securities the opportunity to include in such registered offering such number of Registrable Securities as such Holders may request in writing within five (5) Business Days after receipt of such written notice (such Registration, a “ Piggyback Registration ”). Subject to Section 2.3.2 , the Company shall, in good faith, cause such Registrable Securities to be included in such Piggyback Registration and, if applicable, shall use its commercially reasonable efforts to cause the managing Underwriter or Underwriters of such Piggyback Registration to permit the Registrable Securities requested by the Holders pursuant to this Section 2.3.1 to be included therein on the same terms and conditions as any similar securities of the Company included in such registered offering and to permit the sale or other disposition of such Registrable Securities in accordance with the intended method(s) of distribution thereof. The inclusion of any Holder’s Registrable Securities in a Piggyback Registration shall be subject to such Holder’s agreement to enter into an underwriting agreement in customary form with the Underwriter(s) selected for such Underwritten Offering by the Company.
+
+- 11 -
+
+2.3.2 Reduction of Piggyback Registration . If the managing Underwriter or Underwriters in an Underwritten Offering that is to be a Piggyback Registration, in good faith, advises the Company and the Holders of Registrable Securities participating in the Piggyback Registration in writing that the dollar amount or number of shares of Common Stock or other equity securities that the Company or the Demanding Holders desire to sell, taken together with (i) the shares of Common Stock or other equity securities, if any, as to which Registration or a registered offering has been demanded pursuant to separate written contractual arrangements with Persons other than the Holders of Registrable Securities hereunder, (ii) the Registrable Securities as to which Registration has been requested pursuant to this Section 2.3 and (iii) the shares of Common Stock or other equity securities, if any, as to which Registration or a registered offering has been requested pursuant to separate written contractual piggyback registration rights of Persons other than the Holders of Registrable Securities hereunder, exceeds the Maximum Number of Securities, then:
+
+(a) if the Registration or registered offering is undertaken for the Company’s account, the Company shall include in any such Registration or registered offering (A) first, the shares of Common Stock or other equity securities that the Company desires to sell, which can be sold without exceeding the Maximum Number of Securities; (B) second, to the extent that the Maximum Number of Securities has not been reached under the foregoing clause (A) , the Registrable Securities of Holders exercising their rights to register their Registrable Securities pursuant to Section 2.3.1 , pro rata , as nearly as practicable, based on the respective number of Registrable Securities that each Holder has requested be included in such Underwritten Offering and the aggregate number of Registrable Securities that the Holders have requested to be included in such Underwritten Offering, which can be sold without exceeding the Maximum Number of Securities; and (C) third, to the extent that the Maximum Number of Securities has not been reached under the foregoing clauses (A) and (B) , the shares of Common Stock or other equity securities, if any, as to which Registration or a registered offering has been requested pursuant to separate written contractual piggyback registration rights of Persons other than the Holders of Registrable Securities hereunder, which can be sold without exceeding the Maximum Number of Securities;
+
+(b) if the Registration or registered offering is pursuant to a request by Persons other than the Holders of Registrable Securities, then the Company shall include in any such Registration or registered offering (A) first, the shares of Common Stock or other equity securities, if any, of such requesting Persons, other than the Holders of Registrable Securities, which can be sold without exceeding the Maximum Number of Securities; (B) second, to the extent that the Maximum Number of Securities has not been reached under the foregoing clause (A) , the Registrable Securities of Holders exercising their rights to register their Registrable Securities pursuant to Section 2.3.1 , pro rata , as nearly as practicable, based on the respective number of Registrable Securities that each Holder has requested be included in such Underwritten Offering and the aggregate number of Registrable Securities that the Holders have requested to be included in such Underwritten Offering, which can be sold without exceeding the Maximum Number of Securities; (C) third, to the extent that the Maximum Number of Securities has not been reached under the foregoing clauses (A) and (B) , the shares of Common Stock or other equity securities that the Company desires to sell, which can be sold without exceeding the Maximum Number of Securities; and (D) fourth, to the extent that the Maximum Number of Securities has not been reached under the foregoing clauses (A) , (B) and (C) , the shares of Common Stock or other equity securities, if any, as to which Registration or a registered offering has been requested pursuant to separate written contractual piggyback registration rights of such Persons other than the Holders of Registrable Securities hereunder, which can be sold without exceeding the Maximum Number of Securities; and
+
+- 12 -
+
+(c) if the Registration or registered offering is pursuant to a request by Holder(s) of Registrable Securities pursuant to Section 2.2 , then the Company shall include in any such Registration or registered offering securities in the priority set forth in Section 2.2.4 .
+
+2.3.3 Piggyback Registration Withdrawal. Any Holder of Registrable Securities (other than a Demanding Holder, whose right to withdraw from an Underwritten Shelf Takedown, and related obligations, shall be governed by Section 2.2.5 ) shall have the right to withdraw from a Piggyback Registration for any or no reason whatsoever upon written notification to the Company and the Underwriter or Underwriters (if any) of his, her or its intention to withdraw from such Piggyback Registration prior to the effectiveness of the Registration Statement filed with the Commission with respect to such Piggyback Registration or, in the case of a Piggyback Registration pursuant to a Shelf Registration, the filing of the applicable “red herring” prospectus or prospectus supplement with respect to such Piggyback Registration used for marketing such transaction. The Company (whether on its own good faith determination or as the result of a request for withdrawal by Persons pursuant to separate written contractual obligations) may withdraw a Registration Statement filed with the Commission in connection with a Piggyback Registration at any time prior to the effectiveness of such Registration Statement. Notwithstanding anything to the contrary in this Agreement (other than Section 2.2.5 ), the Company shall be responsible for the Registration Expenses incurred in connection with the Piggyback Registration prior to its withdrawal under this Section 2.3.3 .
+
+2.3.4 Unlimited Piggyback Registration Rights. For purposes of clarity, subject to Section 2.2.5 , any Piggyback Registration effected pursuant to Section 2.3 shall not be counted as a demand for an Underwritten Shelf Takedown under Section 2.2.3 and shall not count toward the Yearly Limit.
+
+2.4 Market Stand-off . In connection with any Underwritten Offering of equity securities of the Company (other than a Block Trade or Other Coordinated Offering), if requested by the managing Underwriter, each Holder participating in such Underwritten Offering that is an executive officer or director of the Company or a Holder in excess of 5.0% of the then-outstanding Common Stock agrees that it shall not Transfer any shares of Common Stock (and for which it is customary for such a Holder to agree to a lock-up) or other equity securities of the Company (other than those included in such offering pursuant to this Agreement), without the prior written consent of the Company, during the 90-day period (or such shorter time agreed to by the managing Underwriters) beginning on the date of pricing of such offering (the “ Underwritten Lock-Up Period ”), except (i) to Permitted Transferees, (ii) as expressly permitted by such lock-up agreement or (iii) in the event the Underwriters managing the offering otherwise consent in writing. Each such Holder agrees to execute a customary lock-up agreement in favor of the Underwriters to such effect (in each case on substantially the same terms and conditions as all other Holders).
+
+- 13 -
+
+2.5 Block Trades; Other Coordinated Offerings.
+
+2.5.1 Notwithstanding any other provision of this Article II , but subject to Section 3.4 , at any time and from time to time when an effective Shelf is on file with the Commission, if a Demanding Holder wishes to engage in (a) an underwritten registered offering not involving a “roadshow,” an offer commonly known as a “block trade” (a “ Block Trade ”) or (b) an “at the market” or similar registered offering through a broker, sales agent or distribution agent, whether as agent or principal (an “ Other Coordinated Offering ”), in each case, either (x) with an anticipated aggregate offering price reasonably expected to be at least $25 million or (y) with respect to all remaining Registrable Securities held by the Demanding Holder, then such Demanding Holder only needs to notify the Company of the Block Trade or Other Coordinated Offering at least five (5) Business Days prior to the day such offering is to commence and the Company shall as expeditiously as possible use its commercially reasonable efforts to facilitate such Block Trade or Other Coordinated Offering; provided that the Demanding Holders representing a majority of the Registrable Securities wishing to engage in the Block Trade or Other Coordinated Offering shall use commercially reasonable efforts to work with the Company and any Underwriters, brokers, sales agents or placement agents prior to making such request in order to facilitate preparation of the registration statement, prospectus and other offering documentation related to the Block Trade or Other Coordinated Offering.
+
+2.5.2 Prior to the filing of the applicable “red herring” prospectus or prospectus supplement used in connection with a Block Trade or Other Coordinated Offering, a majority-in-interest of the Demanding Holders initiating such Block Trade or Other Coordinated Offering shall have the right to submit a Withdrawal Notice to the Company, the Underwriter or Underwriters (if any) and any brokers, sales agents or placement agents (if any) of their intention to withdraw from such Block Trade or Other Coordinated Offering. Notwithstanding anything to the contrary in this Agreement, the Company shall be responsible for the Registration Expenses incurred in connection with a Block Trade or Other Coordinated Offering prior to its withdrawal under this Section 2.5.2 .
+
+2.5.3 Notwithstanding anything to the contrary in this Agreement, Section 2.3 shall not apply to a Block Trade or Other Coordinated Offering initiated by a Demanding Holder pursuant to this Agreement.
+
+2.5.4 The Demanding Holder in a Block Trade or Other Coordinated Offering shall have the right to select the Underwriters and any brokers, sales agents or placement agents (if any) for such Block Trade or Other Coordinated Offering (in each case, which shall consist of one or more reputable nationally recognized investment banks).
+
+2.5.5 Subject to Section 2.5.6 , each of (i) the Sponsor Holders, as a group, [(ii) the Former Sponsor Holders, as a group,] and (iii) the Seller Holders, as a group, may demand no more than two (2) Block Trades or Other Coordinated Offerings pursuant to this Section 2.5 in any twelve (12) month period. For the avoidance of doubt, any Block Trade or Other Coordinated Offering effected pursuant to this Section 2.5 shall not be counted as a demand for an Underwritten Shelf Takedown pursuant to Section 2.2.3 .
+
+2.5.6 Notwithstanding anything to the contrary in this Agreement, with respect to (i) the Sponsor Holders, as a group, [(ii) the Former Sponsor Holders, as a group,] or (iii) the Seller Holders, as a group, in no event may the number of Block Trades or Other Coordinated Offerings demanded pursuant to this Section 2.5 plus the number of Underwritten Shelf Takedowns demanded pursuant to Section 2.2.3 exceed a total of three (3) demands for such group in any twelve (12) month period.
+
+- 14 -
+
+2.6 Legends . In connection with any sale or other disposition of the Registrable Securities by a Holder pursuant to Rule 144 promulgated under the Securities Act (or any successor rule promulgated thereafter by the Commission) and upon compliance by the Holder with the requirements of this Section 2.6 , if requested by the Holder, the Company shall cause the transfer agent for the Registrable Securities (the “ Transfer Agent ”) to remove any restrictive legends related to the book entry account holding such Registrable Securities and make a new, unlegended entry for such book entry shares sold or disposed of without restrictive legends within one (1) trading day of any such request therefor from the Holder; provided that the Company and the Transfer Agent have timely received from the Holder customary representations and other documentation reasonably acceptable to the Company and the Transfer Agent in connection therewith. Subject to receipt from the Holder by the Company and the Transfer Agent of customary representations and other documentation reasonably acceptable to the Company and the Transfer Agent in connection therewith, the Holder may request that the Company remove any legend from the book entry position evidencing its Registrable Securities and the Company will, if required by the Transfer Agent, use its commercially reasonable efforts to cause an opinion of the Company’s counsel to be provided, in a form reasonably acceptable to the Transfer Agent, to the effect that the removal of such restrictive legends in such circumstances may be effected under the Securities Act, following the earliest of such time as such Registrable Securities (i) are subject to or have been or are about to be sold pursuant to an effective registration statement or (ii) have been or are about to be sold pursuant to Rule 144 promulgated under the Securities Act (or any successor rule promulgated thereafter by the Commission). If restrictive legends are no longer required for such Registrable Securities pursuant to the foregoing, the Company shall, in accordance with the provisions of this section and within one (1) trading day of any request therefor from the Holder accompanied by such customary and reasonably acceptable representations and other documentation referred to above establishing that restrictive legends are no longer required, deliver to the Transfer Agent irrevocable instructions that the Transfer Agent shall make a new, unlegended entry for such book entry shares. The Company shall be responsible for the fees of its Transfer Agent, its legal counsel and all DTC fees associated with such issuance.
+
+Article III
+
+COMPANY PROCEDURES
+
+3.1 General Procedures . In connection with any Shelf and/or Shelf Takedown, the Company shall use its commercially reasonable efforts to effect such Registration to permit the sale of such Registrable Securities in accordance with the intended plan of distribution thereof (and including all manners of distribution in such Registration Statement as Holders may reasonably request in connection with the filing of such Registration Statement and as permitted by law, including distribution of Registrable Securities to a Holder’s members, securityholders or partners), and pursuant thereto the Company shall, as expeditiously as possible:
+
+3.1.1 prepare and file with the Commission, as soon as reasonably practicable, a Registration Statement with respect to such Registrable Securities and use its commercially reasonable efforts to cause such Registration Statement to become effective and remain effective until all Registrable Securities have ceased to be Registrable Securities;
+
+3.1.2 prepare and file with the Commission such amendments and post-effective amendments to the Registration Statement, and such supplements to the Prospectus, as may be reasonably requested by any Holder that holds at least five percent (5%) of the Registrable Securities registered on such Registration Statement or any Underwriter of Registrable Securities or as may be required by the rules, regulations or instructions applicable to the registration form used by the Company or by the Securities Act or rules and regulations thereunder to keep the Registration Statement effective until all Registrable Securities covered by such Registration Statement are sold in accordance with the intended plan of distribution set forth in such Registration Statement or supplement to the Prospectus;
+
+- 15 -
+
+3.1.3 prior to filing a Registration Statement or Prospectus, or any amendment or supplement thereto, furnish without charge to the Underwriters, if any, and the Holders of Registrable Securities included in such Registration, and such Holders’ legal counsel, copies of such Registration Statement as proposed to be filed, each amendment and supplement to such Registration Statement (in each case including all exhibits thereto and documents incorporated by reference therein), the Prospectus included in such Registration Statement (including each preliminary Prospectus) and such other documents as the Underwriters and the Holders of Registrable Securities included in such Registration or the legal counsel for any such Holders may request in order to facilitate the disposition of the Registrable Securities owned by such Holders;
+
+3.1.4 prior to any public offering of Registrable Securities, use its commercially reasonable efforts to (i) register or qualify the Registrable Securities covered by the Registration Statement under such securities or “blue sky” laws of such jurisdictions in the United States as the Holders of Registrable Securities included in such Registration Statement (in light of their intended plan of distribution) may request (or provide evidence satisfactory to such Holders that the Registrable Securities are exempt from such registration or qualification) and (ii) take such action necessary to cause such Registrable Securities covered by the Registration Statement to be registered with or approved by such other governmental authorities as may be necessary by virtue of the business and operations of the Company and do any and all other acts and things that may be necessary or advisable to enable the Holders of Registrable Securities included in such Registration Statement to consummate the disposition of such Registrable Securities in such jurisdictions; provided, however, that the Company shall not be required to qualify generally to do business in any jurisdiction where it would not otherwise be required to qualify or take any action to which it would be subject to general service of process or taxation in any such jurisdiction where it is not then otherwise so subject;
+
+3.1.5 cause all such Registrable Securities to be listed on each national securities exchange or automated quotation system on which similar securities issued by the Company are then listed;
+
+3.1.6 provide a transfer agent or warrant agent, as applicable, and registrar for all such Registrable Securities no later than the effective date of such Registration Statement;
+
+3.1.7 advise each seller of such Registrable Securities, promptly after it shall receive notice or obtain knowledge thereof, of the issuance of any stop order by the Commission suspending the effectiveness of such Registration Statement or the initiation or threatening of any proceeding for such purpose, and promptly use its commercially reasonable efforts to prevent the issuance of any stop order or to obtain its withdrawal if such stop order should be issued;
+
+3.1.8 prior to the filing of any Registration Statement or Prospectus or any amendment or supplement to such Registration Statement or Prospectus (or such shorter period of time as (a) may be necessary in order to comply with the Securities Act, the Exchange Act and the rules and regulations promulgated under the Securities Act or Exchange Act, as applicable or (b) advisable in order to reduce the number of days that sales are suspended pursuant to Section 3.4), furnish a copy thereof to each seller of such Registrable Securities and its counsel (excluding any exhibits thereto and any filing made under the Exchange Act that is to be incorporated by reference therein);
+
+3.1.9 notify the Holders at any time when a Prospectus relating to such Registration Statement is required to be delivered under the Securities Act, of the happening of any event as a result of which the Prospectus included in such Registration Statement, as then in effect, includes a Misstatement, and then to correct such Misstatement as set forth in Section 3.4;
+
+- 16 -
+
+3.1.10 in the event of an Underwritten Offering, a Block Trade, an Other Coordinated Offering, or sale by a broker, placement agent or sales agent that is registered pursuant to a Registration Statement, permit a representative of the Holders (such representative to be selected by a majority of the participating Holders), the Underwriters or other financial institutions facilitating such Underwritten Offering, Block Trade, Other Coordinated Offering or other sale pursuant to such Registration, if any, and any attorney, consultant or accountant retained by such Holders collectively, Underwriters or other financial institutions to participate, at each such Person’s own expense, in the preparation of the Registration Statement, and cause the Company’s officers, directors and employees to supply all information reasonably requested by any such representative, Underwriter, financial institution, attorney, consultant or accountant in connection with the Registration; provided, however , that such representative, Underwriters or financial institutions agree to confidentiality arrangements, in form and substance reasonably satisfactory to the Company, prior to the release or disclosure of any such information;
+
+3.1.11 obtain a “comfort” letter (including a bring-down letter dated as of the date the Registrable Securities are delivered for sale pursuant to such Registration) from the Company’s independent registered public accountants in the event of an Underwritten Offering, a Block Trade, an Other Coordinated Offering or a sale by a broker, placement agent or sales agent pursuant to a Registration Statement (subject to such Underwriter or other financial institution facilitating such offering providing such certification or representation as reasonably requested by the Company’s independent registered public accountants and the Company’s counsel), in customary form and covering such matters of the type customarily covered by “comfort” letters as the managing Underwriter or other similar type of sales agent or placement agent may reasonably request;
+
+3.1.12 in the event of an Underwritten Offering, a Block Trade, an Other Coordinated Offering or sale by a broker, placement agent or sales agent pursuant to a Registration Statement, on the date the Registrable Securities are delivered for sale pursuant to such Registration, obtain an opinion and negative assurance letter, dated such date, of counsel representing the Company for the purposes of such Registration, addressed to the participating Holders, the broker, placement agent or sales agent, if any, and the Underwriters, if any, covering such legal matters with respect to the Registration in respect of which such opinion is being given as the participating Holders, broker, placement agent, sales agent, or Underwriter may reasonably request and as are customarily included in such opinions and negative assurance letters, provided, in each case, that such participating Holders provide such information to such counsel as is customarily required for, or is reasonably requested by such counsel for purposes of, such opinion or negative assurance letter;
+
+3.1.13 in the event of any Underwritten Offering, a Block Trade, an Other Coordinated Offering or sale by a broker, placement agent or sales agent pursuant to a Registration Statement, enter into and perform its obligations under an underwriting agreement, purchase agreement, sales agreement or placement agreement, in usual and customary form, with the managing Underwriter or broker, sales agent or placement agent of such offering or sale;
+
+3.1.14 make available to its security holders, as soon as reasonably practicable, an earnings statement covering the period of at least 12 months beginning with the first day of the Company’s first full calendar quarter after the effective date of the Registration Statement which satisfies the provisions of Section 11(a) of the Securities Act and Rule 158 thereunder (or any successor rule promulgated thereafter by the Commission);
+
+3.1.15 with respect to an Underwritten Offering pursuant to Section 2.2.3 or Section 2.2.1 , if any such offering involves gross proceeds in excess of $25 million, use its commercially reasonable efforts to make available senior executives of the Company to participate in customary “road show” presentations that may be reasonably requested by the Underwriter in such Underwritten Offering; and
+
+- 17 -
+
+3.1.16 otherwise, in good faith, cooperate reasonably with, and take such customary actions as may reasonably be requested by the Holders participating in such Registration, consistent with the terms of this Agreement, in connection with such Registration.
+
+Notwithstanding the foregoing, the Company shall not be required to provide any documents or information to an Underwriter or other sales agent or placement agent if such Underwriter or other sales agent or placement agent has not then been named with respect to the applicable Underwritten Offering or other offering involving a registration as an Underwriter or broker, sales agent or placement agent, as applicable.
+
+3.2 Registration Expenses . The Registration Expenses of all Registrations shall be borne by the Company. It is acknowledged by the Holders that the Holders shall bear all incremental selling expenses relating to the sale of Registrable Securities, such as Underwriters’ or agents’ commissions and discounts, brokerage fees, Underwriter marketing costs and, other than as set forth in the definition of “Registration Expenses,” all reasonable fees and expenses of any legal counsel representing the Holders.
+
+3.3 Requirements for Participation in Underwritten Offerings . The Holders of Registrable Securities shall provide such information as may reasonably be requested by the Company, or the managing Underwriter or placement agent or sales agent, if any, in connection with the preparation of any Registration Statement or Prospectus, including amendments and supplements thereto, in order to effect the registration of any Registrable Securities under the Securities Act pursuant to Article II and in connection with the Company’s obligation to comply with federal and applicable state securities Laws. Notwithstanding anything in this Agreement to the contrary, if any Holder does not timely provide the Company with its requested Holder Information, the Company may exclude such Holder’s Registrable Securities from the applicable Registration Statement or Prospectus if the Company determines, based on the advice of counsel, that such information is necessary to effect the registration and such Holder continues thereafter to withhold such information. No Person may participate in any Underwritten Offering or other coordinated offering for equity securities of the Company pursuant to a Registration initiated by the Company hereunder unless such Person (i) agrees to sell such Person’s securities on the basis provided in any arrangements approved by the Company and (ii) timely completes and executes all customary questionnaires, powers of attorney, indemnities, lock-up agreements, underwriting or other agreements and other customary documents as may be reasonably required under the terms of such arrangements. The exclusion of a Holder’s Registrable Securities as a result of this Section 3.3 shall not affect the registration of the other Registrable Securities to be included in such Registration.
+
+3.4 Suspension of Sales; Adverse Disclosure; Restrictions on Registration Rights.
+
+3.4.1 Upon receipt of written notice from the Company that a Registration Statement or Prospectus contains a Misstatement, each of the Holders shall forthwith discontinue disposition of Registrable Securities until he, she or it has received copies of a supplemented or amended Prospectus correcting the Misstatement (it being understood that the Company hereby covenants to prepare and file such supplement or amendment as soon as practicable after the time of such notice), or until he, she or it is advised in writing by the Company that the use of the Prospectus may be resumed.
+
+3.4.2 If the filing, initial effectiveness or continued use of a Registration Statement in respect of any Registration at any time would (i) require the Company to make an Adverse Disclosure, (ii) require the inclusion in such Registration Statement of financial statements that are unavailable to the Company for reasons beyond the Company’s control or (iii) in the good faith judgment of the majority of the Board, be seriously detrimental to the Company, and the majority of the Board concludes as a result that it is essential to defer such filing, initial effectiveness or continued use at such time, the Company may, upon giving prompt written notice of such action to the Holders (which notice shall not specify the nature of the event giving rise to such delay or suspension), delay the filing or initial effectiveness of, or suspend use of, such Registration Statement for the shortest period of time, but in no event more than forty-five (45) consecutive calendar days, determined in good faith by the Company to be necessary for such purpose. In the event the Company exercises its rights under this Section 3.4.2 , the Holders agree to suspend, immediately upon their receipt of the notice referred to above, their use of the Prospectus relating to any Registration in connection with any sale or offer to sell Registrable Securities until such Holder receives written notice from the Company that such sales or offers of Registrable Securities may be resumed, and in each case maintain the confidentiality of such notice and its contents.
+
+- 18 -
+
+3.4.3 Subject to Section 3.4.4 , if (i) during the period starting with the date 60 days prior to the Company’s good faith estimate of the date of the filing of, and ending on a date 120 days after the effective date of, a Company-initiated Registration, and provided that the Company continues to actively employ, in good faith, all commercially reasonable efforts to maintain the effectiveness of the applicable Shelf Registration, or (ii) pursuant to Section 2.2.3 , Holders have requested an Underwritten Shelf Takedown and the Company and such Holders are unable to obtain the commitment of underwriters to firmly underwrite such offering, then, in each case, the Company may, upon giving prompt written notice of such action to the Holders, delay any other registered offering pursuant to Section 2.2.3 .
+
+3.4.4 The right to delay or suspend any filing, initial effectiveness or continued use of a Registration Statement pursuant to Section 3.4.2 or a registered offering pursuant to Section 3.4.3 shall be exercised by the Company, in the aggregate, for not more than two (2) occasions during any twelve (12) month period, or more than 45 consecutive calendar days or more than 120 total calendar days in each case, during any 12-month period.
+
+3.5 Reporting Obligations . As long as any Holder shall own Registrable Securities, the Company, at all times while it shall be a reporting company under the Exchange Act, covenants to use commercially reasonable efforts to file timely (or obtain extensions in respect thereof and file within the applicable grace period) all reports required to be filed by the Company after the date hereof pursuant to Section 13(a) or 15(d) of the Exchange Act. The Company further covenants that it shall take such further action as any Holder may reasonably request, to the extent required from time to time to enable such Holder to sell Registrable Securities held by such Holder without registration under the Securities Act within the limitation of the exemptions provided by Rule 144.
+
+Article IV
+
+INDEMNIFICATION AND CONTRIBUTION
+
+4.1 Indemnification.
+
+4.1.1 The Company agrees to indemnify, to the extent permitted by law, each Holder of Registrable Securities, its officers, directors, agents and each Person who controls such Holder (within the meaning of the Securities Act) against all losses, claims, damages, liabilities and reasonable and documented out-of-pocket expenses (including, without limitation, reasonable outside attorneys’ fees) resulting from any untrue or alleged untrue statement of material fact contained in or incorporated by reference in any Registration Statement, Prospectus or preliminary Prospectus or any amendment thereof or supplement thereto filed pursuant to this Agreement or any omission or alleged omission of a material fact required to be stated therein or necessary to make the statements therein not misleading, except insofar as the same are caused by or contained in any information or affidavit so furnished in writing to the Company by such Holder expressly for use therein. The Company shall indemnify the Underwriters, their officers and directors and each Person who controls such Underwriters (within the meaning of the Securities Act) to the same extent as provided in the foregoing with respect to the indemnification of the Holder.
+
+- 19 -
+
+4.1.2 In connection with any Registration Statement filed pursuant to this Agreement in which a Holder of Registrable Securities is participating, such Holder shall furnish (or cause to be furnished) to the Company in writing such information and affidavits as the Company reasonably requests for use in connection with any such Registration Statement or Prospectus (the “ Holder Information ”) and, to the extent permitted by law, shall indemnify the Company, its directors, officers and agents and each Person who controls the Company (within the meaning of the Securities Act) against all losses, claims, damages, liabilities and reasonable and documented out-of-pocket expenses (including, without limitation, reasonable outside attorneys’ fees) resulting from any untrue or alleged untrue statement of material fact contained in or incorporated by reference in any Registration Statement, Prospectus or preliminary Prospectus or any amendment thereof or supplement thereto or any omission or alleged omission of a material fact required to be stated therein or necessary to make the statements therein not misleading, but only to the extent that such untrue statement is contained in (or not contained in, in the case of an omission) any information or affidavit so furnished in writing by such Holder expressly for use therein; provided, however , that the obligation to indemnify shall be several, not joint and several, among such Holders of Registrable Securities, and the liability of each such Holder of Registrable Securities shall be in proportion to and limited to the net proceeds received by such Holder from the sale of Registrable Securities pursuant to such Registration Statement. The Holders of Registrable Securities shall indemnify the Underwriters, their officers, directors and each person or entity who controls such Underwriters (within the meaning of the Securities Act) to the same extent as provided in the foregoing with respect to indemnification of the Company.
+
+4.1.3 Any Person entitled to indemnification herein shall (i) give prompt written notice to the indemnifying party of any claim with respect to which it seeks indemnification ( provided that the failure to give prompt notice shall not impair any Person’s right to indemnification hereunder to the extent such failure has not materially prejudiced the indemnifying party) and (ii) unless in such indemnified party’s reasonable judgment a conflict of interest between such indemnified and indemnifying parties may exist with respect to such claim, permit such indemnifying party to assume the defense of such claim with counsel reasonably satisfactory to the indemnified party. If such defense is assumed, the indemnifying party shall not be subject to any liability for any settlement made by the indemnified party without its consent (but such consent shall not be unreasonably withheld). An indemnifying party who is not entitled to, or elects not to, assume the defense of a claim shall not be obligated to pay the fees and expenses of more than one counsel (plus one local counsel if necessary in the reasonable judgment of the indemnified party) for all parties indemnified by such indemnifying party with respect to such claim, unless in the reasonable judgment of any indemnified party a conflict of interest may exist between such indemnified party and any other of such indemnified parties with respect to such claim. No indemnifying party shall, without the consent of the indemnified party, consent to the entry of any judgment or enter into any settlement which cannot be settled in all respects by the payment of money (and such money is so paid by the indemnifying party pursuant to the terms of such settlement) or which settlement includes a statement or admission of fault and culpability on the part of such indemnified party or which settlement does not include as an unconditional term thereof the giving by the claimant or plaintiff to such indemnified party of a release from all liability in respect of such claim or litigation.
+
+4.1.4 The indemnification provided for under this Agreement shall remain in full force and effect regardless of any investigation made by or on behalf of the indemnified party or any officer, director or controlling Person of such indemnified party and shall survive the transfer of securities. The Company and each Holder of Registrable Securities participating in an offering also agree to make such provisions as are reasonably requested by any indemnified party for contribution to such party in the event the Company’s or such Holder’s indemnification is unavailable for any reason.
+
+- 20 -
+
+4.1.5 If the indemnification provided under Section 4.1 from the indemnifying party is unavailable or insufficient to hold harmless an indemnified party in respect of any losses, claims, damages, liabilities and out-of-pocket expenses referred to herein, then the indemnifying party, in lieu of indemnifying the indemnified party, shall contribute to the amount paid or payable by the indemnified party as a result of such losses, claims, damages, liabilities and out-of-pocket expenses in such proportion as is appropriate to reflect the relative fault of the indemnifying party and the indemnified party, as well as any other relevant equitable considerations. The relative fault of the indemnifying party and indemnified party shall be determined by reference to, among other things, whether any action in question, including any untrue or alleged untrue statement of a material fact or omission or alleged omission to state a material fact, was made by (or not made by, in the case of an omission), or relates to information supplied by (or not supplied by in the case of an omission), such indemnifying party or indemnified party, and the indemnifying party’s and indemnified party’s relative intent, knowledge, access to information and opportunity to correct or prevent such action; provided, however , that the liability of any Holder under this Section 4.1.5 shall be limited to the amount of the net proceeds received by such Holder in such offering giving rise to such liability. The amount paid or payable by a party as a result of the losses or other liabilities referred to above shall be deemed to include, subject to the limitations set forth in Sections 4.1.1 , 4.1.2 and 4.1.3 , any legal or other fees, charges or out-of-pocket expenses reasonably incurred by such party in connection with any investigation or proceeding. The parties hereto agree that it would not be just and equitable if contribution pursuant to this Section 4.1.5 were determined by pro rata allocation or by any other method of allocation, which does not take account of the equitable considerations referred to in this Section 4.1.5 . No Person guilty of fraudulent misrepresentation (within the meaning of Section 11(f) of the Securities Act) shall be entitled to contribution pursuant to this Section 4.1.5 from any Person who was not guilty of such fraudulent misrepresentation.
+
+4.2 Waiver of Medallion Guarantee . The Company agrees to use commercially reasonable efforts to enter into that certain indemnification agreement, substantially in the form attached as Exhibit B to this Agreement, in favor of [Continental Stock Transfer & Trust Company (or any successor transfer agent or warrant agent of the Company)] 1 in connection with the waiver of any requirement to provide a medallion guarantee in connection with any Transfer of any shares of Common Stock or other equity securities of the Company by any Sponsor Holder, Former Sponsor Holder, Seller Holder, or any of their Permitted Transferees; provided that, in each case, as a prerequisite to the Company’s entry into such indemnification agreement, such Sponsor Holder, Former Sponsor Holder, Seller Holder or Permitted Transferee enters into an indemnification agreement in favor of the Company.
+
+Article V
+
+MISCELLANEOUS
+
+5.1 Notices . All notices, consents, waivers and other communications hereunder shall be in writing and shall be deemed to have been duly given when delivered (i) in person, (ii) by facsimile or other electronic means (including email), with affirmative confirmation of receipt, (iii) one (1) Business Day after being sent, if sent by reputable, nationally recognized overnight courier service or (iv) three (3) Business Days after being mailed, if sent by registered or certified mail, pre-paid and return receipt requested, in each case to the applicable party at the following addresses (or at such other address for a party as shall be specified by like notice). Any notice or communication under this Agreement must be addressed, if to the Company, to: [ FrenchFry Holdings, Inc.] , [●] , Attention: [●] , Email: [●] , with a copy (which shall not constitute notice) to [●] , [●] , Attention: [●] , Email: [●] ; and, if to any Holder, at such Holder’s address or contact information as set forth in the Company’s books and records. Any party may change its address for notice at any time and from time to time by written notice to the other parties hereto, and such change of address shall become effective thirty (30) days after delivery of such notice as provided in this Section 5.1.
+
+5.2 Assignment; No Third-Party Beneficiaries.
+
+5.2.1 This Agreement and the rights, duties and obligations of the Company hereunder may not be assigned or delegated by the Company in whole or in part.
+
+1 NTD: Foley please insert the post DeSPAC PubCo TA.
+
+- 21 -
+
+5.2.2 This Agreement and the rights, duties and obligations of the Holders hereunder may not be assigned or delegated by the Holders in whole or in part; provided, however , that, subject to Section 5.2.5 , a Holder may assign the rights and obligations of such Holder hereunder relating to particular Registrable Securities in connection with the transfer of such Registrable Securities to a Permitted Transferee of such Holder (it being understood that no such Transfer shall reduce any rights of the Holder with respect to Registrable Securities still held by such Holder). A Permitted Transferee receiving Registrable Securities from a Sponsor Holder shall become a Sponsor Holder, a Permitted Transferee receiving Registrable Securities from a Former Sponsor Holder shall become a Former Sponsor Holder, [a Permitted Transferee receiving Registrable Securities from EBC shall be treated as EBC for purposes of this Agreement,] and a Permitted Transferee receiving Registrable Securities from a Seller Holder shall become a Seller Holder.
+
+5.2.3 This Agreement and the provisions hereof shall be binding upon and shall inure to the benefit of each of the parties and its successors and the permitted assigns of the Holders, which shall include Permitted Transferees.
+
+5.2.4 This Agreement shall not confer any rights or benefits on any Persons that are not parties hereto, other than as expressly set forth in this Agreement and Section 5.2 .
+
+5.2.5 No assignment by any party hereto of such party’s rights, duties and obligations hereunder shall be binding upon or obligate the Company unless such assignment is permitted under Section 5.2.2 and unless and until the Company shall have received (i) written notice of such assignment as provided in Section 5.1 and (ii) the written agreement of the assignee, in a form reasonably satisfactory to the Company, to be bound by the terms and provisions of this Agreement (which may be accomplished by an addendum or certificate of joinder to this Agreement). Any transfer or assignment made other than as provided in this Section 5.2 shall be null and void.
+
+5.3 Counterparts . This Agreement may be executed and delivered (including by facsimile or other electronic transmission) in one or more counterparts, and by the different parties hereto in separate counterparts, each of which when executed shall be deemed to be an original but all of which taken together shall constitute one and the same agreement.
+
+5.4 Governing Law . This Agreement, and all claims or causes of action based upon, arising out of, or related to this Agreement or the transactions contemplated hereby, shall be governed by, and construed in accordance with, the Laws of the State of Texas, without giving effect to principles or rules of conflict of Laws to the extent such principles or rules would require or permit the application of Laws of another jurisdiction.
+
+5.5 Jurisdiction . Any Legal Proceeding based upon, arising out of or related to this Agreement or the transactions contemplated hereby must be brought in the state courts of the State of Texas located in Dallas County, Texas or the United States District Court for the Northern District of Texas, and each of the parties irrevocably (i) submits to the exclusive jurisdiction of each such court in any such Legal Proceeding, (ii) waives any objection it may now or hereafter have to personal jurisdiction, venue or to convenience of forum, (iii) agrees that all claims in respect of the Legal Proceeding shall be heard and determined only in any such court, and (iv) agrees not to bring any Legal Proceeding arising out of or relating to this Agreement or the transactions contemplated hereby in any other court. Nothing herein contained shall be deemed to affect the right of any party to serve process in any manner permitted by Law or to commence Legal Proceedings or otherwise proceed against any other party in any other jurisdiction, in each case, to enforce judgments obtained in any Legal Proceeding, suit or proceeding brought pursuant to this Section 5.5 .
+
+- 22 -
+
+5.6 Waiver of Jury Trial . EACH PARTY ACKNOWLEDGES AND AGREES THAT ANY CONTROVERSY WHICH MAY ARISE UNDER THIS AGREEMENT AND THE TRANSACTIONS CONTEMPLATED HEREBY IS LIKELY TO INVOLVE COMPLICATED AND DIFFICULT ISSUES, AND THEREFORE EACH SUCH PARTY HEREBY IRREVOCABLY, UNCONDITIONALLY AND VOLUNTARILY WAIVES ANY RIGHT SUCH PARTY MAY HAVE TO A TRIAL BY JURY IN RESPECT OF ANY ACTION, SUIT OR PROCEEDING DIRECTLY OR INDIRECTLY ARISING OUT OF OR RELATING TO THIS AGREEMENT OR ANY OF THE TRANSACTIONS CONTEMPLATED HEREBY.
+
+5.7 Amendments and Modifications . Upon the written consent of the Company and the Holders of at least a majority in interest of the aggregate Registrable Securities at the time in question, compliance with any of the provisions, covenants and conditions set forth in this Agreement may be waived, or any of such provisions, covenants or conditions may be amended or modified; provided , however , that notwithstanding the foregoing, any amendment hereto or waiver hereof that adversely affects the Sponsor Holders shall also require the written consent of the Sponsor Majority Holders so long as the Sponsor Holders and their respective affiliates hold, in the aggregate, at least one percent (1%) of the outstanding shares of Common Stock of the Company; provided, further, that any amendment hereto or waiver hereof that adversely affects the Former Sponsor Holders shall also require the written consent of the Former Sponsor so long as the Former Sponsor Holders and their respective affiliates hold, in the aggregate, at least one percent (1%) of the outstanding shares of Common Stock of the Company; provided, further, that any amendment hereto or waiver hereof that adversely affects the Seller Holders shall also require the written consent of the Seller Majority Holders so long as the Seller Holders and their respective affiliates hold, in the aggregate, at least one percent (1%) of the outstanding shares of Common Stock of the Company; and provided , further , that any amendment hereto or waiver hereof that adversely affects one Holder, solely in its capacity as a holder of the shares of capital stock of the Company, in a manner that is materially different from the other Holders (in such capacity) shall require the consent of the Holder so affected. No course of dealing between any Holder or the Company and any other party hereto or any failure or delay on the part of a Holder or the Company in exercising any rights or remedies under this Agreement shall operate as a waiver of any rights or remedies of any Holder or the Company. No single or partial exercise of any rights or remedies under this Agreement by a party shall operate as a waiver or preclude the exercise of any other rights or remedies hereunder or thereunder by such party.
+
+5.8 Other Registration Rights . Other than as provided in the Share Rights Agreement, dated as of December 3, 2024, between SPAC and Continental Stock Transfer & Trust Company, as rights agent, the Company represents and warrants that no Person, other than a Holder of Registrable Securities, has any right to require the Company to register any securities of the Company for sale or to include such securities of the Company in any Registration Statement filed by the Company for the sale of securities for its own account or for the account of any other Person. For so long as the Sponsor Holders or the Seller Holders, in each case together with their respective affiliates, hold, in the aggregate, at least five percent (5%) of the outstanding shares of Common Stock of the Company, the Company hereby agrees and covenants that it will not grant rights to register any Common Stock (or securities convertible into or exchangeable for Common Stock) pursuant to the Securities Act that are more favorable or senior to those granted to the Holders hereunder (such rights “ Competing Registration Rights ”) without the prior written consent of the Sponsor Majority Holders and the Seller Majority Holders (in each case, for so long as the applicable group satisfies such ownership threshold), not to be unreasonably withheld, delayed or conditioned. Further, the Company represents and warrants that this Agreement supersedes any other registration rights agreement or agreement with similar terms and conditions, and in the event of a conflict between any such agreement or agreements and this Agreement, the terms of this Agreement shall prevail.
+
+- 23 -
+
+5.9 Term . This Agreement shall terminate upon the earlier of (i) the tenth anniversary of the date of this Agreement and (ii) with respect to any Holder, the date that such Holder no longer holds any Registrable Securities. The provisions of Article IV shall survive any termination.
+
+5.10 Holder Information . Each Holder agrees, if requested in writing, to represent to the Company the total number of Registrable Securities held by such Holder in order for the Company to make determinations hereunder.
+
+5.11 Additional Holders; Joinder . In addition to Persons who may become Holders pursuant to Section 5.2 , subject to the prior written consent of the Holders of at least a majority in interest of the aggregate Registrable Securities at the time in question, the Company may make any Person who acquires Common Stock or rights to acquire Common Stock after the date hereof a party to this Agreement (each such Person, an “ Additional Holder ”) by obtaining an executed joinder to this Agreement from such Additional Holder in the form of Exhibit A attached hereto (a “ Joinder ”). Such Joinder shall specify the rights and obligations of the applicable Additional Holder under this Agreement. Upon the execution and delivery and subject to the terms of a Joinder by such Additional Holder, the Common Stock of the Company then owned, or underlying any rights then owned, by such Additional Holder (the “ Additional Holder Common Stock ”) shall be Registrable Securities to the extent provided herein and therein, and such Additional Holder shall be a Holder under this Agreement with respect to such Additional Holder Common Stock.
+
+5.12 Severability . In case any provision in this Agreement shall be held invalid, illegal or unenforceable in a jurisdiction, such provision shall be modified or deleted, as to the jurisdiction involved, only to the extent necessary to render the same valid, legal and enforceable, and the validity, legality and enforceability of the remaining provisions hereof shall not in any way be affected or impaired thereby nor shall the validity, legality or enforceability of such provision be affected thereby in any other jurisdiction. Upon such determination that any term or other provision is invalid, illegal or incapable of being enforced, the parties will substitute for any invalid, illegal or unenforceable provision a suitable and equitable provision that carries out, so far as may be valid, legal and enforceable, the intent and purpose of such invalid, illegal or unenforceable provision.
+
+5.13 Entire Agreement . This Agreement and the documents or instruments referred to herein, including any exhibits and schedules attached hereto, which exhibits and schedules are incorporated herein by reference, embody the entire agreement and understanding of the parties hereto in respect of the subject matter contained herein. There are no restrictions, promises, representations, warranties, covenants or undertakings, other than those expressly set forth or referred to herein or the documents or instruments referred to herein, which collectively supersede all prior agreements and the understandings among the parties with respect to the subject matter contained herein.
+
+5.14 Termination of Original RRA . Effective as of the date hereof, the Original RRA is hereby terminated in its entirety and shall be null and void and of no further force or effect, without any further action or notice on the part of any party hereto or thereto.
+
+[ Signature Pages Follow ]
+
+- 24 -
+
+IN WITNESS WHEREOF, the undersigned have caused this Agreement to be executed as of the date first written above.
+
+COMPANY:
+
+[FrenchFry Holdings, Inc.]
+
+a Texas corporation
+
+By: Name: Title:
+
+[TAVIA ACQUISITION CORP. (solely for purposes of Section 5.14)],
+
+By: Name: Title:
+
+[ Signature Page to Registration Rights Agreement ]
+
+- 25 -
+
+SELLER HOLDERS:
+
+By: Name:
+
+By: Name:
+
+[ Signature Page to Registration Rights Agreement ]
+
+- 26 -
+
+SPONSOR:
+
+FOG CUTTER HOLDINGS LLC, a Delaware limited liability company
+
+By: Name: Title:
+
+OTHER SPONSOR HOLDERS:
+
+By: Name:
+
+By: Name:
+
+By: Name:
+
+[ Signature Page to Registration Rights Agreement ]
+
+- 27 -
+
+FORMER SPONSOR:
+
+TAVIA SPONSOR PTE. LTD., a Singapore private limited company
+
+By: Name: Title:
+
+OTHER FORMER SPONSOR HOLDERS:
+
+By: Name:
+
+EBC:
+
+EARLYBIRDCAPITAL, INC.
+
+By: Name: Title:
+
+[ Signature Page to Registration Rights Agreement ]
+
+- 28 -
+
+Exhibit A
+
+REGISTRATION RIGHTS AGREEMENT JOINDER
+
+The undersigned is executing and delivering this joinder (this “ Joinder ”) pursuant to the Registration Rights Agreement, dated as of [____], 2026 (as the same may hereafter be amended, the “ Registration Rights Agreement ”), among [FrenchFry Holdings, Inc.] , a Texas corporation (the “ Company ”), and the other Persons named as parties therein. Capitalized terms used but not otherwise defined herein shall have the meanings provided in the Registration Rights Agreement.
+
+By executing and delivering this Joinder to the Company, and upon acceptance hereof by the Company upon the execution of a counterpart hereof, the undersigned hereby agrees to become a party to, to be bound by and to comply with the Registration Rights Agreement as a Holder of Registrable Securities in the same manner as if the undersigned were an original signatory to the Registration Rights Agreement as [a Sponsor Holder / a Former Sponsor Holder / a Seller Holder / EBC], and the undersigned’s [shares of Common Stock] shall be included as Registrable Securities under the Registration Rights Agreement to the extent provided therein; provided, however , that the undersigned and its permitted assigns (if any) shall not have any rights as Holders, and the undersigned’s (and its transferees’) [shares of Common Stock] shall not be included as Registrable Securities, for purposes of the Excluded Sections.
+
+For purposes of this Joinder, “ Excluded Sections ” shall mean [ ].
+
+Accordingly, the undersigned has executed and delivered this Joinder as of the __________ day of __________, 20__.
+
+Signature of Stockholder Print Name of Stockholder Its: Address:
+
+Agreed and Accepted as of ____________, 20__
+
+[FrenchFry Holdings, Inc.] By: Name: Its:
+
+Exhibit A
+
+Exhibit B
+
+[●]
+
+[●]
+
+[●]
+
+[●], 2026
+
+Continental Stock Transfer & Trust Company
+
+[●]
+
+[●]
+
+Re: Indemnification in-lieu-of Medallion Signature Guarantee
+
+To whom it may concern:
+
+This letter is in regard to the transfer by [Fog Cutter Holdings LLC / Tavia Sponsor Pte. Ltd. / Name of Sponsor Holder, Former Sponsor Holder or Seller Holder] to [●], of [●] shares of Common Stock of [FrenchFry Holdings, Inc.] (the “ Company ”). Please be advised that the Company authorizes Continental Stock Transfer & Trust Company to process the subject transfer, which includes securities that have been duly endorsed by the registered holder but do not bear a customary medallion signature guarantee. The Company agrees to indemnify Continental Stock Transfer & Trust Company against all losses, damages, costs, charges and expenses that it may in any way sustain, incur, or become liable for by reason related to the above referenced transaction.
+
+I, [●], a duly authorized officer of the Company, have the authority to execute this indemnification on behalf of the Company.
+
+Very truly yours, [●] By: Name: Its:
+
+Exhibit B

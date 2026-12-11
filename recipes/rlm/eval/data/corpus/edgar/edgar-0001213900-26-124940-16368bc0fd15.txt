@@ -1,0 +1,163 @@
+Exhibit 10.5
+
+LOCK-UP AGREEMENT
+
+THIS LOCK-UP AGREEMENT (this “ Agreement ”), dated as of [●], 20[●] is made and entered into by and among [FrenchFry Holdings, Inc.] , a Texas corporation (the “ Company ”), and the Persons set forth on Schedule I hereto (such Persons, together with any Person who hereafter becomes a party to this Agreement pursuant to Section 2 of this Agreement, the “ Securityholders ” and each, a “ Securityholder ”). Capitalized terms used but not defined herein shall have the respective meanings ascribed to such terms in the Business Combination Agreement (as defined herein).
+
+WHEREAS , the Company is party to that certain Business Combination Agreement, dated as of [●], 2026 (as the same may be amended, restated, amended and restated, supplemented or otherwise modified from time to time, the “ Business Combination Agreement ”), by and among Tavia Acquisition Corp., a Cayman Islands exempted company (“ SPAC ”), the Company, FrenchFry Merger Sub I LLC, a Delaware limited liability company and wholly owned subsidiary of the Company (“ SPAC Merger Sub ”), FrenchFry Merger Sub II LLC, a Delaware limited liability company and wholly owned subsidiary of the Company (“ Company Merger Sub ”), and FrenchFry Acquisitions LLC, a Delaware limited liability company (“ Legacy FrenchFry ”), pursuant to which (i) SPAC merged with and into SPAC Merger Sub, with SPAC Merger Sub continuing as the surviving entity and a wholly owned subsidiary of the Company (the “ SPAC Merger ”), and (ii) following the SPAC Merger, Company Merger Sub merged with and into Legacy FrenchFry, with Legacy FrenchFry continuing as the surviving entity and a wholly owned subsidiary of the Company (the “ Company Merger ” and, together with the SPAC Merger, the “ Mergers ”; the Mergers, together with the Reorganization and the other transactions contemplated by the Business Combination Agreement, the “ Business Combination ”);
+
+WHEREAS , each Securityholder is a Seller and, following the consummation of the Business Combination, owns equity interests in the Company, including shares of Pubco Common Stock received as Merger Consideration pursuant to the Business Combination Agreement;
+
+WHEREAS , simultaneously with the Closing and pursuant to the Business Combination Agreement, the Company, Fog Cutter Holdings LLC, a Delaware limited liability company (the “ Sponsor ”), and Tavia Sponsor Pte. Ltd., a Singapore private limited company (the “ Former Sponsor ”) have entered into that certain Lock-Up Agreement, dated as of the date hereof (as amended, restated, supplemented or otherwise modified from time to time, the “ Sponsor Lock-Up Agreement ”), pursuant to which the Sponsor and the Former Sponsor (together with any other Person who hereafter becomes a party thereto in accordance with the terms thereof, the “ Sponsor Securityholders ”) have agreed to substantially similar restrictions on the transfer of certain shares of Pubco Class A Common Stock held by them (the “ Sponsor Lock-Up Shares ”); and
+
+WHEREAS , in connection with the Business Combination, the parties hereto wish to set forth herein certain understandings between such parties with respect to restrictions on transfer of equity interests in the Company.
+
+NOW, THEREFORE , in consideration of the foregoing and the mutual agreements contained herein, and for other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the parties hereto, each intending to be legally bound hereby, hereby agree as follows:
+
+1. Transfer Restrictions . Subject to the exceptions set forth herein, each Securityholder agrees not to, without the prior written consent of the board of directors of the Company, (i) sell, offer to sell, contract or agree to sell, hypothecate, pledge, grant any option to purchase or otherwise dispose of or agree to dispose of, directly or indirectly, (a) any shares of Pubco Common Stock (“ Common Stock ”) held by it, (b) any shares of Common Stock issuable upon the exercise of options to purchase shares of Common Stock held by it immediately after the consummation of the Business Combination, or (c) any securities convertible into, or exercisable, redeemable or exchangeable for, Common Stock (including any securities of the Company that when paired with one or more other securities of the Company or another entity entitles the holder thereof to receive, Common Stock) held by it immediately after the consummation of the Business Combination (the shares of Common Stock and securities specified in clauses (a)-(c) , collectively, the “ Lock-Up Shares ”), (ii) enter into any swap or other arrangement that transfers to another, in whole or in part, any of the economic consequences of ownership of any Lock-Up Shares or (iii) take any action in furtherance of any of the matters described in the foregoing clause (i) or (ii) (the actions specified in clauses (i)-(iii) , collectively, “ Transfer ”) prior to the date that is six (6) months after the consummation of the Business Combination (the “ Lock-Up Period ”).
+
+2. Permitted Transfers . The restrictions set forth in Section 1 shall not apply to:
+
+(i) | Transfers of any securities other than (a) the Lock-Up Shares and (b) any other equity security of the Company issued or issuable with respect to the Lock-Up Shares by way of a stock dividend or stock split or in connection with a combination of shares, recapitalization, merger, consolidation, spin-off, reorganization or similar transaction;
+
+(ii) | In the case of an individual, Transfers to any Affiliates or family members of the Securityholder;
+
+(iii) | Transfers to any investment funds or vehicles controlled or managed by the Securityholder or any of its Affiliates;
+
+(iv) | Transfers by gift to a trust, the beneficiary of which is a Person to whom a Transfer would be permitted under Section 2(ii) , or to a charitable organization;
+
+(v) | in the case of an individual, Transfers by virtue of laws of descent and distribution upon death of such individual;
+
+(vi) | in the case of an individual, Transfers pursuant to a qualified domestic relations order;
+
+(vii) | in the case of an individual, Transfers to a partnership, limited liability company or other entity of which the Securityholder and/or the Affiliates or family members of the Securityholder are the legal and beneficial owner of all of the outstanding equity securities or similar interests;
+
+(viii) | Transfers to a nominee or custodian of a Person to whom a Transfer would be permitted under Section 2(ii);
+
+(ix) | Transfers in connection with any legal, regulatory or other order;
+
+(x) | in the case of an entity that is a trust, Transfers to a trustor or beneficiary of the trust or to the estate of a beneficiary of such trust;
+
+(xi) | in the case of an entity, Transfers as part of a distribution to members, partners, shareholders or equityholders of the Securityholder;
+
+(xii) | in the case of an entity, Transfers by virtue of the laws of the state of the entity’s organization and the entity’s organizational documents upon dissolution of the entity;
+
+(xiii) | the exercise of stock options or warrants to purchase shares of Common Stock or the vesting of stock awards relating to shares of Common Stock and any related Transfer of shares of Common Stock in connection therewith (x) deemed to occur upon the “cashless” or “net” exercise of such options or warrants or (y) for the purpose of paying the exercise price of such options or warrants or for paying taxes due as a result of the exercise of such options or warrants, the vesting of such options or stock awards, or as a result of the vesting of such shares of Common Stock, it being understood that all shares of Common Stock received upon such exercise, vesting or transfer will remain subject to the restrictions of this Agreement during the Lock-Up Period;
+
+(xiv) | Transfers to the Company pursuant to any contractual arrangement in effect upon the consummation of the Business Combination that provides for the repurchase by the Company or forfeiture of Common Stock or other securities convertible into, or exercisable, redeemable or exchangeable for, Common Stock in connection with the termination of the Securityholder’s service to the Company;
+
+(xv) | the entry, by the Securityholder, at any time after the consummation of the Business Combination, of any trading plan providing for the sale of shares of Common Stock by the Securityholder, which trading plan meets the requirements of Rule 10b5-1(c) under the Exchange Act; provided , however , that such plan does not provide for, or permit, the sale of any shares of Common Stock during the Lock-Up Period and no public announcement or filing is voluntarily made or required regarding such plan during the Lock-Up Period;
+
+2
+
+(xvi) | Transfers in the event of the completion of a liquidation, merger, stock exchange, reorganization or other similar transaction that results in all of the Company’s securityholders having the right to exchange their shares of Common Stock for cash, securities or other property; and
+
+(xvii) | Transfers to satisfy any U.S. federal, state, or local income tax obligations of a Securityholder (or its direct or indirect owners) arising from such Securityholder’s ownership (including prior to and after the Business Combination) of the Lock-Up Shares or any interests in Legacy FrenchFry, in each case solely and to the extent necessary to cover any tax liability as a direct result of such ownership of the Lock-Up Shares or any interests in Legacy FrenchFry.
+
+provided, however , that (A) in the case of clauses (i) through (xi), as a prerequisite to such Transfer, such permitted transferee(s) must enter into a joinder to this Agreement, substantially in the form of Exhibit A hereto, in order to become a “Securityholder” for purposes of this Agreement. For purposes of this Section 2 , “immediate family” shall mean a spouse, domestic partner, child (including by adoption), father, mother, brother or sister of the Securityholder, and lineal descendant (including by adoption) of the Securityholder or of any of the foregoing persons.
+
+3. Pro Rata Release . In the event that the board of directors of the Company consents to the release of, in full or in part, any Lock-Up Shares from the restrictions on Transfer pursuant to Section 1 of this Agreement or any Sponsor Lock-Up Shares from the restrictions on transfer set forth in the Sponsor Lock-Up Agreement (each such release, a “ Lock-Up Release ”), other than Permitted Transfers pursuant to Section 2 or any corresponding provision of the Sponsor Lock-Up Agreement, then concurrently with such Lock-Up Release, the Lock-Up Shares and the Sponsor Lock-Up Shares that are not otherwise being released shall be automatically released from the restrictions on Transfer set forth herein or therein, as applicable, on a pro rata basis, such that the percentage of Lock-Up Shares released (calculated as a percentage of the total Lock-Up Shares subject to this Agreement immediately prior to such release) equals the percentage of Sponsor Lock-Up Shares released (calculated as a percentage of the total Sponsor Lock-Up Shares subject to the Sponsor Lock-Up Agreement immediately prior to such release), and vice versa. In the event of any Lock-Up Release, the Company shall provide written notice to the Securityholders and the Sponsor Securityholders within two (2) Business Days of the occurrence of such Lock-Up Release, specifying the number of shares released and the pro rata release calculation.
+
+4. Termination . This Agreement shall terminate upon the earlier of (i) the expiration of the Lock-Up Period, (ii) the closing of a merger , liquidation, stock exchange, reorganization or other similar transaction after the date hereof that results in all of the public stockholders of the Company having the right to exchange their shares of Common Stock for cash, securities or other property and (iii) the liquidation of the Company.
+
+5. Prohibited Transfers . In furtherance of the foregoing, the Company, and any duly appointed transfer agent for the registration or transfer of the securities described therein, are hereby authorized to decline to make any transfer of securities if such transfer would constitute a violation or breach of this Agreement.
+
+6. Amendment . This Agreement may be amended, supplemented or modified only by execution of a written instrument signed by the Company and the Securityholders holding a majority of the aggregate number of shares of Common Stock then held by all Securityholders as to which this Agreement has not been terminated, executed in the same manner as this Agreement and which makes reference to this Agreement.
+
+7. Entire Agreement . This Agreement and the documents or instruments referred to herein embody the entire agreement and understanding of the parties hereto in respect of the subject matter contained herein. There are no restrictions, promises, representations, warranties, covenants or undertakings, other than those expressly set forth or referred to herein or the documents or instruments referred to herein, which collectively supersede all prior agreements and the understandings among the parties hereto with respect to the subject matter contained herein.
+
+8. Binding Effect; Assignment . This Agreement and all of the provisions hereof shall be binding upon and inure to the benefit of the parties hereto and their respective successors and permitted assigns. This Agreement shall not be assigned by operation of Law or otherwise without the prior written consent of the parties hereto, and any assignment without such consent shall be null and void; provided that no such assignment shall relieve the assigning party of its obligations hereunder.
+
+3
+
+9. Governing Law . This Agreement, and all claims or causes of action based upon, arising out of, or related to this Agreement or the transactions contemplated hereby, shall be governed by, and construed in accordance with, the Laws of the State of Texas, without giving effect to principles or rules of conflict of Laws to the extent such principles or rules would require or permit the application of Laws of another jurisdiction.
+
+10. Jurisdiction . Any Legal Proceeding based upon, arising out of or related to this Agreement or the transactions contemplated hereby must be brought in the state courts of the State of Texas located in Dallas County, Texas or the United States District Court for the Northern District of Texas, and each of the parties irrevocably (i) submits to the exclusive jurisdiction of each such court in any such Legal Proceeding, (ii) waives any objection it may now or hereafter have to personal jurisdiction, venue or to convenience of forum, (iii) agrees that all claims in respect of the Legal Proceeding shall be heard and determined only in any such court, and (iv) agrees not to bring any Legal Proceeding arising out of or relating to this Agreement or the transactions contemplated hereby in any other court. Nothing herein contained shall be deemed to affect the right of any party to serve process in any manner permitted by Law or to commence Legal Proceedings or otherwise proceed against any other party in any other jurisdiction, in each case, to enforce judgments obtained in any Legal Proceeding, suit or proceeding brought pursuant to this Section 10 .
+
+11. WAIVER OF JURY TRIAL . EACH PARTY ACKNOWLEDGES AND AGREES THAT ANY CONTROVERSY WHICH MAY ARISE UNDER THIS AGREEMENT AND THE TRANSACTIONS CONTEMPLATED HEREBY IS LIKELY TO INVOLVE COMPLICATED AND DIFFICULT ISSUES, AND THEREFORE EACH SUCH PARTY HEREBY IRREVOCABLY, UNCONDITIONALLY AND VOLUNTARILY WAIVES ANY RIGHT SUCH PARTY MAY HAVE TO A TRIAL BY JURY IN RESPECT OF ANY ACTION, SUIT OR PROCEEDING DIRECTLY OR INDIRECTLY ARISING OUT OF OR RELATING TO THIS AGREEMENT OR ANY OF THE TRANSACTIONS CONTEMPLATED HEREBY.
+
+12. Counterparts . This Agreement (and any joinder to this Agreement) may be executed and delivered (including by facsimile or other electronic transmission) in one or more counterparts, and by the different parties hereto in separate counterparts, each of which when executed shall be deemed to be an original but all of which taken together shall constitute one and the same agreement.
+
+13. Severability . In case any provision in this Agreement shall be held invalid, illegal or unenforceable in a jurisdiction, such provision shall be modified or deleted, as to the jurisdiction involved, only to the extent necessary to render the same valid, legal and enforceable, and the validity, legality and enforceability of the remaining provisions hereof shall not in any way be affected or impaired thereby nor shall the validity, legality or enforceability of such provision be affected thereby in any other jurisdiction. Upon such determination that any term or other provision is invalid, illegal or incapable of being enforced, the parties will substitute for any invalid, illegal or unenforceable provision a suitable and equitable provision that carries out, so far as may be valid, legal and enforceable, the intent and purpose of such invalid, illegal or unenforceable provision.
+
+14. Liability . The liability of any Securityholder hereunder is several (and not joint). Notwithstanding any other provision of this Agreement, in no event will any Securityholder be liable for any other Securityholder’s breach of such other Securityholder’s obligations under this Agreement.
+
+15. Specific Performance . Each Securityholder acknowledges that the Company would be irreparably harmed by any breach of this Agreement and that money damages would be an inadequate remedy. Accordingly, the Company shall be entitled to an injunction or restraining order to prevent breaches of this Agreement and to enforce specifically the terms and provisions hereof, without the requirement to post any bond or other security or to prove that money damages would be inadequate, in addition to any other remedy to which it may be entitled at law or in equity.
+
+[Remainder of page intentionally left blank]
+
+4
+
+IN WITNESS WHEREOF, the parties hereto have executed this Agreement as of the date first above written.
+
+[FRENCHFRY HOLDINGS, INC.] By: Name: Title:
+
+[Signature Page to Lock-Up Agreement]
+
+5
+
+IN WITNESS WHEREOF, the parties hereto have duly executed this Agreement as of the date first above written.
+
+SECURITYHOLDERS: By: Name: Title:
+
+[Signature Page to Lock-Up Agreement]
+
+6
+
+SCHEDULE I
+
+SECURITYHOLDERS
+
+1. | Andrew Wiederhorn
+
+2. | Thayer Wiederhorn
+
+3. | Mason Wiederhorn
+
+4. | Taylor Wiederhorn
+
+5. | Austin Haye
+
+6. | Allen Sussman
+
+7. | Kenneth Kuick
+
+8. | Ron Roe
+
+9. | Mercer Wiederhorn
+
+10. | Jessica Wiederhorn
+
+11. | Victoria Michel
+
+12. | Chris DeWolfe
+
+13. | Jeremy Horn
+
+7
+
+EXHIBIT A
+
+JOINDER TO LOCKUP AGREEMENT
+
+[ ● ], 20__
+
+Reference is made to the Lockup Agreement, dated as of [ ] , 20 [ ] , by and among [FrenchFry Holdings, Inc.] (the “ Company ”) and the Securityholders (as defined therein) from time to time party thereto (as amended, supplemented or otherwise modified from time to time, the “ Lockup Agreement ”). Capitalized terms used but not otherwise defined herein shall have the meanings ascribed to such terms in the Lockup Agreement.
+
+Each of the Company and the undersigned holder of equity interests in the Company (the “ New Securityholder ”) agrees that this Joinder to the Lockup Agreement (this “ Joinder ”) is being executed and delivered for good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged.
+
+The New Securityholder hereby agrees to and does become party to the Lockup Agreement as a Securityholder. This Joinder shall serve as a counterpart signature page to the Lockup Agreement and by executing below, the New Securityholder is deemed to have executed the Lockup Agreement with the same force and effect as if originally named a party thereto.
+
+This Joinder may be executed and delivered (including by facsimile or other electronic transmission) in one or more counterparts, and by the different parties hereto in separate counterparts, each of which when executed shall be deemed to be an original but all of which taken together shall constitute one and the same agreement.
+
+[ Remainder of Page Intentionally Left Blank. ]
+
+8
+
+IN WITNESS WHEREOF, the undersigned have duly executed this Joinder as of the date first set forth above.
+
+[FRENCHFRY HOLDINGS, INC.] By: Name: Title: new securityholder: [●] By: Name: Title:
+
+[Signature Page to Joinder to Lock-Up Agreement]
+
+9

@@ -1,0 +1,58 @@
+{
+  "split": "dev",
+  "packages": 80,
+  "questions": 400,
+  "examples_per_task": {
+    "R1": 80,
+    "R2": 80,
+    "C1": 80,
+    "C3": 80,
+    "C6": 80
+  },
+  "bins": {
+    "8192": {
+      "packages": 27,
+      "min": 8113,
+      "max": 8185,
+      "clean_risks": 9,
+      "clean_override": 9,
+      "unknown": 9
+    },
+    "32768": {
+      "packages": 27,
+      "min": 32481,
+      "max": 32736,
+      "clean_risks": 9,
+      "clean_override": 9,
+      "unknown": 9
+    },
+    "131072": {
+      "packages": 26,
+      "min": 130542,
+      "max": 131046,
+      "clean_risks": 9,
+      "clean_override": 9,
+      "unknown": 8
+    }
+  },
+  "package_tokens_total": 4502680,
+  "unique_sources_used": 36,
+  "C1_counts": {
+    "yes": 27,
+    "no": 27,
+    "not_in_contract": 26
+  },
+  "C3_flag_counts": {
+    "price_change": 24,
+    "liability": 25,
+    "data_sharing": 26,
+    "arbitration": 21,
+    "early_exit": 24,
+    "renewal": 16
+  },
+  "canaries": 0,
+  "all_source_excerpts_reconstructed": true,
+  "all_package_token_counts_independently_verified": true,
+  "all_ground_truths_accepted": true,
+  "all_missing_predictions_rejected": true
+}

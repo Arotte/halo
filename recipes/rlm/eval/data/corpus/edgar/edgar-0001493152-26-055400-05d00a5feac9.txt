@@ -1,0 +1,71 @@
+Exhibit 10.1
+
+ADDENDUM NO. 1 TO DEBT CONVERSION AGREEMENT
+
+This ADDENDUM NO. 1 TO DEBT CONVERSION AGREEMENT (this “Addendum” ) is made and entered into as of November 29, 2026 (the “Addendum Effective Date” ), by and between The Crypto Company , a Nevada corporation (the “Company” ), and AJB Capital Investments LLC , a Delaware limited liability company (together with its successors and permitted assigns, “Holder” and, collectively with the Company, the “Parties” ).
+
+RECITALS
+
+A. The Company and Holder are parties to that certain Debt Conversion Agreement dated as of November 26, 2025 (the “Agreement” ), the Closing of which occurred on December 10, 2025.
+
+B. Section 1.6 of the Agreement (the “Make Whole Provision” ) provides for a make-whole determination on the one-year anniversary of Closing, December 10, 2026 (the “First Anniversary” ), to be repeated, if necessary, on the 18-month and 24-month anniversaries of Closing, in each case against a target of $3,206,614.
+
+C. The Parties wish to measure the make-whole on the First Anniversary solely on the Conversion Shares and Warrant Shares that Holder sold on or before the First Anniversary, to have the resulting dollar amount paid in shares of Common Stock six months later at the VWAP then in effect, and to apply the 18-month and 24-month determinations only to the Conversion Shares and Warrant Shares not so sold.
+
+D. Section 8.8 of the Agreement permits any term of the Agreement to be amended or waived with the written consent of the Company and Holder.
+
+NOW, THEREFORE, in consideration of the mutual covenants set forth herein and other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the Parties agree as follows:
+
+1. Definitions
+
+Capitalized terms used but not defined in this Addendum have the meanings given to them in the Agreement. In addition:
+
+“Per-Share Target” means $3,206,614 divided by 1,190,869,260 (the total number of Conversion Shares and Warrant Shares), or approximately $0.0026927 per share, as proportionately adjusted for any stock split, reverse stock split, stock dividend, combination or similar event.
+
+“Sold Shares” means all Conversion Shares and Warrant Shares sold by Holder from Closing through and including the First Anniversary.
+
+“Sold Share Proceeds” means the total proceeds received by Holder from the sale of the Sold Shares.
+
+“Sold Share Shortfall” means (a) the number of Sold Shares multiplied by the Per-Share Target, minus (b) the Sold Share Proceeds, but not less than zero.
+
+“Remaining Shares” means all Conversion Shares and Warrant Shares (including shares issuable under the Warrant) other than the Sold Shares.
+
+2. First Anniversary Measurement
+
+The make-whole determination under Section 1.6(a) of the Agreement in respect of the First Anniversary shall be measured solely on the Sold Shares, and the amount due shall be the Sold Share Shortfall, which shall be fixed as of, and fully earned by Holder on, the First Anniversary. The Remaining Shares shall not be included in or valued for that determination. Within five (5) business days after the First Anniversary, Holder shall deliver to the Company a written statement of the Sold Shares and the Sold Share Proceeds, together with the broker statements supporting it.
+
+3. Payment in Shares on June 10, 2027
+
+No Make-Whole Shares shall be issued within five (5) business days after the First Anniversary. Instead, within five (5) business days after June 10, 2027, the Company shall issue to Holder a number of shares of Common Stock equal to the Sold Share Shortfall divided by the VWAP for the five (5) Trading Days immediately preceding June 10, 2027 (the “Deferred Make-Whole Shares” ). No interest or other amount accrues on the Sold Share Shortfall. The issuance of the Deferred Make-Whole Shares is subject to the beneficial ownership limitation in Section 1.1 of the Agreement, and any Deferred Make-Whole Shares that cannot be issued because of that limitation shall remain owing to Holder and shall be issued as soon as that limitation permits.
+
+4. 18-Month and 24-Month Determinations
+
+The determinations under Section 1.6(b) of the Agreement on the 18-month anniversary of Closing (June 10, 2027) and, if necessary, the 24-month anniversary of Closing (December 10, 2027) shall be made in accordance with Section 1.6(a) of the Agreement, applied only to the Remaining Shares, as follows:
+
+(a) | the Make Whole Proceeds shall consist only of proceeds received by Holder from the sale of Remaining Shares after the First Anniversary; (b) | the Remaining Shares still held by Holder (including shares issuable under the Warrant) shall be valued at the VWAP for the five (5) Trading Days immediately preceding the applicable anniversary; (c) | the Sold Share Shortfall and the Sold Share Proceeds shall count toward the make-whole, so that the target shall be $3,206,614 minus the sum of (i) the Sold Share Shortfall and (ii) the Sold Share Proceeds (and, for the 24-month determination only, $3,206,614 minus the Sold Share Proceeds); and (d) | except as provided in clause (c), the Sold Shares and the Sold Share Proceeds shall be excluded, and any Make-Whole Shares issued in respect of the 18-month anniversary and the Deferred Make-Whole Shares shall be included in the 24-month determination (their sale proceeds as Make Whole Proceeds and any still held valued at the VWAP), so that no amount is counted or paid more than once.
+
+Any shortfall so determined shall be issued to Holder as Make-Whole Shares in the manner and within the time provided in Section 1.6 of the Agreement.
+
+5. Provisions That Remain Unchanged
+
+Except as expressly set forth in this Addendum, the Agreement and the other Transaction Documents remain unmodified and in full force and effect.
+
+6. Acknowledgment
+
+Holder acknowledges that the measurement and deferred issuance provided in Sections 2 and 3 of this Addendum, provided the Company timely issues the Deferred Make-Whole Shares in accordance with Section 3, are not a breach of, or default or Event of Default under, the Agreement or any other Transaction Document.
+
+7. Condition to Effectiveness
+
+This Addendum is conditioned on the Company receiving at least $100,000 in gross cash proceeds from new capital raised on or after November 23, 2026 and on or before December 21, 2026 (the “Funding Condition” ). On or before December 21, 2026, the Company shall notify Holder in writing, with reasonable supporting evidence, whether the Funding Condition has been met. If the Funding Condition is not met by December 21, 2026, this Addendum shall not go into effect and shall be void, and the Agreement shall continue in full force and effect as if this Addendum had not been entered into. Notwithstanding the preceding sentence, if the Funding Condition is not met, the Make-Whole Shares due under Section 1.6(a) of the Agreement in respect of the First Anniversary shall be calculated as of the First Anniversary and issued within five (5) business days after December 21, 2026, and their issuance within that period shall not be a breach of, or default or Event of Default under, the Agreement or any other Transaction Document, and this sentence shall survive and remain in effect.
+
+8. Miscellaneous
+
+In the event of any conflict between this Addendum and the Agreement, this Addendum shall control. This Addendum is governed by the laws of the State of Nevada, consistent with Section 8.3 of the Agreement. It may be executed in counterparts, and signatures delivered electronically (including by PDF or an electronic signature service) shall be deemed original signatures.
+
+[Signature page follows]
+
+IN WITNESS WHEREOF, the Parties have executed this Addendum No. 1 to Debt Conversion Agreement as of the Addendum Effective Date.
+
+THE CRYPTO COMPANY By: | /s/ Ronald Levy Name: | Ronald Levy Title: | Chief Executive Officer Date: | November 30, 2026
+
+AJB CAPITAL INVESTMENTS LLC By: | AJB Capital Managers LLC, its manager By: | /s/ Simeon Wohlberg Name: | Simeon Wohlberg Title: | Manager Date: | November 29, 2026

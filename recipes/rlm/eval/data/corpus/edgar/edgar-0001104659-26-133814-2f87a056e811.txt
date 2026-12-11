@@ -1,0 +1,241 @@
+Exhibit 10.1
+
+THIS INSTRUMENT AND ANY SECURITIES ISSUABLE PURSUANT HERETO HAVE NOT BEEN REGISTERED UNDER THE SECURITIES ACT OF 1933, AS AMENDED (THE “ SECURITIES ACT ”), OR UNDER THE SECURITIES LAWS OF CERTAIN STATES. THESE SECURITIES MAY NOT BE OFFERED, SOLD OR OTHERWISE TRANSFERRED, PLEDGED OR HYPOTHECATED EXCEPT AS PERMITTED IN THIS SAFE AND UNDER THE ACT AND APPLICABLE STATE SECURITIES LAWS PURSUANT TO AN EFFECTIVE REGISTRATION STATEMENT OR AN EXEMPTION THEREFROM.
+
+REBEL IRON CORPORATION
+
+SERIES B SAFE
+
+(Simple Agreement for Future Equity)
+
+Purchase Amount: Up to $1,000,000 | Date of Issuance: November 25, 2026
+
+THIS CERTIFIES THAT in exchange for the investment by Build & Build, LLC, a wholly-owned subsidiary organized under the laws of Delaware of BNB Plus Corp., a Delaware corporation (the “ Investor ”) of up to US$1,000,000, Rebel Iron Corporation, a Delaware corporation (including any successor to such entity, the “ Corporation ”), hereby issues to the Investor the right to certain shares of the Corporation’s capital stock, subject to the terms described below.
+
+The “ Discount Rate ” is 75%.
+
+See Section 2 also for certain additional defined terms.
+
+1. Events
+
+(a) Equity Financing . If there is an Equity Financing before the termination or conversion of this Safe, on the initial closing of such Equity Financing this Safe will automatically convert into the number of Equity Financing Conversion Shares equal to the Designated Share Amount.
+
+(b) Liquidity Event . If there is a Liquidity Event before the termination or conversion of this Safe, the Investor will automatically be entitled (subject to the liquidation priority set forth in Section 1(f) below) to receive a portion of Proceeds, due and payable to the Investor immediately prior to, or concurrent with, the consummation of such Liquidity Event, equal to the greater of (i) the Purchase Amount (the “ Cash-Out Amount ”) or (ii) the amount payable on a number of Common Shares equal to the Transaction Share Amount (the “ Conversion Amount ”). If any of the Corporation’s securityholders are given a choice as to the form and amount of Proceeds to be received in a Liquidity Event, the Investor will be given the same choice, provided that the Investor may not choose to receive a form of consideration that the Investor would be ineligible to receive as a result of the Investor’s failure to satisfy any requirement or limitation generally applicable to the Corporation’s securityholders, or under any applicable laws. For purposes of determining the Conversion Amount, the amount payable on the Transaction Share Amount shall be calculated by reference to the consideration actually distributable in respect of Common Shares in the applicable Liquidity Event, without any further application of the Discount Rate, and after giving effect to the liquidation preferences and other distribution priorities applicable to such Liquidity Event.
+
+(c) Notwithstanding the foregoing, in connection with a Change of Control intended to qualify as a tax-free reorganization, the Corporation may reduce the cash portion of Proceeds payable to the Investor by the amount determined by its board of directors in good faith for such Change of Control to qualify as a tax-free reorganization for U.S. federal income tax purposes, provided that such reduction (A) does not reduce the total Proceeds payable to such Investor and (B) is applied in the same manner and on a pro rata basis to all securityholders who have equal priority to the Investor under Section 1(f).
+
+(d) Conversion Documentation . In connection with the automatic conversion of this Safe into Conversion Shares, the Investor will execute and deliver to the Corporation all of the transaction documents related to the Equity Financing; provided, that, in the case of a conversion in connection with an Equity Financing, such documents are the same documents to be entered into with the purchasers of Offered Shares, with appropriate variations for the Equity Financing Conversion Shares, if applicable.
+
+(e) Dissolution Event . If there is a Dissolution Event before the termination or conversion of this Safe, the Investor will automatically be entitled (subject to the liquidation priority set forth in Section 1(f) below) to receive a portion of Proceeds equal to the Cash-Out Amount, due and payable to the Investor immediately prior to the consummation of the Dissolution Event.
+
+(f) Liquidation Priority . In a Liquidity Event or Dissolution Event, this Safe is intended to operate like standard non-participating Preferred Shares. The Investor’s right to receive its Cash-Out Amount is:
+
+(i) Junior to payment of outstanding indebtedness and creditor claims, including contractual claims for payment and convertible promissory notes (to the extent such convertible promissory notes are not actually or notionally converted into Shares);
+
+(ii) On par with payments for other SAFEs, and if the applicable Proceeds are insufficient to permit full payments to the Investor and such other Safes, the applicable Proceeds will be distributed pro rata to the Investor and such other Safes in proportion to the full payments that would otherwise be due; and
+
+(iii) Senior to payments for Preferred Shares and Common Shares.
+
+The Investor’s right to receive its Conversion Amount is (A) on par with payments for Common Shares and other Converting Securities and/or Preferred Shares who are also receiving Conversion Amounts or Proceeds on a similar as-converted to Common Shares basis, and (B) junior to payments described in clauses (i) and (ii) above (in the latter case, to the extent such payments are Cash-Out Amounts or similar liquidation preferences).
+
+(g) Purchase Amount Increase. The Purchase Amount may be increased to an aggregate amount (including the initial Purchase Amount) not in excess of US$1,000,000, as follows:
+
+(i) Accounting Fee Reimbursement. For a period beginning on the Date of Issuance and continuing through February 28, 2027 the Investor shall reimburse the Corporation for the documented fees and expenses of an independent registered public accounting firm or other professionals, in an amount not to exceed US$250,000, solely to the extent that such fees and expenses are incurred in connection with the accounting or other public company-related documentation requirements for this SAFE or other potential transactions among the Investor and the Corporation that are agreed in writing. The Investor shall pay each such reimbursement within fifteen (15) business days after receipt of the applicable invoice and reasonable supporting documentation, and may, at its election, pay any such amount directly to such accounting firm or other entity. Each amount so paid shall thereupon comprise part of the Purchase Amount.
+
+- 2 -
+
+(h) Termination . This Safe will automatically terminate (without relieving the Corporation of any obligations arising from a prior breach of or non-compliance with this Safe) immediately following the earliest to occur of: (i) the issuance of Conversion Shares to the Investor pursuant to the conversion of this Safe under Section 1(a); or (ii) the payment, or setting aside for payment, of amounts due the Investor pursuant to Section 1(b) or Section 1(e).
+
+2. Definitions
+
+“ Change of Control ” means (i) a transaction or series of related transactions in which any “person” or “group” (within the meaning of Sections 13(d) and 14(d) of the Securities Exchange Act of 1934, as amended) becomes the “beneficial owner” (as defined in Rule 13d-3 under the Securities Exchange Act of 1934, as amended), directly or indirectly, of more than 50% of the outstanding voting securities of the Company or of any Material Subsidiary having the right to vote for the election of members of the board of directors, board of managers or equivalent governing body of such entity; (ii) any reorganization, merger or consolidation of the Company or of any Material Subsidiary, other than a transaction or series of related transactions in which the holders of the voting securities of such entity outstanding immediately prior to such transaction or series of related transactions retain, immediately after such transaction or series of related transactions, at least a majority of the total voting power represented by the outstanding voting securities of such entity or such other surviving or resulting entity; or (iii) a sale, lease, exclusive license or other disposition, in a single transaction or series of related transactions, of all or substantially all of the assets of the Company and its subsidiaries, taken as a whole, or of any Material Subsidiary; provided that no transaction solely among the Company and one or more of its wholly-owned subsidiaries shall constitute a Change of Control.
+
+“ Common Shares ” means shares of Common Stock of the Corporation, and any securities issued in substitution or exchange for Common Shares, including in connection with a reorganization or recapitalization transaction that is not a Change of Control.
+
+“ Corporation Capitalization ” is calculated in the case of conversion in connection with an Equity Financing, as of immediately prior to the Equity Financing and (without double-counting, in each case calculated on an as-converted to Common Share basis):
+
+● Includes all Shares issued and outstanding;
+
+● Includes all (i) issued and outstanding Options and (ii) Promised Options;
+
+● Includes all Converting Securities; and
+
+● Includes the Unissued Option Pool, except that any increase to the Unissued Option Pool in connection with the Equity Financing will only be included to the extent that the number of Promised Options exceeds the Unissued Option Pool prior to such increase.
+
+“Conversion Shares ” means Equity Financing Conversion Shares.
+
+“ Converting Securities ” includes this Safe, other Series B SAFEs, and other convertible securities issued by the Corporation, including but not limited to: (i) other Safes; (ii) convertible promissory notes and other convertible debt instruments; and (iii) convertible securities that have the right to convert into Shares, but excluding Options.
+
+- 3 -
+
+“ Date of Issuance ” means the date first written above.
+
+“ Designated Share Amount ” means the number of Shares equal to the greater of (a) the amount calculated by dividing the Purchase Amount by the Discount Price and (b) the amount calculated by multiplying (i) the number of Shares included in Corporation Capitalization, excluding Shares issuable upon conversion of this Safe, by (ii) a fraction, the numerator of which is the Purchase Amount and the denominator of which is the Valuation Cap minus the Purchase Amount.
+
+“ Direct Listing ” means the Corporation’s initial listing of its Common Shares (other than Common Shares not eligible for resale under Rule 144 under the Securities Act) on a national securities exchange by means of an effective registration statement on Form S-1 filed by the Corporation with the SEC that registers Shares of Common Stock of the Corporation for resale. For the avoidance of doubt, a Direct Listing will not be deemed to be an underwritten offering and will not involve any underwriting services.
+
+“ Discount Price ” means the lowest price per share of the Offered Shares sold in the Equity Financing multiplied by the Discount Rate.
+
+“ Dissolution Event ” means (i) a voluntary termination of operations, (ii) a general assignment for the benefit of the Corporation’s creditors or (iii) any other liquidation, dissolution or winding up of the Corporation ( excluding a Liquidity Event), whether voluntary or involuntary.
+
+“ Dividend Amount ” means, with respect to any date on which the Corporation pays a dividend on its outstanding Common Shares, the amount of such dividend that is paid per Common Share multiplied by (x) the Purchase Amount divided by (y) the Liquidity Price (treating the record date for the dividend as a Liquidity Event solely for purposes of calculating such Liquidity Price).
+
+“ Equity Financing ” means a bona fide transaction or series of transactions with the principal purpose of raising capital, pursuant to which the Corporation issues and sells Preferred Stock of the Corporation at a fixed valuation, including but not limited to, a pre-money or post-money valuation.
+
+“ Equity Financing Conversion Shares ” means the Shares of Preferred Stock issued to the Investor in an Equity Financing, having the identical rights, privileges, preferences, seniority, liquidation multiple and restrictions as the Series CORP CONVERSION Preferred Shares, except that, any price-based preferences or rights (such as the per Share liquidation amount, initial conversion price and per Share dividend amount) will be based on the Safe Conversion Price, provided, however, that if the rights, privileges, preferences or protections of the Offered Shares issued in such Equity Financing are, in the reasonable judgment of the Investor, more favorable in any respect than those of the Series CORP CONVERSION Preferred Shares, the Investor may elect, by written notice to the Corporation delivered at least two (2) business days prior to the initial closing of such Equity Financing, to receive in lieu thereof shares of a series of Preferred Stock having rights, privileges, preferences, seniority, liquidation multiple and restrictions identical to those of the Offered Shares, except that the per share liquidation preference and the initial conversion price for purposes of price-based anti-dilution protection and dividend rights shall be based on the Safe Conversion Price; and provided further , however , that notwithstanding the foregoing or anything else to the contrary, such terms shall in no event result in Investor receiving or being eligible to receive a greater number of Shares than the Designated Share Amount.
+
+“ Exclusivity Agreement ” means the Exclusivity and Alignment Agreement, dated as of the Date of Issuance, between the Corporation and BNB Plus Corp.
+
+- 4 -
+
+“ Initial Public Offering ” means the closing of the Corporation’s first firm commitment underwritten initial public offering of Common Shares pursuant to a registration statement filed under the Securities Act.
+
+“ Liquidity Capitalization ” is calculated as of immediately prior to the Liquidity Event, and (without double-counting, in each case calculated on an as-converted to Common Stock basis):
+
+● Includes all Shares issued and outstanding;
+
+● Includes all (i) issued and outstanding Options and (ii) to the extent receiving Proceeds, Promised Options;
+
+● Includes all Converting Securities, excluding Converting Securities which are (1) being paid Cash Out Amounts or similar liquidation preference payments in lieu of Conversion Amounts or similar as-converted payments, or (2) otherwise not entitled to receive proceeds; and
+
+● Excludes the Unissued Option Pool.
+
+“ Liquidity Event ” means a Change of Control, a Direct Listing or an Initial Public Offering.
+
+“ Liquidity Price ” means the price per Share equal to the fair market value of the Common Stock at the time of the Liquidity Event, as determined by reference to the purchase price payable in connection with such Liquidity Event, multiplied by the Discount Rate.
+
+“ Material Subsidiary ” means (a) GlobalStake Infrastructure LLC and (b) any other direct or indirect subsidiary of the Company that, together with its subsidiaries, accounts for 20% or more of the consolidated total assets or consolidated revenues of the Corporation and its subsidiaries as of the end of, or for, the most recently completed fiscal year, and in each case any successor thereto.
+
+“ Offered Shares ” means the Shares of Preferred Stock issued to the investors investing new money in the Corporation generally in connection with the initial closing of the Equity Financing.
+
+“ Options ” includes options, restricted share awards or purchases, restricted Shares, RSUs, warrants or similar securities, vested or unvested, but excluding Converting Securities and excluding SARs, sale bonus rights and other phantom equity or similar rights.
+
+“ Preferred Stock ” means a preferred stock of the Corporation, whether now existing or hereafter created, designated as a “Preferred Stock” and having the privileges, preference, duties, liabilities, obligations and rights set forth in the certificate of incorporation .
+
+- 5 -
+
+“ Proceeds ” means cash and/or other assets (including without limitation stock consideration) that are proceeds from the Liquidity Event or the Dissolution Event, as applicable, and legally available for distribution to the Corporation’s equity holders.
+
+“ Promised Options ” means promised but ungranted Options that are the greater of those (i) promised pursuant to agreements or understandings made prior to the execution of, or in connection with, the term sheet or letter of intent for the Equity Financing or Liquidity Event, as applicable (or the initial closing of the Equity Financing or consummation of the Liquidity Event, if there is no term sheet or letter of intent), or (ii) in the case of a Liquidity Event, treated as outstanding Options in the calculation of the distribution of the Proceeds.
+
+“ Purchase Amount ” means the aggregate amount actually invested by Investor pursuant to this SAFE. At the closing of this SAFE, the initial Purchase Amount shall be US$750,000, payable in immediately available funds, provided, however, that the Purchase Amount may be increased to an aggregate amount not in excess of US$1,000,000 pursuant to and in accordance with Section 1(g).
+
+“ Requisite Majority ” refers to holders of outstanding Series B SAFEs whose Safes have aggregate Purchase Amounts greater than 50% of the total Purchase Amounts of all outstanding Series B SAFEs.
+
+“ Safe ” means Series B SAFEs and/or any Simple Agreement for Future Equity instrument containing a future right to Shares, similar in form to this instrument, purchased by investors for the purpose of funding the Corporation’s business operations. References to “this Safe” mean this specific instrument.
+
+“ Safe Conversion Price ” means the Purchase Amount divided by the Designated Share Amount.
+
+“ Securities Act ” means the Securities Act of 1933, as amended.
+
+“ Series CORP CONVERSION Preferred Shares ” means the Preferred Shares designated as such pursuant to the Corporation’s Certificate of Incorporation.
+
+“ Shares ” means shares of Preferred Stock or Common Stock of the Corporation, including, without limitation, the “ Common Shares ” and the “ Preferred Shares ,” and any securities issued to holders of Shares in substitution or exchange therefor, including in connection with a reorganization or recapitalization transaction that is not a Change of Control.
+
+“ Transaction Share Amount ” means the number of Shares equal to the greater of (a) the amount calculated by dividing the Purchase Amount by the Liquidity Price and (b) the amount calculated by multiplying (i) the number of Shares included in Liquidity Capitalization, excluding Shares issuable upon conversion of this Safe and calculated for purposes of this definition as though all Converting Securities were converting into Shares in connection with the Liquidity Event, regardless of whether any such Converting Securities are actually receiving Cash Out Amounts or similar liquidation preference payments, by (ii) a fraction, the numerator of which is the Purchase Amount and the denominator of which is the Valuation Cap minus the Purchase Amount.
+
+“ Unissued Option Pool ” means all Shares that are reserved, available for future grant and not subject to any outstanding Options or Promised Options (but in the case of a Liquidity Event, only to the extent Proceeds are payable on such Promised Options) under any equity incentive or similar Corporation plan.
+
+- 6 -
+
+“ Valuation Cap ” means the value of the Corporation’s equity in an amount equal to $30,000,000.
+
+“ Valuation Date ” means the Date of Issuance, immediately prior to the funding of the initial Purchase Amount.
+
+3. Corporation Representations
+
+(a) The Corporation is a corporation duly organized, validly existing and in good standing under the laws of its state of incorporation, and has the power and authority to own, lease and operate its properties and carry on its business as now conducted.
+
+(b) The execution, delivery and performance by the Corporation of this Safe is within the power of the Corporation and has been duly authorized by all necessary actions on the part of the Corporation (subject to section 3(d)). This Safe constitutes a legal, valid and binding obligation of the Corporation, enforceable against the Corporation in accordance with its terms, except as limited by bankruptcy, insolvency or other laws of general application relating to or affecting the enforcement of creditors’ rights generally and general principles of equity. To its knowledge, the Corporation is not in violation of (i) its current certificate of incorporation or bylaws, (ii) any material statute, rule or regulation applicable to the Corporation or (iii) any material debt or contract to which the Corporation is a party or by which it is bound, where, in each case, such violation or default, individually, or together with all such violations or defaults, could reasonably be expected to have a material adverse effect on the Corporation.
+
+(c) The performance and consummation of the transactions contemplated by this Safe do not and will not: (i) violate any material judgment, statute, rule or regulation applicable to the Corporation; (ii) result in the acceleration of any material debt or contract to which the Corporation is a party or by which it is bound; or (iii) result in the creation or imposition of any lien on any property, asset or revenue of the Corporation or the suspension, forfeiture, or nonrenewal of any material permit, license or authorization applicable to the Corporation, its business or operations.
+
+(d) No consents or approvals are required in connection with the performance of this Safe, other than: (i) the Corporation’s corporate approvals; (ii) any qualifications or filings under applicable securities laws; and (iii) necessary corporate approvals for the authorization of Conversion Shares issuable pursuant to Section 1.
+
+(e) To its knowledge, the Corporation owns or possesses (or can obtain on commercially reasonable terms) sufficient legal rights to all patents, trademarks, service marks, trade names, copyrights, trade secrets, licenses, information, processes and other intellectual property rights necessary for its business as now conducted and as currently proposed to be conducted, without any conflict with, or infringement of the rights of, others.
+
+- 7 -
+
+(f) The Corporation has made available to the Investor a true and complete statement of the capitalization of the Corporation as of the Date of Issuance, including (i) all issued and outstanding Shares, by class and series, and the holders thereof; (ii) all outstanding Options and Promised Options; (iii) all Converting Securities, including outstanding Safes (including all Series CORP CONVERSION and Series B SAFEs), convertible promissory notes and other securities convertible into or exchangeable for Shares, together with the holder, purchase amount, valuation cap, discount and any side letter or other rights of each; and (iv) SARs, sale bonus rights and other phantom equity or similar rights, together with the holder and terms of the right. Except as set forth thereon, there are no outstanding rights, agreements or commitments of any kind to issue, sell or repurchase any Shares or securities convertible into Shares. All outstanding Shares have been duly authorized and validly issued, are fully paid and nonassessable, and were issued in all material respects in compliance with applicable securities laws. The Corporation owns, beneficially and of record, 100% of the outstanding equity interests of GlobalStake Infrastructure LLC (“ GlobalStake ”), free and clear of all liens and encumbrances, and has not granted any person any right to acquire any equity interest in, or all or substantially all of the assets of, GlobalStake.
+
+4. Investor Representations
+
+(a) The Investor has full legal capacity, power and authority to execute and deliver this Safe and to perform its obligations hereunder. This Safe constitutes a valid and binding obligation of the Investor, enforceable in accordance with its terms, except as limited by bankruptcy, insolvency or other laws of general application relating to or affecting the enforcement of creditors’ rights generally and general principles of equity.
+
+(b) The Investor is an accredited investor as such term is defined in Rule 501 of Regulation D under the Securities Act. The Investor has been advised that this Safe and the underlying securities have not been registered under the Securities Act, or any state securities laws and, therefore, cannot be resold unless they are registered under the Securities Act and applicable state securities laws or unless an exemption from such registration requirements is available. The Investor is purchasing this Safe and the securities to be acquired by the Investor hereunder for its own account for investment, not as a nominee or agent, and not with a view to, or for resale in connection with, the distribution thereof, and the Investor has no present intention of selling, granting any participation in, or otherwise distributing the same. The Investor has such knowledge and experience in financial and business matters that the Investor is capable of evaluating the merits and risks of such investment, is able to incur a complete loss of such investment without impairing the Investor’s financial condition and is able to bear the economic risk of such investment for an indefinite period of time.
+
+(c) No “bad actor” disqualifying event described in Rule 506(d)(1)(i)-(viii) of Regulation D (17 CFR § 230.506(d)(1)(i)-(viii)) (a “ Disqualification Event ”) is applicable to the Investor, except for a Disqualification Event as to which 506(d)(2)(ii) or (iii) or (d)(3) is applicable.
+
+(d) Investor has had an opportunity to discuss the Corporation’s business, management, financial affairs and the terms and conditions of the offering of this Safe with the Corporation’s management.
+
+- 8 -
+
+(e) Investor:
+
+(i) | has not been convicted of, or agreed to enter into, a pretrial diversion or similar program in connection with the prosecution of, an offense under the Foreign Corrupt Practices Act of 1977 (United States), and any rules and regulations thereunder, similar Laws of other jurisdictions, anti-money laundering obligations, and anti-terrorist financing obligations under the Law of United States, or Investor’s jurisdiction,
+
+(ii) | is not described or designated in the Specifically Designated Nationals and Blocked Persons List of the U.S. Department of Treasury Office of Foreign Assets Control, Section I of the U.S. Anti-Terrorism Order, the Regulations Establishing a List of Entities under s.83.05(1) of the Criminal Code of Canada, any regulations promulgated under Canada’s Special Economic Measures Act, United Nations Act, Justice for Victims of Corrupt Foreign Officials Act, Freezing of Assets of Corrupt Foreign Officials Act, or the United Nations Security Council Consolidated Sanctions List; and
+
+(iii) | Without limiting the generality of the foregoing, is not owned or controlled by, or acting on behalf of, any Person who is, identified on any list of prohibited parties under any Law or by any governmental authorities, such as any lists maintained by the United Nations Security Council, the U.S. government (including the U.S. Treasury Department’s Specially Designated Nationals list and Foreign Sanctions Evaders list), the Canadian government, the European Union (EU) or its member states, and the government of Investor’s home country. Investor is not, and is not owned or controlled by, or acting on behalf of, any Person who is, located, ordinarily resident, organized, established, or domiciled in Cuba, Iran, North Korea, Sudan, Syria, the Crimea region of Ukraine (including Sevastopol) or any other country or jurisdiction against which the U.S. or Canada maintains comprehensive economic sanctions or an arms embargo.
+
+5. Miscellaneous
+
+(a) Any provision of this Safe may be amended, waived or modified by written consent of the Corporation and the Requisite Majority, provided that: (A) except during the period of time in which the Investor is the sole holder of a Series B Safe, the Purchase Amount may not be amended, waived or modified in this manner, (B) such amendment, waiver or modification treats all such holders in the same manner, and (C) Sections 1, 5(k), 5(l), 5(m) and 5(n) and the definitions of “Discount Rate,” “Valuation Cap” and “Change of Control” may not be amended, waived or modified without the written consent of the Investor.
+
+- 9 -
+
+(b) Any notice required or permitted by this Safe will be deemed sufficient when delivered personally or by overnight courier or sent by email to the relevant address listed on the signature page, or 48 hours after being deposited in the U.S. mail as certified or registered mail with postage prepaid, addressed to the party to be notified at such party’s address listed on the signature page, as subsequently modified by written notice.
+
+(c) The Investor is not entitled, as a holder of this Safe, to vote or be deemed a holder of Shares for any purpose other than tax purposes, nor will anything in this Safe be construed to confer on the Investor, as such, any rights of a Corporation stockholder or rights to vote for the election of directors or on any matter submitted to Corporation members or stockholders, or to give or withhold consent to any Corporation action or to receive notice of meetings, or to receive subscription rights (except as provided in 5(l)) or otherwise until Conversion Shares have been issued on the terms described in Section 1. However, if the Corporation pays a dividend on outstanding Shares (that is not payable in Shares) while this Safe is outstanding, the Corporation will pay the Dividend Amount to the Investor at the same time.
+
+(d) Neither this Safe nor the rights in this Safe are transferable or assignable, by operation of law or otherwise, by either party without the prior written consent of the other, such consent not to be unreasonably withheld; provided , however , that the Investor may assign this Safe, without the consent of the Corporation, to BNB Plus Corp. or to any entity that directly or indirectly controls, is controlled by or is under common control with the Investor; provided , further however , that no such transfer shall be made to any such entity (other than BNB Plus Corp) whose primary business is the operation of digital asset infrastructure in competition with GlobalStake. The Investor further understands that, in connection with the issuance to the Investor of the Conversion Shares, the Investor will be required to enter into such stockholder agreements as the board of directors may deem necessary or advisable, which agreements will contain among other things voting requirements and restrictions on transfer and sale.
+
+(e) In the event any one or more of the provisions of this Safe is for any reason held to be invalid, illegal or unenforceable, in whole or in part or in any respect, or in the event that any one or more of the provisions of this Safe operate or would prospectively operate to invalidate this Safe, then and in any such event, such provision(s) only will be deemed null and void and will not affect any other provision of this Safe and the remaining provisions of this Safe will remain operative and in full force and effect and will not be affected, prejudiced, or disturbed thereby.
+
+(f) The parties hereto agree that irreparable harm would occur in the event any provision of this Agreement was not performed in accordance with the terms hereof and that the each party shall be entitled to seek an injunction or injunctions to prevent breaches of this Agreement and to enforce specifically the terms and provisions of this Agreement in addition to any other remedy to which it is entitled at law or in equity.
+
+- 10 -
+
+(g) This Safe may be executed and/or delivered in two or more counterparts, each of which (including, without limitation, counterparts executed and/or delivered by facsimile, e-mail or other electronic means) shall constitute the executing party’s original binding agreement, but all of which together shall constitute one and the same instrument. Counterparts may be delivered and/or executed via facsimile, electronic mail (including pdf or any electronic signature complying with the U.S. federal ESIGN Act of 2000, e.g., www.docusign.com) or other electronic means and any counterpart so delivered and/or executed shall be deemed to have been duly and validly delivered and executed and be valid and effective for all purposes.
+
+(h) All rights and obligations hereunder will be governed by the laws of the State of Delaware, without regard to the conflicts of law provisions of such jurisdiction.
+
+(i) Each of the Investor and Corporation hereby irrevocably and unconditionally submits to the jurisdiction of the courts of the State of New York and of the federal courts, in each case sitting in New York County in the State of New York, in any action or proceeding directly or indirectly arising out of or relating to this Agreement or the transactions contemplated hereby (whether based in contract, tort, equity or any other theory). Each of the Investor and Corporation hereby agrees that all actions or proceedings arising out of or relating to this Agreement must be litigated exclusively in any such State or, to the extent permitted by law, federal court, that sits in New York County in the State of New York (other than actions to enforce in other jurisdictions judgments or orders rendered by such state and/or federal courts), and accordingly, each party irrevocably waives any objection which it may now or hereafter have to the laying of the venue of any such action or proceeding in any such court. Each of the Investor and Corporation further irrevocably consents to service of process in the manner provided for notices in Section 5(b). Nothing in this Agreement will affect the right of any party to this Agreement to serve process in any other manner permitted by law. TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, EACH SIDE WAIVES ANY RIGHT TO TRIAL BY JURY.
+
+(j) The parties acknowledge and agree that for United States federal and state income tax purposes this Safe is, and at all times has been, intended to be characterized as an equity security, and more particularly as common equity securities interests for purposes of Sections 304, 305, 306, 354, 368, 1036 and 1202 of the Internal Revenue Code of 1986, as amended. Accordingly, the parties agree to treat this Safe consistent with the foregoing intent for all United States federal and state income tax purposes (including, without limitation, on their respective tax returns or other informational statements).
+
+(k) If, prior to termination of this Safe, the Corporation issues any Safe or other Converting Security on terms more favorable to the holder than those of this Safe (including a lower valuation cap, a greater discount, or additional rights), the Corporation will promptly notify the Investor and, at the Investor’s election, amend this Safe to incorporate such terms.
+
+(l) In connection with the Equity Financing in which this Safe converts, the Investor shall have the right, but not the obligation, to purchase up to its Pro Rata Share of the Offered Shares at the same price and on the same terms as the other purchasers of Offered Shares. “Pro Rata Share” means the ratio of (i) the number of Conversion Shares issuable to the Investor upon conversion of this Safe to (ii) the Corporation Capitalization. The Corporation shall give the Investor written notice of the price and material terms of the Equity Financing at least five (5) business days before its initial closing, and the Investor may exercise its right by written notice within three (3) business days after receipt. Notwithstanding Section 1(g), this Section 5(l) shall survive the conversion of this Safe until the final closing of the Equity Financing.
+
+- 11 -
+
+(m) The Corporation may use the Purchase Amount for any lawful corporate purpose of the Corporation, GlobalStake, or their respective subsidiaries and affiliates, including, without limitation, working capital, operating expenses, capital expenditures, investments, acquisitions, strategic initiatives, or other business activities, in each case as determined by the Corporation in its sole and absolute discretion.
+
+(n) If the Investor or any of its affiliates acquires GlobalStake or all or substantially all of its assets pursuant to a Change of Control prior to the termination of this Safe, the parties acknowledge and agree that any amount otherwise payable to the Investor pursuant to Section 1(b) shall be taken into account in determining the aggregate consideration payable in connection with such transaction, including through an adjustment to such consideration or other economically equivalent arrangement, in each case without double-counting, as provided in the definitive agreements governing such transaction. Any amount so taken into account shall be deemed satisfied and discharged under this Safe to the corresponding extent, without duplication of any adjustment otherwise reflected in the determination of such consideration. In addition, in connection with any potential strategic transaction between BNB Plus and the Corporation, GlobalStake or any of their respective affiliates, however structured, the parties agree that the respective equity values of the Corporation and BNB Plus used to determine the relative interests of the parties shall be determined as of the Valuation Date, without benefit or cost to either party for the receipt or investment of the Purchase Amount under this Safe.
+
+( Signature page follows )
+
+- 12 -
+
+IN WITNESS WHEREOF, the undersigned have caused this Safe to be duly executed and delivered.
+
+REBEL IRON CORPORATION
+
+By: | /s/ Richard Shorten
+
+Richard Shorten
+
+Chief Executive Officer
+
+Address: | 1209 Orange Street, Wilmington DE 19801 Email: | ***
+
+INVESTOR:
+
+Build & Build, LLC By: | /s/ Clay Shorrock Name: | Clay Shorrock Title: | CEO
+
+Address: | 25 Health Sciences Dr., Stony Brook NY 11790
+
+Email: | ***
+
+Signature Page to Rebel Iron Corporation – Series B SAFE

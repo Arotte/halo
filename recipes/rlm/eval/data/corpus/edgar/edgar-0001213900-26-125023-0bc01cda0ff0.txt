@@ -1,0 +1,133 @@
+Exhibit 10.1
+
+CONTRIBUTION AGREEMENT
+
+THIS CONTRIBUTION AGREEMENT (this “ Agreement ”), dated as of November 23, 2026, is entered into between S TRATUM H OLDINGS C ORP . , a Nevada corporation (the “ Transferor ”), and LR H OLDINGS G ROUP I NC . , a Delaware corporation (the “ Transferee ”). Each of Transferor and Transferee are sometimes referred to in this Agreement individually as a “ Party ” and, collectively, as the “ Parties .”
+
+RECITALS
+
+A. The Transferee is a wholly owned subsidiary of the Transferor, and the Transferor desires to transfer to the Transferee, and the Transferee desires to accept from the Transferor, the rights of the Transferor in and to the Contributed Equity and the Contributed Assets (each as defined below), in exchange for equity interests in the Transferee and the assumption by the Transferee of the Assumed Liabilities (as defined below), in each case subject to the terms and conditions set forth in this Agreement (the “ Contribution ”).
+
+B. The Parties intend that the Contribution qualify as a tax-free transaction pursuant to Section 351 of the Internal Revenue Code of 1986, as amended.
+
+AGREEMENT
+
+NOW, THEREFORE, in consideration of the mutual covenants and agreements hereinafter set forth and for other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the Parties hereto agree as follows:
+
+1. Contributions . On the terms and subject to the conditions set forth in this Agreement, as of the Closing (as defined below), the Transferor hereby contributes, transfers, assigns, conveys, and delivers to the Transferee, and the Transferee hereby acquires and accepts from the Transferor, all of the Transferor’s right, title, and interest in, to, and under (a) the equity interests in the entities (the “ Acquired Entities ”) set forth on Schedule A attached hereto (collectively, the “ Contributed Equity ”), including all voting, consent, economic and any other rights now or hereafter existing and associated with ownership of the Contributed Equity, and (b) the assets of the Transferor set forth on Schedule B attached hereto (collectively, the “Contributed Assets”). Notwithstanding any provision to the contrary contained herein, all assets of the Transferor except those set forth on Schedule B attached hereto are expressly excluded from the Contribution and are not considered Contributed Assets hereunder.
+
+2. Assumption Of Liabilities . The Contribution is subject to the assumption by the Transferee of all liabilities and obligations of the Transferor’s Contributed Assets (whether currently existing or hereinafter created) (each, a “ Liability ”) to the extent exclusively or primarily resulting from, relating to, or arising out of the Contributed Assets, other than the Excluded Liabilities (as defined below) (collectively, the “ Assumed Liabilities ”). Subject to the terms and conditions set forth herein, as of the Closing, the Transferee hereby assumes and shall perform, pay, and discharge the Assumed Liabilities when due. Nothing contained herein shall prevent the Transferee or its affiliates from contesting in good faith any of the Assumed Liabilities with any third-party obligee. Other than the Assumed Liabilities, the Transferee shall not assume or become obligated with respect to any Liabilities of the Transferor (including the Excluded Liabilities), all of which shall remain the sole responsibility of the Transferor. Notwithstanding any provision to the contrary contained herein, the Assumed Liabilities do not include, and the Transferee shall not have any liability or obligation with respect to, the following Liabilities of the Transferor, all of which are expressly excluded from the Contribution and are not considered Assumed Liabilities hereunder: (a) all liabilities, obligations, and responsibilities arising out of or related to the Transferor’s status as a public company, including, but not limited to: (i) compliance with securities laws and regulations (e.g., the Securities Exchange Act of 1934, as amended), (ii) filings and disclosures with the U.S. Securities and Exchange Commission, and (iii) obligations arising under the Transferor’s public stock listings, stockholder relations, and any related governance obligations; (b) any contracts, agreements, or commitments that do not relate to the Contributed Assets; (c) all tax liabilities attributable to the Transferor; (d) any liabilities arising from or relating to any breach, default or failure by the Transferor to perform any covenants or obligations required to be performed by the Transferor; and (e) any pending or potential claims, litigation, investigations, or disputes that relate to the Transferor’s activities as a public company, any assets of the Transferor that are not Contributed Assets, or the other Excluded Liabilities described in this section (collectively, the “ Excluded Liabilities ”).
+
+3. Consideration . In consideration for the Contributed Assets, the Transferee shall, at the Closing, issue to the Transferor 999 shares of the Common Stock, par value $0.0001 per share, of the Transferee (the “ Subsidiary Equity ”), free and clear of all liens, and assume the Assumed Liabilities. Upon issuance by the Transferee of the Subsidiary Equity to the Transferor, the Subsidiary Equity shall be duly authorized and validly issued, fully paid, and non-assessable.
+
+4. Closing .
+
+(a) Closing Date . The closing of the transactions contemplated by this Agreement (the “ Closing ”) shall take place simultaneously with the execution of this Agreement on the date hereof remotely by electronic exchange of documents and signatures.
+
+(b) Closing Deliverables . At the Closing:
+
+(i) the Transferor shall deliver to the Transferee stock certificates (if any) evidencing the Contributed Equity, or if any such shares are uncertificated, appropriate evidence of book-entry ownership, in each case duly endorsed for transfer or accompanied by duly executed stock powers, and/or other customary instruments of transfer, each in form reasonably acceptable to the Transferee;
+
+(ii) the Transferor shall deliver to the Transferee fully executed documents of conveyance to effect the contribution of the Contributed Assets to the Transferee, each in a form reasonably acceptable to the Transferee; and
+
+(iii) the Transferee shall issue the Subsidiary Equity to the Transferor.
+
+5. Representations and Warranties of the Transferor . The Transferor represents and warrants to the Transferee that the statements contained in this Section 5 are true and correct as of the date hereof.
+
+(a) Organization of Transferor . The Transferor is a corporation duly organized, validly existing, and in good standing under the laws of the State of Nevada.
+
+(b) Authority . The Transferor has all requisite power and authority, and has obtained all necessary corporate approvals, to execute and deliver this Agreement, to carry out its obligations hereunder, and to consummate the transactions contemplated hereby. This Agreement has been duly executed and delivered by the Transferor and (assuming due authorization, execution, and delivery by the Transferee) shall constitute the Transferor’s legal, valid, and binding obligation, enforceable against it in accordance with its terms (except as such enforceability may be limited by any bankruptcy, insolvency, reorganization, moratorium, fraudulent conveyance, or other similar laws affecting the enforcement of creditors’ rights generally or by general principles of equity).
+
+2
+
+(c) Title to Contributed Equity . The Transferor is the sole record and beneficial owner of the Contributed Equity, free and clear of all liens. Upon delivery to the Transferee at the Closing of the certificates (if any) or other instruments or evidence of ownership representing the Contributed Equity and the related stock powers or other instruments of transfer, the Transferee will acquire good and valid title to the Contributed Equity, free and clear of all liens.
+
+(d) Title to Contributed Assets . The Transferor has valid, good, and marketable title to, or in the case of leased or subleased assets, valid and subsisting leasehold interests in, all of the Contributed Assets, free and clear of all liens. The Transferor has the unrestricted right to contribute, sell, transfer, assign, convey, and deliver to the Transferee all right, title, and interest in and to, or in the case of leased or subleased assets, all right, title, and interest in and to the leasehold interest in, the Contributed Assets without penalty or other adverse consequences.
+
+6. Representations and Warranties of the Transferee . The Transferee represents and warrants to the Transferor that the statements contained in this Section 6 are true and correct as of the date hereof.
+
+(a) Organization of Transferee . The Transferee is a corporation duly organized, validly existing, and in good standing under the laws of the State of Delaware.
+
+(b) Authority . The Transferee has all requisite power and authority, and has obtained all necessary limited liability company approvals, to execute and deliver this Agreement, to carry out its obligations hereunder, and to consummate the transactions contemplated hereby. This Agreement has been duly executed and delivered by the Transferee and (assuming due authorization, execution, and delivery by the Transferor) shall constitute the Transferee’s legal, valid, and binding obligation, enforceable against it in accordance with its terms (except as such enforceability may be limited by any bankruptcy, insolvency, reorganization, moratorium, fraudulent conveyance, or other similar laws affecting the enforcement of creditors’ rights generally or by general principles of equity).
+
+7. Indemnification .
+
+(a) Indemnification by the Transferor . From and after the Closing, the Transferor shall indemnify, defend, and hold harmless the Transferee, the Acquired Entities, and their respective affiliates, successors, permitted assigns, and their respective directors, officers, managers, employees, and agents (collectively, the “ Transferee Indemnified Parties ”) from and against any and all losses, damages, liabilities, deficiencies, claims, actions, judgments, settlements, interest, awards, penalties, fines, taxes, costs, and expenses of whatever kind, including reasonable attorneys’ fees and the cost of enforcing any right to indemnification hereunder (collectively, “ Losses ”), incurred or sustained by, or imposed upon, any Transferee Indemnified Party based upon, arising out of, or relating to: (i) any Excluded Liability, including any claim by a creditor, governmental authority, stockholder, or other third party seeking to hold any Transferee Indemnified Party liable for an Excluded Liability, whether as successor, transferee, alter ego, under any theory of successor or derivative liability, or otherwise; (ii) any asset of the Transferor that is not a Contributed Asset; (iii) any inaccuracy in or breach of any representation or warranty of the Transferor in Section 5; or (iv) any breach or non-fulfillment of any covenant or obligation of the Transferor under the Agreement.
+
+(b) Survival; No Limitation . The obligations of the Transferor with respect to clauses (i), (ii), and (iv) of Section 7(a) shall survive the Closing indefinitely (or, if longer, until sixty (60) days after expiration of the applicable statute of limitations), and with respect to clause (iii) of Section 7(a) shall survive for three (3) years after the Closing. Such obligations shall not be subject to any deductible, threshold, or cap, and shall not be affected by any change in the ownership or control of the Transferee or the Transferor, any spin-off, distribution, sale, or other transaction as a result of which the Transferee ceases to be a subsidiary of the Transferor, or any merger, consolidation, or sale of all or substantially all of the assets of the Transferor, and shall be binding on the Transferor’s successors and assigns.
+
+3
+
+8. Further Assurances . Following the Closing, the Parties shall execute any and all agreements, documents, and instruments of transfer, assignment, assumption, or novation and perform such other acts as may be reasonably necessary or expedient to further the purposes of this Agreement and the transactions contemplated by this Agreement.
+
+9. Notices . All notices, requests, consents, claims, demands, waivers, and other communications hereunder shall be in writing and shall be deemed to have been given: (a) when delivered by hand (with written confirmation of receipt); (b) when received by the addressee if sent by a nationally recognized overnight courier (receipt requested); (c) on the date sent by facsimile or email if sent during normal business hours of the recipient, and on the next business day if sent after normal business hours of the recipient; or (d) on the second business day after the date mailed, by certified or registered mail, return receipt requested, postage prepaid. Such communications must be sent to the respective Parties at the following addresses (or to such other address for a Party as shall be specified in a written notice given in accordance with this Section 9):
+
+If to the Transferor: | Stratum Holdings Corp. 1420 Celebration Blvd., 2nd Floor Celebration, FL 34747 Attn: Chief Executive Officer Email: If to the Transferee: | LR Holdings Group Inc. 1420 Celebration Blvd, Suite 200 Celebration, FL 34747 Attn: Chief Executive Officer Email:
+
+10. Entire Agreement . This Agreement (including all schedules hereto) constitutes the sole and entire agreement of the Parties hereto with respect to the subject matter contained herein, and supersedes all prior and contemporaneous understandings and agreements, both written and oral, with respect to such subject matter.
+
+11. Successors and Assigns . This Agreement shall be binding upon and shall inure to the benefit of the Parties hereto and their respective successors and permitted assigns.
+
+12. No Third-Party Beneficiaries . This Agreement is for the sole benefit of the Parties hereto and their respective successors and permitted assigns and nothing herein, express or implied, is intended to or shall confer upon any other person or entity any legal or equitable right, benefit, or remedy of any nature whatsoever, under or by reason of this Agreement.
+
+13. Interpretation; Construction . The headings in this Agreement are for reference only and shall not affect the interpretation of this Agreement. For purposes of this Agreement: (a) the words “include” and “including” shall be deemed to be followed by the words “without limitation”; (b) the word “or” is not exclusive; (c) the word “extent” in the phrase “to the extent” means the degree to which a subject or other thing extends, and does not simply mean “if”; (d) the words “hereof,” “herein,” “hereby,” “hereto,” “hereunder,” and words of similar import shall refer to this Agreement as a whole and not to any particular provision of this Agreement; and (e) the definitions of terms shall apply equally to the singular and plural forms of the terms defined.
+
+4
+
+14. Amendment and Modification; Waiver . This Agreement may only be amended, modified, or supplemented by an agreement in writing signed by each Party hereto. No waiver by any Party hereto of any of the provisions hereof shall be effective unless explicitly set forth in writing and signed by the Party so waiving. No failure to exercise, or delay in exercising, any rights, remedy, power, or privilege arising from this Agreement shall operate or be construed as a waiver thereof; nor shall any single or partial exercise of any right, remedy, power, or privilege hereunder preclude any other or further exercise thereof or the exercise of any other right, remedy, power, or privilege.
+
+15. Governing Law; Submission to Jurisdiction . This Agreement shall be governed by and construed in accordance with the internal laws of the State of Delaware without giving effect to any choice or conflict of law provision or rule (whether of the State of Delaware or any other jurisdiction) that would cause the application of laws of any jurisdiction other than those of the State of Delaware. Each Party irrevocably and unconditionally submits, for itself and its property, to the exclusive jurisdiction of the Court of Chancery of the State of Delaware or, if such court lacks subject matter jurisdiction, the Superior Court of the State of Delaware (including its Complex Commercial Litigation Division) or, if it has subject matter jurisdiction, the United States District Court for the District of Delaware (and, in each case, any appellate court thereof), in any action arising out of or relating to this Agreement or the Contribution. Each Party agrees that all claims in respect of any such action shall be heard and determined exclusively in such courts and irrevocably waives, to the fullest extent permitted by applicable law, any objection to the laying of venue in such courts or any defense of inconvenient forum. Each Party consents to service of process in any such Action in accordance with Section 9, without limiting any other method of service permitted by applicable law.
+
+16. Severability . In the event that any provision of this Agreement, or the application thereof, becomes or is declared by a court of competent jurisdiction to be illegal or unenforceable in any jurisdiction, such invalidity, illegality, or unenforceability shall not affect any other term or provision of this Agreement or invalidate or render unenforceable such term or provision in any other jurisdiction. The Parties hereto further agree to replace any such invalid, illegal, or unenforceable provision with a valid and enforceable provision that shall achieve, to the extent possible, the economic, business, and other purposes of such invalid, illegal, or unenforceable provision.
+
+17. Counterparts . This Agreement may be executed in counterparts, each of which shall be deemed an original, but both of which together shall be deemed to be one and the same agreement. A signed copy of this Agreement delivered by facsimile, email, or other means of electronic transmission shall be deemed to have the same legal effect as delivery of an original signed copy of this Agreement.
+
+[SIGNATURE PAGE FOLLOWS]
+
+5
+
+IN WITNESS WHEREOF, the Parties hereto have caused this Agreement to be duly executed and delivered as of the date first set forth above.
+
+TRANSFEROR : Stratum Holdings Corp. By: | /s/ Nicholas Adler Name: | Nicholas Adler Title: | Chief Executive Officer
+
+TRANSFEREE : LR Holdings Group Inc. By: | /s/ Joseph La Rosa Name: | Joseph La Rosa Title: | Chief Executive Officer
+
+Schedule A
+
+Contributed Equity
+
+Entity Name | Jurisdiction of Formation | Contributed Equity BF Prime LLC | Puerto Rico | 100% of Membership Interests FPG Title Group, LLC | Florida | 100% of Membership Interests La Rosa Coaching, LLC | Florida | 100% of Membership Interests La Rosa CRE LLC | Florida | 100% of Membership Interests La Rosa Franchising, LLC | Florida | 100% of Membership Interests La Rosa Property Management LLC | Florida | 100% of Membership Interests La Rosa Realty Beaches LLC | Florida | 100% of Membership Interests La Rosa Realty California | California | 501 Shares La Rosa Realty CW Properties, LLC | Florida | 100% of Membership Interests La Rosa Realty Georgia LLC | Georgia | 51% of Membership Interests La Rosa Realty Lakeland LLC | Florida | 100% of Membership Interests La Rosa Realty, LLC | Florida | 100% of Membership Interests La Rosa Realty North Florida LLC | Florida | 100% of Membership Interests La Rosa Realty Orlando, LLC | Florida | 100% of Membership Interests La Rosa Realty Premier, LLC | Florida | 100% of Membership Interests La Rosa Realty Texas LLC | Texas | 90% of Membership Interests La Rosa Realty Winter Garden LLC | Florida | 100% of Membership Interests LR Agent Advance, LLC | Florida | 100% of Membership Interests LR Luxury, LLC | Florida | 100% of Membership Interests LR Realty Spain, S.L. | Spain | 100% of Membership Interests Nona Legacy Powered By La Rosa Realty, Inc. | Florida | 100 Shares
+
+Schedule B
+
+Contributed Assets
+
+Any and all assets, properties, rights and operations related to the Transferor’s residential and commercial real estate brokerage, real estate franchising, real estate brokerage education and coaching, property management, mortgage lending and brokering, title insurance agency and settlement services businesses conducted by the Acquired Entities as of the date hereof (the “ Acquired Business ”). This includes, without limitation, the following:
+
+1. | All real property related to the Acquired Business owned or leased by the Transferor.
+
+2. | All personal property related to the Acquired Business owned or leased by the Transferor.
+
+3. | All intellectual property related to the Acquired Business owned or licensed by the Transferor, including all patents (and the inventions, designs and improvements described and claimed therein, patentable inventions, and other patent rights), trademarks (including service marks, trade dress, trade names, brand names, Internet domain names, designs, logos, or corporate/company names), copyrights (including all works of authorship and mask works) and Internet assets (including all domain name registrations, web sites, web addresses, business media and social media accounts and all related rights, items and documentation related thereto), whether registered or unregistered, and all registrations and applications for registration and renewal thereof, including that certain Trademark & Brand Licensing Agreement, dated February 4, 2026, between the Transferor and Horeb Kissimmee Realty LLC.
+
+4. | All federal, state, local, foreign or other third-party permits related to the Acquired business owned by the Transferor, including all grants, easements, consents, approvals, authorizations, exemptions, licenses, franchises, concessions, ratifications, permissions, clearances, confirmations, endorsements, waivers, certifications, designations, ratings, registrations or qualifications.
+
+5. | All permits, licenses, registrations, approvals and authorizations issued by any governmental authority, including state real estate commissions, mortgage regulators, insurance departments and franchise regulators, and the Nationwide Multistate Licensing System & Registry registrations, related to the Acquired Business that are held by the Transferor or by any individual on behalf of the Transferor and are required to conduct the Acquired Business as conducted on the date hereof or as contemplated to be conducted immediately following the closing.
+
+6. | All contracts and notes payable related to the Acquired Business to which the Transferor is a party, including all listing agreements, buyer representation agreements, independent contractor and agent agreements, franchise and sub-franchise agreements, referral agreements, property management agreements, loan origination and servicing agreements, title and settlement agency agreements, vendor and supplier agreements, leases, licenses and non-disclosure agreements, and all rights to commissions, fees, royalties and other amounts payable thereunder, whether arising before or after the Closing.
+
+7. | All accounts, notes and other receivables, earned but unpaid commissions, franchise fees, royalties, management fees and other amounts owed to the Transferor in connection with the Acquired Business, and all security, claims and remedies related thereto.
+
+8. | All cash, cash equivalents, bank accounts, deposits (including security and utility deposits), prepaid expenses, advances and credits related to the Acquired Business, and, to the extent permitted by applicable law, all escrow, trust and custodial accounts maintained in connection with the Acquired Business together with the Transferor’s rights and obligations with respect thereto.
+
+9. | All books, records, files and data related to the Acquired Business, including customer, client, agent, franchisee, lead and prospect lists, transaction files, listing inventories, loan files, title and closing files, financial and accounting records, personnel records (to the extent permitted by applicable law), marketing materials and regulatory and compliance records, in whatever form or medium.
+
+10. | All software, information technology systems, databases, customer relationship management and multiple listing service accounts and memberships, telephone and fax numbers, e-mail addresses, and other communication and technology assets used in the Acquired Business, to the extent transferable.
+
+11. | All rights under insurance policies related to the Acquired Business (including errors and omissions coverage) and all insurance proceeds and recoveries, to the extent transferable.
+
+12. | All claims, causes of action, rights of recovery, rights of set-off, warranties, indemnities and similar rights against third parties related to the Acquired Business, whether choate or inchoate, known or unknown, contingent or non-contingent.
+
+13. | All goodwill of the Acquired Business, including the going-concern value thereof and all relationships with customers, clients, agents, franchisees, referral sources, lenders, suppliers and others.
+
+14. | All other assets, properties and rights of every kind and nature, whether tangible or intangible, real, personal or mixed, wherever located and whether or not specifically referred to in this Schedule B, that are owned, leased, licensed, used or held for use by the Transferor primarily in connection with the Acquired Business.

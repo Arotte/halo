@@ -1,0 +1,131 @@
+Exhibit 10.12
+
+INCENTIVE BONUS AGREEMENT
+
+This Incentive Bonus Agreement (this “ Agreement ”) is entered into as of November 23, 2026 (the “ Effective Date ”), by and between Quantum Space Inc., a Delaware corporation (the “ Company ”), and Kamal Ghaffarian (“ Director ” and together with the Company, the “ Parties ”). Capitalized terms used but not defined herein shall have the meanings ascribed to them in that certain Business Combination Agreement dated June 8, 2026, by and between Quantum Space, LLC, Inflection Point Acquisition Corp. VI, IPFX PubCo, Inc., and IPFX Merger Sub, Inc. (the “ BCA ”).
+
+Recitals
+
+WHEREAS , Director has been identified as a key member of the Company to help drive revenue growth and other related performance metrics, and shall serve on the Company’s board of directors (the “ Board ”);
+
+WHEREAS , pursuant to Section 7.14(b) of the BCA and Schedule D of the Company Disclosure Letter (as defined in the BCA) (collectively, the “ Bonus Award Terms ”), Director shall be eligible for the Bonus Award (as defined below), subject to OpCo’s achievement of certain financial performance conditions, as set forth in this Agreement;
+
+WHEREAS , the Company and Director agree that this Agreement and any other agreement documenting the terms agreed to pursuant to the Bonus Award Terms entered on or around the Effective Date shall be in full satisfaction of the Company’s (inclusive of any of its Subsidiaries or Affiliates) obligations to Director in respect of the Bonus Award Terms;
+
+NOW, THEREFORE, in consideration of the mutual covenants contained herein and other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the Parties hereto agree as follows:
+
+Terms and Conditions
+
+1. | Definitions .
+
+(a) | “ Administrator ” shall mean the compensation committee of the Board.
+
+(b) | “ Cause ” shall have the meaning ascribed to it in the Company’s 2026 Equity Incentive Plan.
+
+(c) | “ Change of Control ” shall have the meaning ascribed to it in the LLCA.
+
+(d) | “ Closing Sale Price ” shall have the meaning ascribed to it in the LLCA.
+
+(e) | “ Common Stock ” means the Class A-1 common stock of the Company, par value $0.0001 per share.
+
+(f) | “ Conversion ” means the transactions contemplated by those certain automatic conversion mechanics set forth in Section 11.07 of the LLCA.
+
+(g) | “ Conversion Date ” shall have the meaning ascribed to it in the LLCA.
+
+(h) | “ Disability ” means an event which results in the Director (i) being unable to engage in any substantial gainful activity by reason of any medically determinable physical or mental impairment that can be expected to result in death or can be expected to last for a continuous period of not less than 12 months, or (ii) by reason of any medically determinable physical or mental impairment that can be expected to result in death or can be expected to last for a continuous period of not less than 12 months, receiving income replacement benefits for a period of not less than 3 months under an accident and health plan covering employees of the Company. In order for a “Disability” to occur under this Agreement, such event must constitute a “disability” within the meaning of Section 409A(a)(2)(C) of the Code and the regulations promulgated thereunder.
+
+(i) | “ Inorganic Revenue ” means Revenue attributable to any business, assets, or operations acquired by OpCo or any of its Subsidiaries through merger, acquisition, asset purchase, or similar transaction following the Closing.
+
+(j) | “ Inorganic Revenue Threshold ” means the performance vesting conditions set forth in Section 4(b) .
+
+(k) | “ LLCA ” means that certain Eighth Amended and Restated Limited Liability Company Agreement of OpCo, dated, November 23, 2026.
+
+(l) | “ Maximum Bonus ” equals the dollar amount obtained by multiplying (x) 4,500,000, by (y) the Closing Sale Price of the Common Stock on the Conversion Date.
+
+(m) | “ Measurement Period ” means any consecutive 12-month period ending on or prior to the Performance Period End Date.
+
+(n) | “ OpCo ” means Quantum Space, LLC.
+
+(o) | “ OpCo Common Units ” means a ‘Common Unit’ (as defined in the LLCA).
+
+(p) | “ OpCo Conversion Value ” equals the dollar amount obtained by multiplying (x) the number of OpCo Common Units received by Director in connection with the Conversion on the Conversion Date, by (y) the Closing Sale Price of the Common Stock on the Conversion Date.
+
+(q) | “ Organic Revenue ” means Revenue of OpCo and its Subsidiaries other than Inorganic Revenue.
+
+(r) | “ Organic Revenue Threshold ” means the performance vesting conditions set forth in Section 4(a) .
+
+(s) | “ Performance Period End Date ” means the last day of the calendar month in which the 3 rd anniversary of the Closing occurs.
+
+(t) | “ Revenue ” means revenue as reflected on the consolidated financial statements of OpCo determined in accordance with GAAP, except that to the extent there is no difference in the revenue reflected on such consolidated financial statements and the revenue reported in the Company’s audited or unaudited consolidated financial statements, as applicable, the audited or unaudited consolidated financial statements of the Company may be used.
+
+(u) | “ Service ” means Director’s employment or service with the Company or any of its Subsidiaries or Affiliates, whether in the capacity of an employee, a director or an individual consultant. The Company, in its discretion, shall determine whether Director’s Service has terminated and if so, the effective date of and reason for such termination. As of the Effective Date, Director is a member of the Company’s Board.
+
+(v) | “ Vested Bonus ” equals the dollar amount obtained by multiplying (x) the Maximum Bonus, by (y) the Vested Percentage.
+
+(w) | “ Vested Percentage ” means the percentage (%) of the Maximum Bonus that may become performance vested pursuant to Section 4 .
+
+(x) | “ Vesting Date ” means the first day on which both the service vesting and performance vesting conditions of this Agreement are achieved.
+
+- 2 -
+
+2. | Maximum Bonus Opportunity . Director shall be eligible to receive up to the Maximum Bonus (or a portion thereof as the Bonus Award is computed), subject to the terms herein, including Director’s continuous Service with the Company through the Vesting Date (other than as set forth in Section 7(b)) . The Maximum Bonus (and therefore the Bonus Award) shall be unvested and remain subject to a substantial risk of forfeiture until both the service vesting and performance vesting conditions of this Agreement are achieved.
+
+3. | Service Vesting . The Maximum Bonus shall service vest upon the first to occur during the Director’s period of continuous Service with the Company of the following: (a) the Performance Period End Date, (b) the consummation of a Change of Control and (c) the first date the Maximum Bonus performance vests in full (i.e., 100%) (the earliest to occur, the “ Service Vesting Date ”). For the avoidance of doubt, the achievement of the service vesting requirement herein shall not by itself result in any portion of the Maximum Bonus becoming vested (e.g., if service vesting is achieved but none of the performance vesting conditions are, no Bonus Award shall be earned).
+
+4. | Performance Vesting . The Maximum Bonus shall performance vest and be eligible to become a Vested Bonus in accordance with the following performance vesting thresholds:
+
+(a) | Organic Revenue Threshold . If the Company achieves trailing 12-month Organic Revenue of at least $100,000,000 for any Measurement Period, the Maximum Bonus shall performance vest in full (i.e., 100%) within 30 days of the last day of such Measurement Period. If the Company achieves trailing 12-month Organic Revenue of at least $70,000,000 but less than $100,000,000 for any Measurement Period, the portion of the Maximum Bonus that performance vests shall be determined by linear interpolation between 70% (at $70,000,000 in trailing 12-month Organic Revenue) and 100% (at $100,000,000 in trailing 12-month Organic Revenue), and such amount shall performance vest within 30 days of the last day of such Measurement Period. For the avoidance of doubt, (i) if the Company fails to achieve trailing 12-month Organic Revenue of at least $70,000,000 for any Measurement Period, no portion of the Maximum Bonus shall performance vest under this Section 3(a) , and (ii) there shall be no additional vesting or award for Organic Revenue achievement in excess of $100,000,000 for any Measurement Period.
+
+(b) | Inorganic Revenue and Share Price Threshold . If the Company achieves trailing 12-month Inorganic Revenue of at least $100,000,000 for any Measurement Period, and the average Closing Sale Price of the Common Stock for the 20 consecutive trading days ending on and including the date such level of Inorganic Revenue is achieved equals or exceeds $10.00 per share, the Maximum Bonus shall performance vest in full (i.e., 100%) within 30 days of the last day of such Measurement Period. If the Company achieves trailing 12-month Inorganic Revenue of at least $70,000,000 but less than $100,000,000 for any Measurement Period, and the share price condition described in the preceding sentence is satisfied as of the date such Inorganic Revenue level is achieved, the portion of the Maximum Bonus that performance vests shall be determined by linear interpolation between 70% (at $70,000,000 in trailing 12-month Inorganic Revenue) and 100% (at $100,000,000 in trailing 12-month Inorganic Revenue), and such amount shall performance vest within 30 days of the last day of such Measurement Period. For the avoidance of doubt, (i) if the Company fails to achieve trailing 12-month Inorganic Revenue of at least $70,000,000 for any Measurement Period, no portion of the Maximum Bonus shall performance vest under this Section 3(b) , and (ii) there shall be no additional vesting or award for Inorganic Revenue achievement in excess of $100,000,000 for any Measurement Period.
+
+(c) | Vesting Principles . While performance vesting of the Maximum Bonus may be achieved pursuant to either of Section 4(a) or Section 4(b) , achievement of only one of the performance vesting conditions is required for some or all of the Maximum Bonus to become performance vested. For example, if Inorganic Revenue is $0 at all times through the Performance Period End Date but the Company achieves a trailing 12-month Organic Revenue of at least $100,000,000 during a Measurement Period, the Vested Percentage of the Maximum Bonus shall be 100%.
+
+- 3 -
+
+(d) | Mixed Revenue . If, as of the Performance Period End Date, at least $70,000,000 trailing 12-month Revenue is achieved through a combination of Organic Revenue and Inorganic Revenue, the determination of the applicable Vested Percentage and whether the share price condition set forth in Section 4(b) shall apply shall be made by the Administrator in its sole good faith discretion, and any such amount determined to be performance vested shall be performance vested within 30 days of the Performance Period End Date. This Section 4(d) performance vesting opportunity is meant to be additive to the performance vesting opportunities otherwise provided in this Section 4 . For example, (i) if during a Measurement Period, the Company has achieved $70,000,000 of Organic Revenue and $30,000,000 of Inorganic Revenue, in addition to the achievement of a Vested Percentage of 70% pursuant to Section 4(a) , the Administrator may determine that a greater Vested Percentage has been achieved on account of the $30,000,000 of Inorganic Revenue achieved during the same Measurement Period (e.g., up to a 100% Vested Percentage if so determined), or (ii) if neither of the Organic Revenue Threshold nor Inorganic Revenue Threshold is achieved in a Measurement Period but a combination of Organic Revenue and Inorganic Revenue during such Measurement Period is at least $70,000,000, the Administrator may determine pursuant to this Section 4(d) that a Vested Percentage has been achieved. Vesting credit pursuant to this Section 4(d) shall only be credited as set forth above subsequent to the Performance Period End Date. For the avoidance of doubt, the share price condition set forth in Section 4(b) shall continue to look to the Closing Sale Price of the Common Stock in respect of the applicable Measurement Period to which vesting under this Section 4(d) is being provided (i.e., not necessarily the Closing Sale Price of the Common Stock as of the Performance Period End Date).
+
+(e) | Timing of Performance Vesting Determinations . All determinations of the applicable Vested Percentage (and therefore, the Vested Bonus, notwithstanding the service condition) shall take place no later than 30 days after the end of the applicable Measurement Period or the Performance Period End Date, as applicable. For the avoidance of doubt, subject to Section 5 , Director will never lose credit for vesting once a Vested Percentage has been obtained, no matter what the results are of future Measurement Periods. More specifically, (i) if a Measurement Period results in the attainment of a 100% Vested Percentage, no subsequent Measurement Period will affect such determination, and (ii) to the extent a Measurement Period results in a Vested Percentage of 70% (or higher, but less than 100%), the Vested Percentage may only increase based on performance in any subsequent Measurement Period (if any) but will never be lower than such amount to the extent that each subsequent Measurement Period (if any) would result in a lower Vested Percentage.
+
+(f) | Change of Control Performance Vesting . Notwithstanding anything to the contrary in this Section 4 , if a Change of Control is consummated prior to the Performance Period End Date, the Maximum Bonus shall performance vest in full (i.e., 100%) as of the consummation of the Change of Control and the Vested Percentage shall be 100%, irrespective of actual performance in any Measurement Period.
+
+5. | Forfeiture . The performance vesting conditions set forth in Section 4 must be achieved on or prior to the Performance Period End Date. Any portion of the Maximum Bonus that has not performance vested on or prior to the Performance Period End Date shall be automatically forfeited on the day after the Performance Period End Date. If the Vested Percentage is less than 100% as of (and including) the Performance Period End Date, any portion of the Maximum Bonus that has not become a Vested Bonus (the “ Unvested Bonus ”) as of such time shall be automatically forfeited. If Director ceases to remain in continuous Service through the Vesting Date, the Maximum Bonus opportunity (inclusive of any right to receive a Bonus Award hereunder) shall be automatically forfeited (other than as set forth in Section 7(b) ).
+
+- 4 -
+
+6. | Reconciliation of Bonus Award . The amount payable to Director shall be determined on the Conversion Date by the following computation: (x) the Vested Bonus, minus (y) the OpCo Conversion Value (the amount determined pursuant to such computation, the “ Bonus Award ”). If the amount determined pursuant to the aforementioned formula results in $0 or less, no Bonus Award shall be due and this Agreement shall automatically terminate and be of no further force or effect.
+
+7. | Payment Terms; Timing; Form of Payment .
+
+(a) | Timing of Payment . The Bonus Award shall be paid to Director on the 30 th day following the Vesting Date (the “ Payment Date ”). Other than as expressly provided herein, payment of the Bonus Award is subject to Director’s continued Service with the Company through the Vesting Date. If Director ceases to be in Service with the Company prior to the Vesting Date, the Bonus Award shall be forfeited for no consideration (other than as set forth in Section 7(b) ). For the avoidance of doubt, if Director has remained in continuous Service with the Company through the Vesting Date but terminates Service prior to the Payment Date, payment of the Bonus Award shall continue as set forth above.
+
+(b) | Good Leaver Protection and Modified Timing of Payment . Notwithstanding any other provision of this Agreement, if Director’s Service terminates prior to the achievement of the service vesting requirement and therefore the Vesting Date due to (i) termination by the Company without Cause, (ii) Disability or (iii) death, Director shall not forfeit the opportunity to receive a Bonus Award to the extent performance vesting is otherwise ultimately achieved as set forth in Section 4 and shall instead remain eligible for the Bonus Award pursuant to the remaining terms of this Agreement; provided that the Payment Date of the Bonus Award, to the extent earned and due, shall be the 60 th day following the Performance Period End Date; provided, further, however, if a Change of Control that qualifies as a change in the ownership or effective control of the Company or a change in the ownership of a substantial portion of the Company’s assets, each within the meaning of Section 409A of the Code is consummated prior to the Performance Period End Date, the Bonus Award will be paid on the 60 th day following the closing of such qualifying Change of Control.
+
+(c) | Form of Payment . The Company, in its sole discretion, may elect to pay the Bonus Award to Director in the form of Class A-2 Common Stock, rather than cash, or a combination of thereof ; provided, however, that prior to any payment in the form of Class A-2 Common Stock, the Company and Director shall determine the amount of any individual tax liabilities of Director relating to the Bonus Award, and the Company shall pay a portion of the Bonus Award in cash at least equal to the amount of such individual tax liabilities.
+
+8. | Taxes; Withholding . The Company may make such provisions and take such action as it deems necessary or appropriate for the withholding of any taxes which the Company is required by any law or regulation of any governmental authority, whether Federal, state or local, to withhold in connection with the Bonus Award. Director, however, shall be responsible for the payment of all individual tax liabilities relating to the Bonus Award. Director has had the opportunity to consult with Director’s tax advisor regarding the consequences of the receipt of the Bonus Award.
+
+9. | Coordination with Other Rights . The Parties intend for this Agreement to be complementary to the separate incentive opportunities provided to Director by OpCo. For the avoidance of doubt, the Director understands and agrees that the bonus opportunity provided herein is not meant to be duplicative of the incentive opportunity provided by OpCo, and so each dollar value received by Director from OpCo in connection with the Conversion pursuant to the vesting terms set forth herein, are meant to be reconciled with what may be earned hereunder.
+
+10. | No Impact on Equity; No Employment or Service Rights . This Agreement does not confer any rights with respect to any equity of the Company or its affiliates, and nothing herein shall be construed as an employment or service agreement or to limit the Company’s right to terminate Director’s employment or service at any time.
+
+- 5 -
+
+11. | Section 409A of the Code . All amounts payable under this Agreement are intended to comply with, or be exempt from, Section 409A of the Code and the Treasury Regulations promulgated thereunder (collectively, “ Section 409A ”) and shall be construed and administered in accordance with Section 409A. Without limiting the foregoing, (i) each payment under this Agreement is intended to qualify as a “short-term deferral” within the meaning of Treasury Regulations Section 1.409A-1(b)(4) to the maximum extent possible, (ii) to the extent any payment hereunder constitutes “nonqualified deferred compensation” subject to Section 409A, such payment shall be made on the Payment Date, which is intended to be the earlier of a specified fixed date (including due to the formulaic lapse of the substantial risk of forfeiture) or a “change in control event” (within the meaning of Treasury Regulations Section 1.409A-3(i)(5)), as permitted under Treasury Regulations Section 1.409A-3(a), and (iii) each payment under this Agreement shall be treated as a separate payment for purposes of Section 409A. Whenever a payment hereunder specifies a payment period, the actual date of payment within such period shall be determined by the Company in its sole discretion, and in no event shall Director be permitted, directly or indirectly, to designate the taxable year of any payment. No payment hereunder that constitutes nonqualified deferred compensation subject to Section 409A may be accelerated or deferred except as permitted under Section 409A. To the extent any payments or benefits hereunder could become subject to tax imposed under Section 409A, the Parties shall cooperate to amend this Agreement with the goal of giving Director the economic benefits described herein in a manner that does not result in such tax being imposed, to the extent possible. If the Parties are unable to agree on a mutually acceptable amendment, the Company may, without Director’s consent and in such manner as it deems appropriate or desirable, amend or modify this Agreement or delay the payment of any amounts hereunder to the minimum extent necessary to meet the requirements of Section 409A. Notwithstanding any provisions of this Agreement to the contrary, if Director is a “specified employee” (within the meaning of Section 409A and determined pursuant to policies adopted by the Company) at the time of Director’s separation from service and if any portion of the payments or benefits to be received by Director pursuant to this Agreement is considered to be a payment upon separation from service and would be considered nonqualified deferred compensation subject to Section 409A, any such amounts that would otherwise be payable pursuant to this Agreement during such six-month period will instead be paid on the earlier of the first business day of the seventh month following the date of Director’s separation from service and Director’s death. The Company shall not be responsible to provide any “gross-up” payments to Director in the event any taxes or penalties are levied against the Director in respect of Section 409A or otherwise.
+
+12. | Assignment; Successors . This Agreement shall bind and inure to the benefit of the Parties and their respective permitted successors and assigns; provided that, Director may not assign this Agreement (other than by operation of law upon death to Director’s estate or heirs) without the Company’s prior written consent.
+
+13. | Governing Law; Venue . This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware without regard to conflicts of law principles. Any Legal Proceeding arising out of or relating to this Agreement shall be brought exclusively in the state or federal courts located in the State of Delaware, and each party consents to the jurisdiction of such courts and waives any objection to venue therein.
+
+14. | Notices . All notices shall be in writing and deemed given when delivered personally, by reputable overnight courier, or by email (with confirmation of transmission) to the Parties at their respective addresses or email addresses on file with the Company (or to such other address as a party may designate by written notice). Any notice from the Director to the Company shall be addressed and sent to the Board (e.g., each member thereof other than the Director).
+
+15. | Entire Agreement; Amendments; Counterparts . This Agreement (together with any agreements entered into in connection herewith with OpCo on the Effective Date) constitutes the entire agreement between the Parties with respect to the subject matter hereof and supersedes any prior or contemporaneous understandings relating to the Bonus Award Terms. This Agreement may be amended or waived only by a written instrument signed by both Parties (other than as set forth in Section 11 ). This Agreement may be executed in counterparts (including via PDF or a reputable electronic signature platform), each of which shall be deemed an original, and all of which together shall constitute one instrument.
+
+[SIGNATURE PAGE FOLLOWS]
+
+- 6 -
+
+IN WITNESS WHEREOF , the undersigned have executed this Agreement as of the Effective Date.
+
+QUANTUM SPACE INC. By: | /s/ Jim Bridenstine Name: | Jim Bridenstine Title: | Chief Executive Officer DIRECTOR By: | /s/ Kamal Ghaffarian Name: | Kamal Ghaffarian
+
+- 7 -

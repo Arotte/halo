@@ -1,0 +1,63 @@
+# Independent Contractor Agreement
+
+Defines scope, pay, and IP ownership for a company hiring an independent contractor.
+
+> ⚡ **[Edit this template and collect legally binding e-signatures on it instantly via Docracy.](https://docracy.io/free-templates/independent-contractor-agreement)**
+> Free, no account needed — add signers, place fields, and send.
+
+---
+
+**When to use this:** Use this when you're bringing on a contractor for ongoing or project-based work and need to spell out that they're not an employee, who owns the resulting work product, and how they get paid.
+
+**Signers:** Company, Contractor
+
+## Template
+
+This Independent Contractor Agreement ("Agreement") is entered into as of [Date] by and between [Company Name] ("Company") and [Contractor Name] ("Contractor").
+
+### 1. Services.
+
+Contractor agrees to perform the services described as: [Description of Services] (the "Services").
+
+### 2. Independent Contractor Status.
+
+Contractor is an independent contractor, not an employee, of Company. Contractor is responsible for their own taxes, insurance, and benefits, and nothing in this Agreement creates an employment, partnership, or joint venture relationship.
+
+### 3. Compensation.
+
+Company agrees to pay Contractor [Rate/Amount] for the Services, payable [Payment Terms, e.g. "within 30 days of invoice"].
+
+### 4. Term and Termination.
+
+This Agreement begins on [Start Date] and continues until the Services are completed, unless terminated earlier by either party with [Notice Period, e.g. "14 days'"] written notice.
+
+### 5. Ownership of Work Product.
+
+All deliverables, code, designs, or other work product created by Contractor specifically for Company under this Agreement ("Work Product") are the sole property of Company upon full payment, except for Contractor's pre-existing tools, methods, and materials.
+
+### 6. Confidentiality.
+
+Contractor agrees to keep confidential any non-public information received from Company in connection with the Services, and not to use or disclose it for any purpose outside this engagement.
+
+### 7. No Exclusivity.
+
+Nothing in this Agreement prevents Contractor from performing services for other clients, provided doing so does not conflict with Contractor's obligations under this Agreement.
+
+### 8. Governing Law.
+
+This Agreement is governed by the laws of [Jurisdiction].
+
+---
+
+**Signatures**
+
+Company: _______________________________  Date: ______________
+
+Contractor: _______________________________  Date: ______________
+
+---
+
+*This is a general template provided for informational purposes only and does not constitute legal advice. Consult a qualified attorney to review this document before use for your specific situation and jurisdiction.*
+
+> ⚡ **[Edit this template and collect legally binding e-signatures on it instantly via Docracy.](https://docracy.io/free-templates/independent-contractor-agreement)**
+> Free, no account needed — add signers, place fields, and send.

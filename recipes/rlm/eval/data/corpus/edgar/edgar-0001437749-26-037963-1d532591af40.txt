@@ -1,0 +1,69 @@
+Exhibit 10.6
+
+Execution Version
+
+AMENDMENT TO THE
+
+SECURITIES PURCHASE AGREEMENT
+
+This Amendment to the Securities Purchase Agreement (this “ Amendment ”) is made and entered into effective as of November 12, 2026, by and among the undersigned Purchaser (the “ Purchaser ”) and HighPeak Energy, Inc. (the “ Company ”), and amends that certain Securities Purchase Agreement, dated as of October 6, 2026, by and between the Purchaser and the Company (the “ Purchase Agreement ”). Capitalized terms used herein without definition shall have the meanings ascribed to such terms in the Purchase Agreement.
+
+RECITALS
+
+WHEREAS , the Purchaser and the Company have agreed to amend the Purchase Agreement to (i) modify designation, election and resignation of the Series A Directors, and (ii) revise the form of the Certificate of Designation attached as Exhibit B to the Purchase Agreement.
+
+WHEREAS , pursuant to Section 6.12 of the Purchase Agreement, any amendment to the Purchase Agreement requires the written consent of the Company and the Purchaser.
+
+NOW, THEREFORE , in consideration of the foregoing premises and the mutual covenants and agreements set forth herein, and for other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the parties hereto, intending to be legally bound, agree as follows:
+
+1. Amendment to Purchase Agreement .
+
+(a) Section 1.2 of the Purchase Agreement is hereby amended as follows to include the text marked in blue underline as follows:
+
+“On the terms and subject to the satisfaction or waiver (to the extent permitted by applicable Law) of the conditions set forth in this Agreement, the closing of the issuance, sale and purchase of the Purchased Shares (the “ Closing ”) shall take place remotely via the exchange of final documents and signature pages, within ten (10) Business Days following the satisfaction or waiver of all of the conditions set forth in Article V (other than those conditions that by their nature are to be satisfied at the Closing, but subject to the satisfaction or waiver (to the extent permitted by applicable Law) of those conditions at such time), or such other time and place as the Company and Purchaser may agree ; provided that the Closing shall occur no earlier than November 20, 2026 . The date on which the Closing is to occur is herein referred to as the “ Closing Date .””
+
+(b) Section 4.1(c) of the Purchase Agreement is hereby amended as follows to include the text marked in blue underline as follows:
+
+“(c) During the Nomination Period and the Additional Nomination Period (if applicable), the Company agrees to: (i) include the Purchaser Nominee(s) as a nominee for election to the Board of Directors at any annual meeting of the stockholders of the Company held for the election of directors of the Company during the Nomination Period and the Additional Nomination Period (if applicable) at which the term of office of the class of directors to which the applicable Purchaser Director or Purchaser Nominee has been assigned expires (each a “Class Election Meeting”); (ii) include the Purchaser Nominee(s) in the Company’s notice of each Class Election Meeting; and (iii) recommend the election of the Purchaser Nominee(s) by the stockholders of the Company at each Class Election Meeting. For so long as the Board of Directors is divided into classes pursuant to the Certificate of Incorporation, each Purchaser Nominee (other than any Holder Designee deemed to be a Purchaser Director pursuant to Section 4.1(a) and any Purchaser Nominee who has been nominated or appointed to fill a vacancy in accordance with this Section 4.1) shall be initially assigned by the Board of Directors to the class of directors whose term expires at the next annual meeting of the stockholders of the Company. The Purchaser Nominee(s) shall comply with the corporate governance principles, confidentiality obligations and practices of the Company as in effect from time to time and applicable to directors generally, including the Company’s Code of Conduct, the Company’s Financial Code of Ethics and the Company’s Insider Trading Policy (the “Governance Principles”). In the event that the Purchaser has the right to nominate two Purchaser Nominees and, together with its Affiliates, ceases to beneficially own (within the meaning of Rule 13d-3 under the Exchange Act) Purchased Shares issued to the Purchaser at the Closing and/or Conversion Shares collectively representing 10% or more of the outstanding shares of the Company’s Common Stock, in the aggregate, which shall be determined assuming the conversion of all of the shares of Series A Preferred Stock, the Purchaser shall take all lawful action to cause one of its designated Purchaser Directors then serving on the Board of Directors to resign on or before the next annual meeting of the stockholders of the Company , which resignation may be conditioned on the acceptance thereof by the Board of Directors. If at any point during the Nomination Period (or the Additional Nomination Period), any Purchaser Director resigns from the Board (including due to failure to meet the Qualification Criteria) or is rendered unable (due to death or disability) to, or refuses to, serve on the Board for any reason, then Purchaser shall identify a replacement (who shall satisfy the Qualification Criteria) to fill the resulting vacancy caused by such Purchaser Director’s departure from the Board and any such person shall be promptly appointed by the Board as a Purchaser Director. In the event that the Purchaser, together with its Affiliates, ceases to beneficially own (within the meaning of Rule 13d-3 under the Exchange Act) Purchased Shares issued to the Purchaser at the Closing and/or Conversion Shares collectively representing 5% of the outstanding shares of the Company’s Common Stock, in the aggregate, which shall be determined assuming the conversion of all of the shares of Series A Preferred Stock, the Purchaser shall take all lawful action to cause each of its designated Purchaser Directors then serving on the Board of Directors to resign on or before the next annual meeting of the stockholders , which resignation may be conditioned on the acceptance thereof by the Board of Directors.
+
+-2-
+
+(c) The Purchase Agreement is hereby amended to add a new provision as Section 4.1(h) of the Purchase Agreement, to read as follows:
+
+“(h) Notwithstanding anything to the contrary in this Agreement or in the Certificate of Designation, at no time shall Purchaser, its Permitted Transferees and/or any Board Rights Transferee be entitled to designate a number of directors that would exceed the number obtained by multiplying (x) the sum of (1) the then-aggregate Ownership Percentage of Purchaser, its Permitted Transferees and/or any Board Rights Transferee, as applicable, and (2) the then-aggregate Ownership Percentage of the Other Purchaser, by (y) the then-current total number of directors constituting the Board, rounded up to the nearest whole number. “Ownership Percentage” shall mean, with respect to any Person as of any date of determination, the percentage obtained by dividing (A) the aggregate number of votes that such Person is entitled to cast on the election of directors by the stockholders of the Company generally, in respect of all shares of Common Stock and Series A Preferred Stock held of record by such Person as of such date, by (B) the aggregate number of votes in the aggregate that all holders of outstanding shares of the Company’s voting capital stock are entitled to cast on such matters as of such date. If the then-aggregate Ownership Percentage of Purchaser, its Permitted Transferees and/or any Board Rights Transferee is at least 10% and the application of the first sentence of this Section 4.1(h) would result in a reduction in the number of Purchaser Directors that Purchaser, its Permitted Transferees and/or any Board Rights Transferee would otherwise be entitled to nominate or designate hereunder, then, upon written notice from Purchaser, its Permitted Transferees and/or any Board Rights Transferee, within ninety (90) days of delivery of such written notice, the Boad of Directors shall increase the size of the Board of Directors by one (1) director and appoint an additional individual (who shall be an “Independent Director” under Nasdaq Rule 5605(a)(2) (or the equivalent rules of any other stock exchange on which the Company’s securities are listed)) to the Board of Directors such that the limitation in the first sentence of this Section 4.1(h) is not triggered. ”
+
+(d) The Purchase Agreement is hereby amended to add a new provision as Section 4.1(i) of the Purchase Agreement, to read as follows:
+
+“(i) For so long as either the Purchaser, any of its Permitted Transferees or its Board Rights Transferee has (or has together with the Other Purchaser and its Permitted Transferees or Board Rights Transferee) the right to two Series A Directors and/or Purchaser Directors (including any Purchaser Director under the Concurrent Series A Preferred Stock Purchase Agreement), the Company shall not, without the prior consent of the Purchaser or its Board Rights Transferee, as applicable, decrease the size of the Board of Directors to fewer than nine (9) directors.”
+
+(e) Exhibit B to the Purchase Agreement is hereby amended, restated and replaced in its entirety with a new Exhibit B in the form attached as Exhibit A hereto.
+
+2. No Other Amendments; Conflicts . No term or provision of the Purchase Agreement shall be affected by this Amendment unless specifically set forth herein, and any term or provision not affected by this Amendment shall remain in full force and effect following the date hereof. In the event of a conflict between the terms of the Purchase Agreement and the terms of this Amendment, the terms of this Amendment shall control.
+
+3. Governing Law . This Amendment shall be governed by, and construed in accordance with, the laws of the State of Delaware, without giving effect to any choice of law or conflict of law rules or provisions (whether of the State of Delaware or any other jurisdiction) that would cause the application of the laws of any jurisdiction other than the State of Delaware.
+
+4. Severability . Any provision hereof that is held to be invalid, illegal or unenforceable in any respect by a court of competent jurisdiction, shall be ineffective only to the extent of such invalidity, illegality or unenforceability, without affecting in any way the remaining provisions hereof, provided, however, that the parties will attempt in good faith to reform this Amendment in a manner consistent with the intent of any such ineffective provision for the purpose of carrying out such intent.
+
+5. Counterparts . This Amendment may be executed in one or more counterparts, all of which shall be considered one and the same agreement, and will become effective when one or more counterparts have been signed by a party and delivered to the other parties. Copies of executed counterparts of signature pages to this Amendment may be transmitted by PDF (portable document format) or facsimile and such PDFs or facsimiles will be deemed as sufficient as if actual signature pages had been delivered.
+
+[ Remainder of Page Intentionally Left Blank ]
+
+-3-
+
+IN WITNESS WHEREOF , the parties hereto have executed this Amendment to the Securities Purchase Agreement as of the date set forth in the first paragraph hereof.
+
+COMPANY: HIGHPEAK ENERGY, INC. By: | /s/ Michael Hollis Name: Michael Hollis Title: President and CEO
+
+[ Signature Page – Amendment to the Securities Purchase Agreement ]
+
+IN WITNESS WHEREOF , the parties hereto have executed this Amendment to the Securities Purchase Agreement as of the date set forth in the first paragraph hereof.
+
+PURCHASER: PT DANANTARA ENERGY INTERNATIONAL By: | /s/ Djamal Nasser Attamimi Name: Djamal Nasser Attamimi Title: Authorized Signatory
+
+[ Signature Page – Amendment to the Securities Purchase Agreement ]
+
+Exhibit A
+
+CERTIFICATE OF DESIGNATION
+
+[See Attached]

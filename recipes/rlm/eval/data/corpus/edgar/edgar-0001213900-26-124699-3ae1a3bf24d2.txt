@@ -1,0 +1,103 @@
+Exhibit 10.1
+
+CERTAIN IDENTIFIED INFORMATION HAS BEEN EXCLUDED FROM THIS EXHIBIT BECAUSE IT IS BOTH (I) NOT MATERIAL AND (II) THE TYPE OF INFORMATION THAT THE REGISTRANT TREATS AS PRIVATE OR CONFIDENTIAL. DOUBLE ASTERISKS DENOTE OMISSIONS.
+
+SECOND AMENDMENT TO AMENDED AND RESTATED
+
+EXCLUSIVE DEVELOPMENT AND DISTRIBUTION AGREEMENT
+
+This Second Amendment to Amended and Restated Exclusive Development and Distribution Agreement (“ Second Amendment ”) is entered into as of the date of the last signature below (the “ Second Amendment Date ”) by and between Zimmer, Inc., a Delaware corporation (“ Zimmer ”) and NeuroOne Medical Technologies Corporation, a Delaware corporation (“ Company ”). Unless otherwise defined herein, capitalized terms shall have the meanings ascribed to such terms in the Agreement (as defined below).
+
+Recitals
+
+a. Zimmer and Company entered into an Exclusive Development and Distribution Agreement dated July 20, 2020. The Exclusive Distribution Agreement was amended and restated by an Amended and Restated Exclusive Development and Distribution Agreement on October 25, 2024, and further amended by the First Amendment to Amended and Restated Exclusive Development and Distribution Agreement on December 31, 2025 (collectively, the “ Agreement ”).
+
+b. The Parties mutually desire to amend the Agreement, as of the Second Amendment Date, to amend certain terms in the Agreement in accordance with the terms and conditions of this Second Amendment.
+
+Amendment
+
+In consideration of the mutual covenants contained in the Agreement, the parties agree to amend the Agreement as follows:
+
+1. Amendment to Section 6.2(b) . Section 6.2(b) is hereby deleted in its entirety, and replaced with the following, and Exhibit F is hereby deleted in its entirety and replaced with Exhibit F attached hereto:
+
+6.2 Transfer Pricing; Initial Orders and Minimum Purchase Requirements.
+
+(b) Transfer Price for the Products . With respect to the transfer pricing from the Effective Date through December 31, 2027, the pricing for the Products shall be as set forth on Exhibit F hereto.
+
+The transfer price for calendar year 2028 et seq. for all the Products will be mutually agreed to by the Parties, negotiating in good faith, on or before [**] of each calendar year for the subsequent year. In the event the Parties are unable to reach agreement by such date, the transfer prices for the subsequent year shall remain the same as the transfer prices in effect for the prior year.
+
+2. Amendment to Section 6.2(c) . Section 6.2(c) is hereby deleted in its entirety, and replaced with the following, and Exhibit H is hereby deleted in its entirety and replaced with Exhibit H hereto:
+
+6.2 Transfer Pricing; Initial Orders and Minimum Purchase Requirements.
+
+(c) Minimum Purchase Requirements for SEEG-RF Electrodes. Zimmer agrees to the Minimum Purchase Requirements for each calendar quarter of the calendar year 2027 as set forth in Exhibit H hereto (the quantities of SEEG-RF Electrodes set forth in Exhibit H for each calendar quarter, together with the quantities subsequently agreed for each calendar quarter thereafter, the “ Minimum Purchase Requirements ”). The Parties agree that the Minimum Purchase Requirements may be met by any mix of SKUs contained in Table 2 of Exhibit F. The SKU mix will be communicated through Zimmer’s purchase orders.
+
+Second Amendment to Exclusive Development and Distribution Agreement | Page 1 of 6
+
+Zimmer shall submit purchase orders for no less than the Minimum Purchase Requirements for each calendar quarter of calendar year 2027 as follows: (i) for the first and second calendar quarters of 2027, [**] the Second Amendment Date; (ii) for the third calendar quarter, on or before [**]; and (iii) for the fourth calendar quarter, on or before [**]. For calendar year 2028 and all following years, Zimmer shall submit purchase orders for no less than the Minimum Purchase Requirements for each quarter at least [**] prior to the first day of such quarter. Although RF generators are not part of the Minimum Purchase Requirements, any purchase order(s) for RF generators will be submitted at least [**] prior to the first day of such quarter. If Minimum Purchase Requirements for the following calendar year have not been mutually agreed to by the Parties on or before the purchase order due dates for the first quarter or second quarter of said year, Zimmer will place purchase orders for the corresponding quarterly Minimum Purchase Requirement from the current year. For example, if 2028 Minimum Purchase Requirements have not been determined by [**], Company will mimic the 2027 first quarter and second quarter Minimum Purchase Requirements when placing the first quarter and second quarter purchase orders for 2028. If the Parties mutually agree to increase the Minimum Purchase Requirements for the next calendar year, Zimmer will purchase the difference in quarter 3 and quarter 4.
+
+The Minimum Purchase Requirements for SEEG-RF Electrodes for each calendar quarter of calendar year 2028 et seq . will be mutually agreed to by the Parties on or before [**] of each calendar year for calendar quarters in the subsequent year. In the event the Parties are unable to reach agreement, the Minimum Purchase Requirement for SEEG-RF Electrodes will be set at a five percent (5%) increase from the prior year.
+
+In the event that Zimmer fails to meet the Minimum Purchase Requirements during any quarter, Zimmer shall have the option, in its sole discretion, to take one of the following actions, within [**] of the end of the calendar quarter in which the quarterly Minimum Purchase Requirement was not met (“Cure Period”):
+
+(i) | Place a purchase order for the difference in the amount of Minimum Purchase Requirements purchased (or subject to outstanding purchase order for that quarter) and the Minimum Purchase Requirements for each product segment; or
+
+(ii) | Make a payment to the Company in an amount equal to the product of the respective Transfer Price multiplied by the difference between (1) the applicable quarterly Minimum Purchase Requirement for the product(s) minus (2) the number of units of such products purchased by Zimmer relating to the applicable quarter.
+
+If Zimmer fails to meet its Minimum Purchase Requirements in any quarter and does not take one of the actions set forth above within [**] after the end of each calendar quarter [**], the Company shall have the right to issue a written notice of termination of this Agreement which shall take effect [**] upon receipt of such written notice. During the [**] period beginning on the date that the Company provides written notice of such termination, notwithstanding anything herein to the contrary, the Company shall have the right to enter into discussions and negotiations with third parties regarding the potential licensing of the Products.
+
+3. Amendment to Section 5.1 . Section 5.1, Manufacturing and Supply Agreement, shall be amended by adding the following language to the end of the existing Section 5.1:
+
+For sake of clarity, nothing in this Agreement or the MS Agreement shall prohibit Company from shipping Zimmer Product to fulfill an accepted Purchase Order (as defined in the MS Agreement) prior to the delivery date stated on the Purchase Order. Additionally, Company shall only purchase raw materials to be used solely in the manufacture of Products for Zimmer based on Zimmer’s Purchase Orders; provided, however, that (i) nothing in this Section 5.1 shall restrict Company’s purchase of raw materials for use in any other product of the Company, and (ii) this restriction shall not apply at any time that Zimmer has failed to submit purchase orders for the Minimum Purchase Requirements when due under Section 6.2(c).
+
+Second Amendment to Exclusive Development and Distribution Agreement | Page 2 of 6
+
+4. Adding Section 1.9 . The following shall be added as Section 1.9 to the Agreement:
+
+1.9 Non-Recurring Engineering .
+
+(a) | During the 2027 calendar year, Company will undertake certain non-recurring engineering activities (“NRE Activities”) relating to the Products. Within [**] following the Second Amendment Date, the Parties shall work in good faith to finalize a statement of work, defining the NRE Activities, deliverables, and timeline (the “Statement of Work”).
+
+(b) | Company shall provide the services described in each Statement of Work for a fixed fee of $950,000 (the “NRE Activities Fee”). For sake of clarity, no NRE Activities Fees shall be due and owing until a mutually agreed upon Statement of Work has been executed by the Parties. The Parties shall determine in good faith and outline in the Statement of Work which costs and expenses incurred by the Company are included as part of the NRE Activities Fee.
+
+(c) | Zimmer shall remit (i) $350,000 of the NRE Activities Fee to Company on or before January 15, 2027, (ii) $200,000 of the NRE Activities Fee to Company on or before April 15, 2027, (iii) $200,000 of the NRE Activities Fee to Company on or before July 15, 2027, and (iv) $200,000 of the NRE Activities Fee to Company on or before October 15, 2027. If at any time during the 2027 calendar year, Company voluntarily pauses Product shelf-life extension work for reasons within the Company’s reasonable control (and not as a result of any act or omission of Zimmer, any supplier or any regulatory authority), whether such activity is an NRE Activity, Zimmer may withhold the NRE Activity payment(s) outlined above. For the avoidance of doubt, the failure of any shelf-life extension testing or study to achieve its intended results, and any suspension, delay or modification of shelf-life extension work resulting from such failure (including for root-cause investigation, redesign or re-testing), shall not constitute a pause of such work for purposes of this Section 1.9(c), and shall not entitle Zimmer to withhold, reduce, delay or offset any payment of the NRE Activities Fee. If Zimmer terminates this Agreement pursuant to Section 10.3(c), all unpaid installments of the NRE Activities Fee for the calendar year in which such termination becomes effective shall become due and payable in accordance with this Section 1.9(c).
+
+5. Adding Section 11.17 . The following shall be added as Section 11.17 to the Agreement:
+
+11.17 Quarterly Business Reviews . During each calendar year during the Term, the Parties shall hold four (4) in-person quarterly business review meetings (each, a “Quarterly Business Review”), with one meeting during each calendar quarter. Two Quarterly Business Reviews shall be held at Company’s headquarters in Minnesota, and two shall be held at Zimmer’s headquarters in Florida. The Parties shall mutually determine the date and time of each meeting, and which calendar quarters will be held at each location, taking into account their respective schedules.
+
+6. Adding Section 11.18 . The following shall be added as Section 11.18 to the Agreement:
+
+11.18 Strategic Alignment . [**].
+
+7. Entire Agreement . Except as specifically amended above, the Agreement shall continue in full force and effect. In the event of any conflict or inconsistency between the terms and conditions of this Second Amendment and the Agreement, the terms and conditions of this Second Amendment will prevail.
+
+8. Electronic Signatures . Each party acknowledges that this Second Amendment may be executed in counterparts and may be executed via electronic or online signature software, to the full extent permitted by applicable laws and regulations. E-mail, facsimile or other electronic signatures and photocopies of said signatures shall have the same full force and effect as original signatures.
+
+* * *
+
+Second Amendment to Exclusive Development and Distribution Agreement | Page 3 of 6
+
+IN WITNESS WHEREOF, the undersigned have caused this Second Amendment to be executed and delivered as of the Second Amendment Date.
+
+ZIMMER, INC. | NEUROONE MEDICAL TECHNOLOGIES, CORPORATION Signature: | /s/ Brian Hatcher | Signature: | /s/ Dave Rosa Printed Name: | Brian Hatcher | Printed Name: | Dave Rosa Title: | President CMFT, Trauma and FNA | Title: | CEO Date: | 23-Nov-26 | Date: | 20-Nov-2026
+
+Second Amendment to Exclusive Development and Distribution Agreement | Page 4 of 6
+
+Exhibit F
+
+Transfer Prices
+
+Table 1
+
+[**]
+
+Second Amendment to Exclusive Development and Distribution Agreement | Page 5 of 6
+
+Exhibit H
+
+Minimum Purchase Requirements
+
+Item | Calendar Quarter | Minimums sEEG-RF Electrodes | Q1 2027 | [**] sEEG-RF Electrodes | Q2 2027 | [**] sEEG-RF Electrodes | Q3 2027 | [**] sEEG-RF Electrodes | Q4 2027 | [**]
+
+Second Amendment to Exclusive Development and Distribution Agreement | Page 6 of 6

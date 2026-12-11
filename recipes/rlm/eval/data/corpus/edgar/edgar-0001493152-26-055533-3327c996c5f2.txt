@@ -1,0 +1,211 @@
+Exhibit 10.1
+
+STOCK PURCHASE AGREEMENT
+
+This Stock Purchase Agreement (this “ Agreement ”), dated as of December 7, 2026, is entered into between Alset Inc., a Texas corporation, having its principal office at 4800 Montgomery Lane, Suite 210, Bethesda, Maryland 20814 (“ Seller ”) and EnerSyn Global Inc., a Nevada corporation, having its principal office at 4800 Montgomery Lane, Suite 210, Bethesda, Maryland 20814 (“ Buyer ”).
+
+RECITALS
+
+WHEREAS, Seller owns 505,341,376 issued and outstanding shares of common stock, par value $0.0001, of which it proposes to sell 103,758,469 (the “ Shares ”), of Hapi Metaverse Inc. (“ Hapi Metaverse ” or the “ Company ”), representing 20.44% of Hapi Metaverse’s outstanding capital;
+
+WHEREAS, the Seller is a significant shareholder of the Buyer;
+
+WHEREAS, the Seller is indebted to the Buyer in the amount of U.S. $4,088,115;
+
+WHEREAS, Seller wishes to sell to Buyer, and Buyer wishes to purchase from Seller, the Shares, subject to the terms and conditions set forth herein; and
+
+WHEREAS, the Board of Directors of each Seller and Buyer has determined that the Purchase Price and the transactions contemplated hereby are fair and reasonable to such party and its shareholders;
+
+NOW, THEREFORE, in consideration of the mutual covenants and agreements hereinafter set forth and for other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the parties hereto agree as follows:
+
+ARTICLE I
+
+Definitions
+
+The following terms have the meanings specified or referred to in this ARTICLE I:
+
+“ Action ” means any claim, action, cause of action, demand, lawsuit, arbitration, inquiry, audit, notice of violation, proceeding, litigation, citation, summons, subpoena or investigation of any nature, civil, criminal, administrative, regulatory or otherwise, whether at law or in equity.
+
+“ Agreement ” has the meaning set forth in the preamble.
+
+“ Balance Sheet ” has the meaning set forth in Section 3.06.
+
+“ Balance Sheet Date ” has the meaning set forth in Section 3.06.
+
+“ Buyer ” has the meaning set forth in the preamble.
+
+“ Closing ” has the meaning set forth in Section 2.04.
+
+“ Closing Date ” has the meaning set forth in Section 2.04.
+
+“ Common Stock ” has the meaning set forth in Section 3.04.
+
+“ Company ” has the meaning set forth in the recitals.
+
+“ Contracts ” means all contracts, leases, deeds, mortgages, licenses, instruments, notes, commitments, undertakings, indentures, joint ventures and all other agreements, commitments and legally binding arrangements, whether written or oral.
+
+“ Dollars” or “$ ” means the lawful currency of the United States.
+
+“ Encumbrance ” means any charge, claim, community property interest, pledge, condition, equitable interest, lien (statutory or other), option, security interest, mortgage, easement, encroachment, right of way, right of first refusal, or restriction of any kind, including any restriction on use, voting, transfer, receipt of income or exercise of any other attribute of ownership.
+
+“ Financial Statements ” has the meaning set forth in Section 3.06.
+
+“ GAAP ” means United States generally accepted accounting principles in effect from time to time.
+
+“ Governmental Authority ” means any federal, state, local or foreign government or political subdivision thereof, or any agency or instrumentality of such government or political subdivision, or any self-regulated organization or other non-governmental regulatory authority or quasi-governmental authority (to the extent that the rules, regulations or orders of such organization or authority have the force of Law), or any arbitrator, court or tribunal of competent jurisdiction.
+
+“ Governmental Order ” means any order, writ, judgment, injunction, decree, stipulation, determination or award entered by or with any Governmental Authority.
+
+“ Interim Balance Sheet ” has the meaning set forth in Section 3.06.
+
+“ Interim Balance Sheet Date ” has the meaning set forth in Section 3.06.
+
+“ Interim Financial Statements ” has the meaning set forth in Section 3.06.
+
+“ Law ” means any statute, law, ordinance, regulation, rule, code, order, constitution, treaty, common law, judgment, decree, other requirement or rule of law of any Governmental Authority.
+
+“ Liabilities ” has the meaning set forth in Section 3.07.
+
+“ Permits ” means all permits, licenses, franchises, approvals, authorizations, registrations, certificates, variances and similar rights obtained, or required to be obtained, from Governmental Authorities.
+
+“ Person ” means an individual, corporation, partnership, joint venture, limited liability company, Governmental Authority, unincorporated organization, trust, association or other entity.
+
+“ Purchase Price ” has the meaning set forth in Section 2.02.
+
+“ Securities Act ” means the U.S. Securities Act of 1933, as amended.
+
+“ Seller ” has the meaning set forth in the preamble.
+
+“ Shares ” has the meaning set forth in the recitals.
+
+“ Unaudited Financial Statements ” has the meaning set forth in Section 3.06.
+
+ARTICLE II
+
+Purchase and sale
+
+Section 2.01 Purchase and Sale. Subject to the terms and conditions set forth herein, at the Closing, Seller shall sell to Buyer, and Buyer shall purchase from Seller, the Shares, free and clear of all Encumbrances (other than restrictions on transfer arising under applicable state or federal securities Laws), for the consideration specified in Section 2.02 .
+
+Section 2.02 Purchase Price. The aggregate purchase price for the Shares shall be $4,088,115.00 (the “ Purchase Price ”), which shall be paid by the release by the Buyer of a debt by the Seller to the Buyer in the amount of U.S. $4,088,115.
+
+Section 2.03 Transactions to be Effected at the Closing.
+
+(a) | At the Closing, Buyer shall deliver to Seller the Purchase Price, in the form of the release of a debt in the amount of $4,088,115.00; (b) | At the Closing, Seller shall deliver to Buyer a stock certificate evidencing the Shares, duly endorsed in blank or accompanied by stock powers or other instruments of transfer duly executed in blank, with all required stock transfer tax stamps affixed thereto.
+
+Section 2.04 Closing. Subject to the terms and conditions of this Agreement, the purchase and sale of the Shares contemplated hereby shall take place at a closing (the “ Closing ”) to be held after the last of the conditions to Closing set forth in ARTICLE VII have been satisfied or waived (other than conditions which, by their nature, are to be satisfied on the Closing Date), remotely by electronic exchange of documents and signatures, or at such other time or on such other date or at such other place as Seller and Buyer may mutually agree upon in writing (the day on which the Closing takes place being the “ Closing Date ”).
+
+ARTICLE III
+
+Representations and warranties of seller
+
+Seller represents and warrants to Buyer that the statements contained in this ARTICLE III are true and correct as of the date hereof.
+
+Section 3.01 Good and Valid Title of Seller. Seller is the record owner of and has good and valid title to the Shares to be sold by such Seller hereunder, free and clear of all Encumbrances, and, upon consummation of the transfer of such Shares as contemplated hereby, Buyer shall have good and valid title to such Shares free and clear of any Encumbrances .
+
+Section 3.02 Authority of Seller. Seller has the requisite legal capacity, power and authority to: (a) execute and deliver this Agreement; (b) perform his obligations hereunder and thereunder; and (iii) consummate the transactions contemplated hereby and thereby. This Agreement (assuming due authorization, execution and delivery by each other party thereto) constitutes a legal, valid and binding obligation of Seller enforceable against Seller in accordance with its terms (subject to any applicable bankruptcy, insolvency, reorganization, moratorium or similar Laws now or hereafter in effect relating to creditors’ rights generally or to general principles of equity).
+
+Section 3.03 Organization, Authority and Qualification of the Company. The Company is a corporation duly organized, validly existing and in good standing under the Laws of the state of Delaware and has full corporate power and authority to own, operate or lease the properties and assets now owned, operated or leased by it and to carry on its business as it has been and is currently conducted. All corporate actions taken by the Company in connection with this Agreement will be duly authorized on or prior to the Closing.
+
+Section 3.04 Capitalization. The authorized capital stock of the Company consists of 1,000,000,000 shares of common stock, par value $0.0001 (“ Common Stock ”), of which 507,610,326 shares are issued and outstanding and 103,758,469 of which constitute the Shares. All of the Shares have been duly authorized, are validly issued, fully paid and non-assessable, and are owned of record and beneficially by Seller, free and clear of all Encumbrances. Upon consummation of the transactions contemplated by this Agreement, Buyer shall own the Shares, free and clear of all Encumbrances. All of the Shares were issued in compliance with applicable Laws. None of the Shares were issued in violation of any agreement, arrangement or commitment to which Seller or the Company is a party or is subject to or in violation of any preemptive or similar rights of any Person.
+
+The Shares are being sold pursuant to an exemption to registration, are not included in any effective registration statement with the Securities and Exchange Commission, and shall bear the following restrictive legend:
+
+THE SECURITIES ISSUABLE UNDER THIS AGREEMENT HAVE NOT BEEN REGISTERED UNDER THE UNITED STATES SECURITIES ACT OF 1933, AS AMENDED (THE “ SECURITIES ACT ”), APPLICABLE STATE LAW, OR APPLICABLE LAWS OF ANY FOREIGN JURISDICTION, AND MAY NOT BE SOLD, OFFERED FOR SALE, DISTRIBUTED, ASSIGNED, OFFERED, PLEDGED OR OTHERWISE TRANSFERRED UNLESS (A) THERE IS AN EFFECTIVE REGISTRATION STATEMENT UNDER THE SECURITIES ACT AND APPLICABLE STATE OR FOREIGN SECURITIES LAWS COVERING ANY SUCH TRANSACTION OR (B) SUCH TRANSACTION IS EXEMPT FROM REGISTRATION UNDER THE SECURITIES ACT AND APPLICABLE STATE OR FOREIGN SECURITIES LAWS COVERING SUCH TRANSACTION.
+
+Section 3.05 No Conflicts; Consents. The execution, delivery and performance by Seller of this Agreement to which it is or will be a party, and the consummation of the transactions contemplated hereby and thereby, do not and will not conflict with or result in a violation or breach of, or default under, any provision of the certificate of incorporation, by-laws or other organizational documents of the Company.
+
+Section 3.06 Financial Statements. Complete copies of the Company’s unaudited financial statements consisting of the balance sheets of the Company as at December 31 for the fiscal years ended 2025 and 2024 and the related statements of operations, stockholders’ equity and cash flow for the years then ended (the “ Unaudited Financial Statements ”), and unaudited financial statements consisting of the balance sheet of the Company as at June 30 and the related statements of operations, stockholders’ equity and cash flow for the three month period then ended (the “ Interim Financial Statements ” and together with the Unaudited Financial Statements, the “ Financial Statements ”) have been delivered to Buyer. The Financial Statements have been prepared in accordance with GAAP applied on a consistent basis throughout the periods involved, subject, in the case of the Interim Financial Statements, to normal and recurring year-end adjustments (the effect of which will not be materially adverse) and the absence of notes (that, if presented, would not differ materially from those presented in the Financial Statements). The Financial Statements are based on the books and records of the Company, and fairly present in all material respects the financial condition of the Company as of the respective dates they were prepared and the results of the operations of the Company for the periods indicated. The balance sheet of the Company as of December 31, 2025 is referred to herein as the “ Balance Sheet ” and the date thereof as the “ Balance Sheet Date ” and the balance sheet of the Company as of quarter ended June 30, 2026 is referred to herein as the “ Interim Balance Sheet ” and the date thereof as the “ Interim Balance Sheet Date ”. The Company maintains a standard system of accounting established and administered in accordance with GAAP.
+
+Section 3.07 Undisclosed Liabilities. The Company has no material liabilities (“ Liabilities ”), except (a) those which are adequately reflected or reserved against in the Balance Sheet as of the Balance Sheet Date, and (b) those which have been incurred in the ordinary course of business consistent with past practice since the Balance Sheet Date and which are not, individually or in the aggregate, material in amount.
+
+Section 3.08 Absence of Certain Changes, Events and Conditions. Since the Balance Sheet Date, the Company has been operating in the ordinary course of business consistent with past practice and there has not been, with respect to the Company, any change, event, condition, or development that is, or could reasonably be expected to be, individually or in the aggregate, materially adverse to the business, results of operations, condition (financial or otherwise), or assets of the Company.
+
+Section 3.09 Brokers. No broker, finder or investment banker is entitled to any brokerage, finder’s or other fee or commission in connection with the transactions contemplated by this Agreement based upon arrangements made by or on behalf of Seller.
+
+ARTICLE IV
+
+Representations and warranties of buyer
+
+Buyer represents and warrants to Seller that the statements contained in this ARTICLE IV are true and correct as of the date hereof.
+
+Section 4.01 Organization and Authority of Buyer. Buyer is a corporation duly organized, validly existing, and in good standing under the Laws of the state of Nevada. Buyer has full corporate power and authority to enter into this Agreement to which Buyer is a party, to carry out its obligations hereunder and thereunder, and to consummate the transactions contemplated hereby and thereby. The execution and delivery by Buyer of this Agreement, the performance by Buyer of its obligations hereunder and thereunder, and the consummation by Buyer of the transactions contemplated hereby and thereby have been duly authorized by all requisite corporate action on the part of Buyer, except, to the extent it may be necessary, the approval of the stockholders of the Buyer holding the majority of the issued and outstanding shares of the Buyer. This Agreement constitutes legal, valid, and binding obligations of Buyer enforceable against Buyer in accordance with its terms.
+
+Section 4.02 No Conflicts; Consents. The execution, delivery, and performance by Buyer of this Agreement to which it is a party, and the consummation of the transactions contemplated hereby and thereby, do not and will not: (a) violate or conflict with any provision of the certificate of incorporation, by-laws, or other governing documents of Buyer; or (b) violate or conflict with any provision of any Law or Governmental Order applicable to Buyer.
+
+Section 4.03 Brokers. No broker, finder or investment banker is entitled to any brokerage, finder’s or other fee or commission in connection with the transactions contemplated by this Agreement based upon arrangements made by or on behalf of Buyer.
+
+ARTICLE V
+
+CLOSING Conditions
+
+Section 5.01 Conditions to Obligations of All Parties. The obligations of each party to consummate the transactions contemplated by this Agreement shall be subject to the fulfillment, at or prior to the Closing, of each of the following conditions:
+
+(a) Nasdaq shall not have objected to this Agreement and the transactions hereby.
+
+(b) No Governmental Authority shall have enacted, issued, promulgated, enforced or entered any Governmental Order which is in effect and has the effect of making the transactions contemplated by this Agreement illegal, otherwise restraining or prohibiting consummation of such transactions or causing any of the transactions contemplated hereunder to be rescinded following completion thereof.
+
+(c) The stockholders of the Buyer holding the majority of the issued and outstanding shares of the Buyer shall have authorized entry into this agreement, if such approval shall be required by applicable law or the rules of the Nasdaq. The Buyer shall take such action as shall be necessary and proper to receive such authorization.
+
+Section 5.02 Conditions to Obligations of Buyer. The obligations of Buyer to consummate the transactions contemplated by this Agreement shall be subject to the fulfillment or Buyer’s waiver, at or prior to the Closing, of each of the following conditions:
+
+(a) The representations and warranties of Seller contained in ARTICLE III shall be true and correct in all respects (except for de minimis inaccuracies) on and as of the date hereof and on and as of the Closing Date with the same effect as though made at and as of such date (except those representations and warranties that address matters only as of a specified date, the accuracy of which shall be determined as of that specified date in all respects).
+
+(b) Seller shall have duly performed and complied in all material respects with all agreements, covenants, terms and conditions required by this Agreement, as applicable, to be performed or complied with by it prior to or on the Closing Date.
+
+(c) No Action shall have been commenced against Buyer, Seller or the Company, which would prevent the Closing. No injunction or restraining order shall have been issued by any Governmental Authority, and be in effect, which restrains or prohibits any transaction contemplated hereby.
+
+(d) Seller shall have delivered, or caused to be delivered, to Buyer stock certificates evidencing the Shares, free and clear of Encumbrances, duly endorsed in blank or accompanied by stock powers or other instruments of transfer duly executed in blank and with all required stock transfer tax stamps affixed.
+
+(e) Buyer shall have received a certificate of the Secretary or an Assistant Secretary (or equivalent officer) of Seller certifying that attached thereto are true and complete copies of all resolutions adopted by the board of directors of Seller authorizing the execution, delivery and performance of this Agreement to which it is a party and the consummation of the transactions contemplated hereby and thereby, and that all such resolutions are in full force and effect and are all the resolutions adopted in connection with the transactions contemplated hereby and thereby.
+
+(f) Seller shall have delivered to Buyer such other documents or instruments as Buyer reasonably requests and are reasonably necessary to consummate the transactions contemplated by this Agreement.
+
+Section 5.03 Conditions to Obligations of Seller. The obligations of Seller to consummate the transactions contemplated by this Agreement shall be subject to the fulfillment or Seller’s waiver, at or prior to the Closing, of each of the following conditions:
+
+(a) Buyer shall have duly performed and complied in all material respects with all agreements, covenants, terms and conditions required by this Agreement to be performed or complied with by it prior to or on the Closing Date.
+
+(b) No injunction or restraining order shall have been issued by any Governmental Authority, and be in effect, which restrains or prohibits any material transaction contemplated hereby.
+
+(c) The Purchase Price, in the form of the release of debt in an amount equal to such price, shall have been delivered.
+
+(d) Seller shall have received a certificate of the Secretary or an Assistant Secretary (or equivalent officer) of Buyer certifying that attached thereto are true and complete copies of all resolutions adopted by the board of directors of Buyer authorizing the execution, delivery and performance of this Agreement to which it is a party and the consummation of the transactions contemplated hereby and thereby, and that all such resolutions are in full force and effect and are all the resolutions adopted in connection with the transactions contemplated hereby and thereby.
+
+(e) Buyer shall have delivered to Seller such other documents or instruments as Seller reasonably requests and are reasonably necessary to consummate the transactions contemplated by this Agreement.
+
+ARTICLE VI
+
+Miscellaneous
+
+Section 6.01 Expenses. All costs and expenses incurred in connection with this Agreement and the transactions contemplated hereby shall be paid by the party incurring such costs and expenses.
+
+Section 6.02 Notices. All notices, requests, consents, claims, demands, waivers and other communications hereunder shall be in writing and shall be deemed to have been given (a) when delivered by hand (with written confirmation of receipt); (b) when received by the addressee if sent by a nationally or internationally recognized courier (receipt requested); (c) on the date sent by e-mail of a PDF document (with confirmation of transmission) if sent during normal business hours of the recipient, and on the next business day if sent after normal business hours of the recipient; or (d) on the third day after the date mailed, by certified or registered mail, return receipt requested, postage prepaid. Such communications must be sent to the respective parties at the following addresses (or at such other address for a party as shall be specified in a notice given in accordance with this Section):
+
+If to Seller: | Alset Inc. 4800 Montgomery Lane, Suite 210 Bethesda, MD 20814 If to Buyer: | EnerSyn Global Inc. 4800 Montgomery Lane, Suite 210 Bethesda, MD 20814
+
+Section 6.03 Severability. If any term or provision of this Agreement is invalid, illegal, or unenforceable in any jurisdiction, such invalidity, illegality, or unenforceability shall not affect any other term or provision of this Agreement.
+
+Section 6.04 Entire Agreement. This Agreement constitutes the sole and entire agreement of the parties to this Agreement with respect to the subject matter contained herein and therein, and supersede all prior and contemporaneous understandings and agreements, both written and oral, with respect to such subject matter.
+
+Section 6.05 Successors and Assigns. This Agreement shall be binding upon and shall inure to the benefit of the parties hereto and their respective successors and permitted assigns. Neither party may assign its rights or obligations hereunder without the prior written consent of the other party, which consent shall not be unreasonably withheld, conditioned or delayed. No assignment shall relieve the assigning party of any of its obligations hereunder.
+
+Section 6.06 No Third-Party Beneficiaries. This Agreement is for the sole benefit of the parties hereto and their respective successors and permitted assigns and nothing herein, express or implied, is intended to or shall confer upon any other Person or entity any legal or equitable right, benefit or remedy of any nature whatsoever under or by reason of this Agreement.
+
+Section 6.07 Amendment and Modification; Waiver. This Agreement may only be amended, modified or supplemented by an agreement in writing signed by each party hereto. No waiver by any party of any of the provisions hereof shall be effective unless explicitly set forth in writing and signed by the party so waiving. No waiver by any party shall operate or be construed as a waiver in respect of any failure, breach or default not expressly identified by such written waiver, whether of a similar or different character, and whether occurring before or after that waiver. No failure to exercise, or delay in exercising, any right, remedy, power or privilege arising from this Agreement shall operate or be construed as a waiver thereof; nor shall any single or partial exercise of any right, remedy, power or privilege hereunder preclude any other or further exercise thereof or the exercise of any other right, remedy, power or privilege.
+
+Section 6.08 Governing Law; Submission to Jurisdiction; Waiver of Jury Trial.
+
+(a) This Agreement shall be governed by and construed in accordance with the internal laws of the State of Maryland without giving effect to any choice or conflict of law provision or rule (whether of the State of Maryland or any other jurisdiction).
+
+(b) ANY LEGAL SUIT, ACTION OR PROCEEDING ARISING OUT OF OR BASED UPON THIS AGREEMENT OR THE TRANSACTIONS CONTEMPLATED HEREBY OR THEREBY MAY BE INSTITUTED IN THE FEDERAL COURTS OF THE UNITED STATES OF AMERICA OR THE COURTS OF THE STATE OF MARYLAND IN EACH CASE LOCATED IN THE COUNTY OF MONTGOMERY, AND EACH PARTY IRREVOCABLY SUBMITS TO THE EXCLUSIVE JURISDICTION OF SUCH COURTS IN ANY SUCH SUIT, ACTION OR PROCEEDING. SERVICE OF PROCESS, SUMMONS, NOTICE OR OTHER DOCUMENT BY MAIL TO SUCH PARTY’S ADDRESS SET FORTH HEREIN SHALL BE EFFECTIVE SERVICE OF PROCESS FOR ANY SUIT, ACTION OR OTHER PROCEEDING BROUGHT IN ANY SUCH COURT. THE PARTIES IRREVOCABLY AND UNCONDITIONALLY WAIVE ANY OBJECTION TO THE LAYING OF VENUE OF ANY SUIT, ACTION OR ANY PROCEEDING IN SUCH COURTS AND IRREVOCABLY WAIVE AND AGREE NOT TO PLEAD OR CLAIM IN ANY SUCH COURT THAT ANY SUCH SUIT, ACTION OR PROCEEDING BROUGHT IN ANY SUCH COURT HAS BEEN BROUGHT IN AN INCONVENIENT FORUM.
+
+(c) EACH PARTY ACKNOWLEDGES AND AGREES THAT ANY CONTROVERSY WHICH MAY ARISE UNDER THIS AGREEMENT IS LIKELY TO INVOLVE COMPLICATED AND DIFFICULT ISSUES AND, THEREFORE, EACH SUCH PARTY IRREVOCABLY AND UNCONDITIONALLY WAIVES ANY RIGHT IT MAY HAVE TO A TRIAL BY JURY IN RESPECT OF ANY LEGAL ACTION ARISING OUT OF OR RELATING TO THIS AGREEMENT OR THE TRANSACTIONS CONTEMPLATED HEREBY OR THEREBY. EACH PARTY TO THIS AGREEMENT CERTIFIES AND ACKNOWLEDGES THAT (A) NO REPRESENTATIVE OF ANY OTHER PARTY HAS REPRESENTED, EXPRESSLY OR OTHERWISE, THAT SUCH OTHER PARTY WOULD NOT SEEK TO ENFORCE THE FOREGOING WAIVER IN THE EVENT OF A LEGAL ACTION, (B) SUCH PARTY HAS CONSIDERED THE IMPLICATIONS OF THIS WAIVER, (C) SUCH PARTY MAKES THIS WAIVER VOLUNTARILY, AND (D) SUCH PARTY HAS BEEN INDUCED TO ENTER INTO THIS AGREEMENT BY, AMONG OTHER THINGS, THE MUTUAL WAIVERS AND CERTIFICATIONS IN THIS SECTION.
+
+Section 6.09 Specific Performance. The parties agree that irreparable damage would occur if any provision of this Agreement were not performed in accordance with the terms hereof and that the parties shall be entitled to specific performance of the terms hereof, in addition to any other remedy to which they are entitled at law or in equity.
+
+Section 6.10 Counterparts. This Agreement may be executed in counterparts, each of which shall be deemed an original, but all of which together shall be deemed to be one and the same agreement. A signed copy of this Agreement delivered by facsimile, e-mail or other means of electronic transmission shall be deemed to have the same legal effect as delivery of an original signed copy of this Agreement.
+
+[signature page follows]
+
+IN WITNESS WHEREOF, the parties hereto have caused this Agreement to be executed as of the date first written above.
+
+SELLER ALSET INC., a Texas corporation /s/ Lui Wai Leung Alan Name: | Lui Wai Leung Alan Title: | Co-Chief Financial Officer PURCHASER ENERSYN GLOBAL INC., a Nevada corporation /s/ Rongguo Wei Name: | Rongguo Wei Title: | Chief Financial Officer

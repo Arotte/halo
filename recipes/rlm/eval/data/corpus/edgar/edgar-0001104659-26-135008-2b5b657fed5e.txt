@@ -1,0 +1,241 @@
+Exhibit 10.2
+
+Execution Version
+
+SEVENTH AMENDMENT TO
+
+CREDIT AGREEMENT
+
+This SEVENTH AMENDMENT TO CREDIT AGREEMENT (this “ Amendment ”), dated as of December 3, 2026, is by and among BKV UPSTREAM MIDSTREAM, LLC, a Delaware limited liability company (the “ Borrower ”), BKV CORPORATION, a Delaware corporation (“ Holdings ”), each other Credit Party, each of the Lenders party hereto, and CITIBANK, N.A., as administrative agent for the Lenders (in such capacity, together with its successors in such capacity, the “ Administrative Agent ”).
+
+RECITALS
+
+A. The Borrower, Holdings, the Administrative Agent and the lenders from time to time party thereto (each, a “ Lender ,” and collectively, the “ Lenders ”) are party to that certain Credit Agreement, dated as of June 11, 2024 (as amended by that certain First Amendment to Credit Agreement dated as of July 19, 2024, that certain Second Amendment to Credit Agreement dated as of May 6, 2025, that certain Third Amendment to Credit Agreement dated as of September 22, 2025, that certain Fourth Amendment to Credit Agreement dated as of October 27, 2025, that certain Fifth Amendment to Credit Agreement dated as of March 30, 2026, that certain Sixth Amendment to Credit Agreement dated as of May 20, 2026, and as further amended, restated, amended and restated, supplemented or otherwise modified from time to time prior to the Seventh Amendment Effective Date (as defined below), the “ Existing Credit Agreement ”, and the Existing Credit Agreement, as amended by this Amendment, the “ Credit Agreement ”), pursuant to which the Lenders have made certain Loans and credit available to and on behalf of the Borrower.
+
+B. The Borrower, the Administrative Agent and the Lenders party hereto constituting all Lenders have agreed to amend certain provisions of the Existing Credit Agreement to, among other things, (a) increase the Aggregate Elected Commitment Amounts, (b) redetermine and increase the Borrowing Base to $1,150,000,000 and (c) modify certain commodity hedging requirements, in each case as more fully set forth herein.
+
+C. By executing and delivering a signature page to this Amendment, each Lender will, upon the Seventh Amendment Effective Date, have the Commitments in the principal amount set forth on Annex I hereto.
+
+NOW, THEREFORE, in consideration of the premises and the mutual covenants herein contained, for good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the parties hereto agree as follows:
+
+Section 1. Defined Terms . Each capitalized term which is defined in the Credit Agreement, but which is not defined in this Amendment, shall have the meaning ascribed to such term in the Existing Credit Agreement after giving effect to this Amendment. Unless otherwise indicated, all references to sections in this Amendment refer to sections in the Existing Credit Agreement as amended by this Amendment.
+
+Section 2. Amendments to Existing Credit Agreement . Subject to the satisfaction or waiver in writing of each of the conditions set forth in Section 4 below and in reliance upon the representations and warranties, covenants and agreements contained in this Amendment, the parties hereto hereby agree that on the Seventh Amendment Effective Date, the Existing Credit Agreement is amended as follows:
+
+2.1 The cover page of the Existing Credit Agreement is hereby amended by replacing the reference to “CITIBANK, N.A., BARCLAYS BANK PLC, BANGKOK BANK PUBLIC COMPANY LIMITED, NEW YORK BRANCH // BANGKOK BANK PUBLIC COMPANY LIMITED, CANADIAN IMPERIAL BANK OF COMMERCE, NEW YORK BRANCH, CITIZENS BANK, N.A., KEYBANC CAPITAL MARKETS INC., MIZUHO BANK, LTD., STANDARD CHARTERED BANK, SUMITOMO MITSUI BANKING CORPORATION, and TRUIST SECURITIES, INC., as Joint Lead Arrangers and Joint Bookrunners” therein with “CITIBANK, N.A., BARCLAYS BANK PLC, BANGKOK BANK PUBLIC COMPANY LIMITED, NEW YORK BRANCH // BANGKOK BANK PUBLIC COMPANY LIMITED, CANADIAN IMPERIAL BANK OF COMMERCE, NEW YORK BRANCH, CITIZENS BANK, N.A., KEYBANC CAPITAL MARKETS INC., MIZUHO BANK, LTD., STANDARD CHARTERED BANK, SUMITOMO MITSUI BANKING CORPORATION, TRUIST SECURITIES, INC., and RBC CAPITAL MARKETS, as Joint Lead Arrangers and Joint Bookrunners”.
+
+2.2 Section 1.02 of the Existing Credit Agreement is hereby amended to add the following defined terms in alphabetical order as follows:
+
+“ Hedge Test Date ” means, with respect to any Hedge Test Period, the earlier of (a) the date on which the financial statements for such Hedge Test Period are delivered pursuant to Section 8.01(a) or Section 8.01(b), as applicable, and (b) the date on which such financial statements are required to be delivered pursuant to Section 8.01(a) or Section 8.01(b) , as applicable.
+
+“ Hedge Test Period ” means each fiscal quarter and fiscal year of the Borrower ending after the Seventh Amendment Effective Date.
+
+“ Initial Rolling Hedge Period ” shall have the meaning assigned to such term in Section 8.18 .
+
+“ Seventh Amendment ” means that certain Seventh Amendment to Credit Agreement, dated as of December 3, 2026, by and among the Borrower, Holdings, each other Credit Party party thereto, each of the Lenders party thereto and the Administrative Agent.
+
+“ Seventh Amendment Effective Date ” means December 3, 2026.
+
+“ Specified Acquisition Purchaser ” means (a) any Credit Party or (b) any Restricted Subsidiary that will become a Guarantor (and grant Liens on its Property in accordance with Section 8.13 ) prior to or concurrently with the consummation of the Specified Acquisition in which it is the buyer.
+
+2.3 Section 1.02 of the Existing Credit Agreement is hereby amended by amending and restating the following definitions as follows:
+
+“ Aggregate Elected Commitment Amounts ” at any time shall equal the sum of the Elected Commitments, as the same may be increased, reduced or terminated pursuant to Section 2.06(c) . As of the Seventh Amendment Effective Date, the Aggregate Elected Commitment Amounts are $829,000,000.
+
+“ Arrangers ” means Citibank, N.A., Barclays Bank PLC, Bangkok Bank Public Company Limited, New York Branch // Bangkok Bank Public Company Limited, Canadian Imperial Bank of Commerce, New York Branch, Citizens Bank, N.A., KeyBanc Capital Markets Inc., Mizuho Bank, Ltd., Standard Chartered Bank, Sumitomo Mitsui Banking Corporation, Truist Securities, Inc., and RBC Capital Markets, each in their capacities as the joint lead arrangers and joint bookrunners hereunder.
+
+2
+
+“ Borrowing Base ” means at any time an amount equal to the amount determined in accordance with Section 2.07 , as the same may be adjusted from time to time pursuant to the Borrowing Base Adjustment Provisions. As of the Seventh Amendment Effective Date, the Borrowing Base is $1,150,000,000.
+
+“ Borrowing Base Swap Liquidation ” means the liquidation, monetization, unwinding, termination or transfer (by novation or otherwise) of any commodity Swap Agreement, or the amendment of any such Swap Agreement in any way that could reasonably be expected to reduce the Borrowing Base value thereof, as determined by the Administrative Agent in its sole discretion, including any sale, assignment, transfer or other disposition of Equity Interests in any Restricted Subsidiary that is a party to any such commodity Swap Agreement to a party that is not a Credit Party; provided that none of the following shall constitute a Borrowing Base Swap Liquidation: (a) any transfer (by novation or otherwise) of a Swap Agreement between or among the Credit Parties, (b) any novation of a Swap Agreement on the same terms from the existing counterparty to an Approved Counterparty, with a Credit Party being the “remaining party” for purposes of such novation, (c) the termination of a Swap Agreement at the end of its stated term, (d) any replacement, in a substantially contemporaneous transaction, of one or more Swap Agreements of any Credit Party with one or more Swap Agreements with any Credit Party covering Hydrocarbons of the type that were hedged pursuant to such replaced Swap Agreement(s) and with notional volumes, prices, tenors and economic effect during such tenors not less favorable to the applicable Credit Party as those set forth in such replaced Swap Agreement(s) and without cash payments or other consideration provided to any Credit Party in connection therewith and (e) the liquidation, termination, monetization or novation of any Swap Agreement required by Section 9.18(a)(ii) so long as such Swap Agreements were not taken into account when the Borrowing Base then in effect was most recently redetermined or adjusted by the Lenders; provided that if a Swap Agreement shall be partially replaced pursuant to clause (d) of this definition, then only the part of such Swap Agreement that is not so replaced shall be treated as the subject of a Borrowing Base Swap Liquidation.
+
+“ Loan Documents ” means this Agreement, the First Amendment, the Second Amendment, the Third Amendment, the Fourth Amendment, the Fifth Amendment, the Sixth Amendment, the Seventh Amendment, the Fee Letters, the Notes, the Letter of Credit Agreements, the Letters of Credit, the Security Instruments and any other agreement or document now or hereafter executed by a Credit Party in favor of the Administrative Agent, Collateral Agent and/or one or more Lenders in connection with any of the foregoing, or which has been designated by the Borrower and the Administrative Agent as a “Loan Document”.
+
+“ Sixth Amendment ” means that certain Sixth Amendment to Credit Agreement, dated as of May 20, 2026, by and among the Borrower, Holdings, each other Credit Party party thereto, each of the Lenders party thereto and the Administrative Agent.
+
+“ Specified Acquisition ” means any proposed acquisition by a Specified Acquisition Purchaser of Proved Oil and Gas Properties (or of 100% of the Equity Interests in a Person that owns Proved Oil and Gas Properties) for which a binding and enforceable purchase and sale agreement has been signed by such Specified Acquisition Purchaser.
+
+3
+
+2.4 Section 2.07(a) of the Existing Credit Agreement is hereby amended by amending and restating the provision as follows:
+
+“(a) Borrowing Base . For the period from and including the Seventh Amendment Effective Date to but excluding the first Redetermination Date thereafter, the amount of the Borrowing Base shall be $1,150,000,000. Notwithstanding the foregoing, the Borrowing Base may be subject to further adjustments between the Seventh Amendment Effective Date and the first scheduled Redetermination and in between subsequent Scheduled Redeterminations from time to time pursuant to Interim Redeterminations and the Borrowing Base Adjustment Provisions.”
+
+2.5 Section 8.18 of the Existing Credit Agreement is hereby amended by amending and restating the provision as follows:
+
+“Section 8.18 Commodity Hedging . The Borrower shall, and shall cause the Restricted Subsidiaries to, enter into and maintain Swap Agreements with Approved Counterparties in the form of swaps, collars (other than “three-way collars”), floors or other types reasonably acceptable to the Administrative Agent pursuant to which, as of each Hedge Test Date, the Borrower and the Restricted Subsidiaries shall hedge notional volumes covering at least 50% of the reasonably anticipated projected production calculated on a quarterly basis (as forecasted based on the then most recently delivered Reserve Report hereunder) from the Borrowing Base Properties constituting Proved Developed Producing Reserves for natural gas and natural gas liquids for the subsequent 12 calendar month period commencing on the first day of the fiscal quarter immediately following the related Hedge Test Period (such period, the “ Initial Rolling Hedge Period ”), and (b) at least 30% of the reasonably anticipated projected production calculated on a quarterly basis (as forecasted based on the then most recently delivered Reserve Report hereunder) from the Borrowing Base Properties constituting Proved Developed Producing Reserves for natural gas and natural gas liquids during the subsequent 12 calendar month period immediately following the Initial Rolling Hedge Period.”
+
+2.6 Section 9.05 of the Existing Credit Agreement is hereby amended by amending and restating the final hanging paragraph as follows:
+
+“Notwithstanding anything herein to the contrary, the Borrower will not, and will not permit any Restricted Subsidiary to, make any Investments (other than Investments made in cash and Swap Agreements entered into by a Credit Party pursuant to and in accordance with Section 9.18(a)(ii) in respect of Specified Acquisitions) in any Unrestricted Subsidiaries or any other Subsidiaries or Persons that are not Guarantors.”
+
+2.7 Section 9.18(a)(i) of the Existing Credit Agreement is hereby amended by amending and restating the provision as follows:
+
+“(i) Subject to clause (b) of this Section 9.18 , Swap Agreements with an Approved Counterparty in respect of commodities entered into not for speculative purposes the notional volumes for which (when aggregated with other commodity Swap Agreements then in effect other than Swap Agreements entered into pursuant to clause (ii) below, basis differential swaps on volumes already hedged pursuant to other Swap Agreements and put contracts) do not exceed, for the 48-month period as of the date such Swap Agreement is entered into (and for each month during the such period), 85% of the reasonably anticipated production from the Borrower and the Restricted Subsidiaries’ Oil and Gas Properties constituting Proved Reserves (as set forth in the most recent Reserve Report delivered pursuant to the terms of this Agreement) of crude oil, natural gas and natural gas liquids, calculated separately; provided , however , that such Swap Agreements shall not, in any case, have a tenor of longer than 48 months;”
+
+4
+
+2.8 Section 9.18(a)(ii) of the Existing Credit Agreement is hereby amended by amending and restating the provision as follows:
+
+“(ii) Swap Agreements that would be permitted by clause (i) hereof (but which shall not be subject to, or counted for purposes of, the limitations on notional volumes set forth in clause (i) hereof) pertaining to Oil and Gas Properties to be acquired pursuant to a Specified Acquisition; provided that (A) Swap Agreements pursuant to this Section 9.18(a)(ii) must be liquidated, terminated or otherwise monetized upon the earlier to occur of: (I) the date that is ninety (90) days after the execution of the purchase and sale agreement relating to the Specified Acquisition to the extent that such Specified Acquisition has not been consummated by such date, and (II) the date on which the purchase and sale agreement relating to such Specified Acquisition is terminated, and (B) the aggregate notional volumes hedged with respect to the reasonably anticipated projected production from Oil and Gas Properties to be acquired in such Specified Acquisition shall not exceed 85% of the reasonably anticipated projected production from Oil and Gas Properties constituting Proved Developed Producing Reserves from crude oil, natural gas and natural gas liquids, calculated separately, to be acquired in such Specified Acquisition, as set forth in the reserve report delivered to the Administrative Agent in connection with such Specified Acquisition; provided further , that such Swap Agreements entered into pursuant to this Section 9.18(a)(ii) shall not, in any case, have a tenor longer than thirty-six (36) months; and”
+
+2.9 Section 9.18(b) of the Existing Credit Agreement is hereby amended by amending and restating the provision as follows:
+
+“(b) If the Borrower determines that the notional volumes of Swap Agreements, excluding Swap Agreements permitted by Section 9.18(a)(ii) pertaining to Oil and Gas Properties to be acquired pursuant to a Specified Acquisition, in respect of commodities for a calendar quarter (other than basis differential swaps on volumes already hedged pursuant to other Swap Agreements and put contracts) exceeded 100% of actual production of Hydrocarbons in such calendar quarter for any of crude oil, natural gas or natural gas liquids, calculated separately, then the Borrower (i) shall promptly notify the Administrative Agent of such determination and (ii) shall, within thirty (30) days of such determination, terminate, create off-setting positions, or otherwise unwind or monetize existing Swap Agreements (excluding Swap Agreements permitted by Section 9.18(a)(ii) pertaining to Oil and Gas Properties to be acquired pursuant to a Specified Acquisition) such that, after giving effect to such actions, future hedging volumes will not exceed 100% of such reasonably anticipated projected production for the then-current and any succeeding calendar quarters.”
+
+2.10 Annex I attached to the Existing Credit Agreement is hereby deleted in its entirety and replaced with Annex I attached hereto; provided that upon the occurrence of the Seventh Amendment Effective Date, (a) each Lender who holds Loans in an aggregate amount less than its Applicable Percentage (after giving effect to the amendments effective on the Seventh Amendment Effective Date (including the increase to the Borrowing Base and the Aggregate Elected Commitment Amounts as set forth in Section 3 )) shall advance new Loans which shall be disbursed to the Administrative Agent and used to repay Loans outstanding to each Lender who holds Loans in an aggregate amount greater than its Applicable Percentage (after giving effect to the amendments effective on the Seventh Amendment Effective Date (including the increase to the Borrowing Base and the Aggregate Elected Commitment Amounts as set forth in Section 3)), (b) each Lender’s participation in each Letter of Credit, if any, shall be automatically adjusted to equal its Applicable Percentage, (c) such other adjustments shall be made as the Administrative Agent shall specify so that the Revolving Credit Exposure applicable to each Lender equals its Applicable Percentage and (d) each Lender party hereto waives any break funding payments owing to any such Lender that are required under Section 5.02 of the Credit Agreement as a result of the reallocation of the Loans and the other adjustments contemplated by this Amendment.
+
+5
+
+Section 3. Borrowing Base Redetermination; Aggregate Elected Commitment Amounts . Subject to the satisfaction or waiver in writing of each of the conditions set forth in Section 4 below and in reliance upon the representations, warranties, covenants, and agreements contained in this Amendment:
+
+3.1 the Administrative Agent and each Lender hereby redetermine and increase the Borrowing Base, effective as of the Seventh Amendment Effective Date, to $1,150,000,000 and the Administrative Agent, each Lender and the Borrower hereby agree and acknowledge that such redetermined Borrowing Base shall remain in effect until the date such Borrowing Base is otherwise adjusted pursuant to the terms of the Credit Agreement. The Borrower hereby accepts such Borrowing Base as so increased to be effective upon the Seventh Amendment Effective Date. The redetermination provided for herein shall be deemed to constitute the Scheduled Redetermination for October 15, 2026, and this Amendment shall constitute the New Borrowing Base Notice in accordance with Section 2.07(d) of the Credit Agreement; and
+
+3.2 Royal Bank of Canada, in its capacity as a Lender (“ RBC ”), hereby consents to the increase of its Elected Commitment from $38,000,000 to $67,000,000, and the Aggregate Elected Commitment Amounts shall be increased from $800,000,000 to $829,000,000 without the requirement for RBC to deliver an Elected Commitment Increase Certificate. Notwithstanding anything to the contrary herein or in the Credit Agreement, (a) such increases shall be allocated solely to RBC and not ratably among the Lenders and (b) the Elected Commitment of each Lender other than RBC shall remain unchanged by this Amendment.
+
+Section 4. Conditions Precedent . This Amendment shall become effective on the date when each of the following conditions is satisfied (the “ Seventh Amendment Effective Date ”):
+
+4.1 The Administrative Agent shall have executed and received from the Lenders constituting all of the Lenders, the Borrower and each other Credit Party counterparts (in such number as may be requested by the Administrative Agent) of this Amendment signed on behalf of each Person.
+
+4.2 The Administrative Agent shall have received from the applicable Credit Parties executed counterparts of Mortgages or supplements to Mortgages, as applicable, that grant to the Administrative Agent as security for the Obligations a first-priority Lien interest (subject only to Excepted Liens) on additional Oil and Gas Properties of the Credit Parties not already subject to a Lien of the Security Instruments such that, after giving effect thereto, the Mortgaged Properties will represent at least 90% of the PV-9 of the Borrowing Base Properties of the type set forth in clause (a) of the definition thereof evaluated in the Reserve Report most recently delivered pursuant to the Existing Credit Agreement prior to the Seventh Amendment Effective Date.
+
+4.3 The Administrative Agent shall have received title information setting forth the status of title to at least 85% of the PV-9 of the Borrowing Base Properties of the type set forth in clause (a) of the definition thereof evaluated in the most recently delivered Reserve Report.
+
+6
+
+4.4 The Administrative Agent shall have received a certificate of a Responsible Officer of the Borrower certifying that after giving effect to this Amendment on the Seventh Amendment Effective Date, (a) each representation and warranty set forth in Article VII of the Credit Agreement shall be true and correct in all material respects (except for those which have a materiality qualifier, which shall be true and correct in all respects as so qualified), except to the extent any such representations and warranties are expressly limited to an earlier date, in which case, on and as of the date hereof, such representations and warranties shall continue to be true and correct in all material respects (except for those which have a materiality qualifier, which shall be true and correct in all respects as so qualified) as of such specified earlier date, (b) since December 31, 2025, there has not been any event, development or circumstance that has had or could reasonably be expected to have a Material Adverse Effect, (c) no Default or Event of Default shall have occurred and be continuing and (d) the Borrower and the Restricted Subsidiaries have no Debt outstanding other than (i) the Loans and other extensions of credit under the Credit Agreement and (ii) any other Debt permitted by Section 9.02 of the Credit Agreement.
+
+4.5 The Administrative Agent shall have received a certificate of a Responsible Officer of each Credit Party setting forth (a) resolutions of its board of directors (or comparable governing body) with respect to the authorization of such Credit Party to execute, deliver and perform this Amendment and to enter into the transactions contemplated in the Loan Documents and perform its obligations thereunder, (b) the officers of such Credit Party (i) who are authorized to sign this Amendment and the other Loan Documents to which such Credit Party is a party and (ii) who will, until replaced by another officer or officers duly authorized for that purpose, act as its representative for the purposes of signing documents and giving notices and other communications in connection with the Credit Agreement and the other Loan Documents and the transactions contemplated thereby, (c) specimen signatures of such authorized officers, and (d) the bylaws, limited liability company agreements, limited partnership agreements, certificates of formation and certificates of limited partnership, as applicable, of such Credit Party, certified as being true and correct. The Administrative Agent and the Lenders may conclusively rely on such certificate until the Administrative Agent receives notice in writing from the Borrower to the contrary.
+
+4.6 The Administrative Agent shall have received certificates of the appropriate State agencies with respect to the existence, qualification and good standing of each Credit Party from its state of incorporation or formation and with respect to foreign qualification in any other jurisdiction in which such Credit Party owns Oil and Gas Properties.
+
+4.7 The Administrative Agent shall have received duly executed Notes payable to each Lender requesting a Note at least 1 Business Day prior to the Seventh Amendment Effective Date in a principal amount equal to its Maximum Credit Amount dated as of the Seventh Amendment Effective Date.
+
+4.8 The Administrative Agent shall have received an opinion of Sidley Austin LLP, special counsel to the Credit Parties, in form and substance reasonably acceptable to the Administrative Agent and its counsel, addressed to the Administrative Agent, the Lenders and the Issuing Banks.
+
+4.9 The Administrative Agent shall have received appropriate tax, judgment and UCC search certificates reflecting no prior Liens encumbering the Properties of Holdings, the Borrower and its Restricted Subsidiaries for each jurisdiction requested by the Administrative Agent other than those Liens permitted by Section 9.03 of the Credit Agreement.
+
+4.10 The Administrative Agent shall have received a solvency certificate from a Financial Officer of the Borrower substantially in the form of Exhibit L to the Credit Agreement.
+
+4.11 The Administrative Agent shall have received a Borrowing Request in accordance with Section 2.03 of the Credit Agreement, if applicable.
+
+7
+
+4.12 (a) The Administrative Agent and the Lenders shall have received, at least 5 days prior to the Seventh Amendment Effective Date, all documentation and other information about the Credit Parties required under applicable “know your customer” and anti-money laundering rules and regulations, including the USA Patriot Act that has been requested by the Administrative Agent or such Lender in writing at least 10 days prior to the Seventh Amendment Effective Date and (b) to the extent the Borrower qualifies as a “legal entity customer” under the Beneficial Ownership Regulation, any Lender that has requested, in a written notice to the Borrower at least 10 days prior to the Seventh Amendment Effective Date, a Beneficial Ownership Certification in relation to the Borrower shall have received such Beneficial Ownership Certification at least 5 days prior to the Seventh Amendment Effective Date.
+
+4.13 The Administrative Agent shall have received all fees and other amounts due and payable on or prior to the Seventh Amendment Effective Date, including, to the extent invoiced, reimbursement or payment of all reasonable and documented out-of-pocket expenses required to be reimbursed or paid by the Borrower hereunder (including the reasonable and documented fees and expenses of Latham & Watkins LLP, counsel to the Administrative Agent).
+
+Section 5. Representations and Warranties . In order to induce the Administrative Agent and the Lenders to enter into this Amendment, each of the Borrower and the other Credit Parties hereby represents and warrants to the Administrative Agent and the Lenders that:
+
+5.1 Accuracy of Representations and Warranties . The representations and warranties of each Credit Party contained in each Loan Document are true and correct in all material respects on and as of the date hereof except to the extent any such representations and warranties (a) are expressly limited to an earlier date, in which case, on and as of the date hereof, such representations and warranties continue to be true and correct in all material respects as of such specified earlier date or (b) are already qualified by materiality, Material Adverse Effect or a similar qualification, in which case, such representations and warranties are true and correct in all respects.
+
+5.2 Due Authorization . The execution and delivery of this Amendment and the performance of this Amendment and the Credit Agreement by the Borrower and each other Credit Party of this Amendment are within the Borrower’s and such Credit Party’s corporate or limited liability company powers, as applicable, and have been duly authorized by all necessary corporate or limited liability company action, as applicable, and, if required, action by any holders of its Equity Interests (including, without limitation, any action required to be taken by any class of directors, managers or supervisors of the Borrower or any other Person, whether interested or disinterested, in order to ensure the due authorization of this Amendment).
+
+5.3 Validity and Binding Effect . This Amendment has been duly executed and delivered by the Borrower and each other Credit Party, and this Amendment and the Credit Agreement constitute valid and binding obligations of the Borrower and each other Credit Party enforceable in accordance with its terms, except as the enforceability thereof may be limited by bankruptcy, insolvency, reorganization, moratorium or similar laws affecting creditors’ rights generally, and subject to general principles of equity, regardless of whether considered in a proceeding in equity or law.
+
+5.4 Absence of Defaults . No Default or Event of Default has occurred that is continuing immediately prior to and after giving effect to this Amendment.
+
+8
+
+Section 6. Reaffirmation; No Novation . Each Credit Party (a) consents to this Amendment and the Credit Agreement and reaffirms its obligations under the Credit Agreement and each other Loan Document to which it is a party, (b) reaffirms all of its obligations under the Guarantee and Collateral Agreement, the guarantees set out therein and any other guarantees in the Loan Documents to which it is a party, and confirms that the Guarantee and Collateral Agreement and such other guarantees remain in full force and effect on a continuous basis, (c) reaffirms each Lien granted by each Credit Party to the Administrative Agent for the benefit of the Secured Parties, (d) acknowledges and agrees that the agreements, pledges and grants of security interests by the Credit Parties contained in the Credit Agreement and the Loan Documents are, and shall remain, in full force and effect after giving effect to this Amendment, and (e) agrees that the Obligations outstanding under the Existing Credit Agreement remain outstanding under the Credit Agreement. This Amendment shall not extinguish the obligations for the payment of money outstanding under the Existing Credit Agreement or discharge or release the Lien or priority of any Loan Document or any other security therefor. Nothing herein contained shall be construed as a substitution or novation of the obligations outstanding under the Existing Credit Agreement or instruments securing or guaranteeing the same, which shall remain in full force and effect, except to any extent modified hereby.
+
+Section 7. Miscellaneous .
+
+7.1 Confirmation . The Existing Credit Agreement and each of the other Loan Documents, as specifically amended by this Amendment, are and shall continue to be in full force and effect and are hereby in all respects ratified and confirmed. The execution, delivery and effectiveness of this Amendment shall not, except as expressly provided herein, operate as a waiver of any right, power or remedy of any Lender or the Administrative Agent under any of the Loan Documents, nor constitute a waiver of any provision of any of the Loan Documents.
+
+7.2 Counterparts . This Amendment may be executed in counterparts (and by different parties hereto on different counterparts), each of which shall constitute an original, but all of which when taken together shall constitute a single contract. Delivery of an executed counterpart of a signature page of this Amendment that is an Electronic Signature transmitted by telecopy, emailed .pdf or any other electronic means that reproduces an image of an actual executed signature page shall be effective as delivery of a manually executed counterpart of this Amendment. The words “execution,” “signed,” “signature,” “delivery,” and words of like import in or relating to this Amendment shall be deemed to include Electronic Signatures, deliveries or the keeping of records in any electronic form (including deliveries by telecopy, emailed .pdf or any other electronic means that reproduces an image of an actual executed signature page), each of which shall be of the same legal effect, validity or enforceability as a manually executed signature, physical delivery thereof or the use of a paper-based recordkeeping system, as the case may be.
+
+7.3 No Oral Agreement . This Amendment, the Credit Agreement and the other Loan Documents represent the final agreement among the parties hereto and thereto and may not be contradicted by evidence of prior, contemporaneous or subsequent oral agreements of the parties. There are no unwritten oral agreements between the parties.
+
+7.4 GOVERNING LAW . THIS AMENDMENT SHALL BE GOVERNED BY, AND CONSTRUED IN ACCORDANCE WITH, THE LAWS OF THE STATE OF NEW YORK.
+
+7.5 Payment of Expenses; Indemnity . The Borrower agrees to pay or reimburse the Administrative Agent for all of its reasonable and documented out-of-pocket costs and expenses incurred in connection with this Amendment, any other documents prepared in connection herewith and the transactions contemplated hereby in accordance with Section 12.03 of the Credit Agreement. Section 12.03(b) of the Credit Agreement shall apply to this Amendment, mutatis mutandis .
+
+7.6 Severability . Any provision of this Amendment which is held to be invalid, illegal or unenforceable in any jurisdiction shall, as to such jurisdiction, be ineffective to the extent of such invalidity, illegality or unenforceability without affecting the validity, legality and enforceability of the remaining provisions hereof or thereof; and the invalidity of a particular provision in a particular jurisdiction shall not invalidate such provision in any other jurisdiction.
+
+9
+
+7.7 Loan Document . On and after the Seventh Amendment Effective Date, this Amendment shall for all purposes constitute a Loan Document.
+
+7.8 Successors and Assigns . This Amendment shall be binding upon and inure to the benefit of the parties hereto and their respective successors and permitted assigns.
+
+7.9 JURISDICTION; CONSENT TO SERVICE OF PROCESS; WAIVER OF JURY TRIAL . Section 12.09(b), (c) and (d) of the Credit Agreement shall apply to this Amendment, mutatis mutandis .
+
+[ Signature pages follow. ]
+
+10
+
+IN WITNESS WHEREOF, the parties hereto have caused this Amendment to be duly executed effective as of the day and year first above written.
+
+BORROWER: | BKV UPSTREAM MIDSTREAM, LLC By: | /s/ Christopher P. Kalnin Name: | Christopher P. Kalnin Title: | Chief Executive Officer HOLDINGS: | BKV CORPORATION By: | /s/ Christopher P. Kalnin Name: | Christopher P. Kalnin Title: | Chief Executive Officer
+
+[Signature Page To Seventh Amendment – BKV Upstream Midstream, LLC]
+
+CREDIT PARTIES: | BKV CHELSEA, LLC BKV BARNETT, LLC BKV OPERATING, LLC BKV MIDSTREAM, LLC BKV NORTH TEXAS, LLC KALNIN VENTURES LLC BKV BARNETT II, LLC BKV MARKETING, LLC BKV HERITAGE PKWY, LLC By: | /s/ Christopher P. Kalnin Name: | Christopher P. Kalnin Title: | Chief Executive Officer
+
+[Signature Page to Seventh Amendment – BKV Upstream Midstream, LLC]
+
+CITIBANK, N.A., as Administrative Agent and a Lender By: | /s/ Cathy Shepherd Name: | Cathy Shepherd Title: | Vice President
+
+[Signature Page to Seventh Amendment – BKV Upstream Midstream, LLC]
+
+BARCLAYS BANK PLC, as a Lender By: | /s/ Sydney G. Dennis Name: | Sydney G. Dennis Title: | Director
+
+[Signature Page to Seventh Amendment – BKV Upstream Midstream, LLC]
+
+Bangkok Bank Public Company Limited, New York Branch, as a Lender By: | /s/ Kitti Thanapuasuwan Name: | Kitti Thanapuasuwan Title: | VP & Support Services Manager
+
+[Signature Page to Seventh Amendment – BKV Upstream Midstream, LLC]
+
+CANADIAN IMPERIAL BANK OF COMMERCE, NEW YORK BRANCH, as a Lender By: | /s/ Scott W. Danvers Name: | Scott W. Danvers Title: | Authorized Signatory
+
+[Signature Page to Seventh Amendment – BKV Upstream Midstream, LLC]
+
+CITIZENS BANK, N.A., as a Lender By: | /s/ David Baron Name: | David Baron Title: | Senior Vice President
+
+[Signature Page to Seventh Amendment – BKV Upstream Midstream, LLC]
+
+KeyBank National Association, as a Lender By: | /s/ Christian Charbonnet Name: | Christian Charbonnet Title: | Vice President
+
+[Signature Page to Seventh Amendment – BKV Upstream Midstream, LLC]
+
+MIZUHO BANK, LTD., as a Lender By: | /s/ Edward Sacks Name: | Edward Sacks Title: | Managing Director
+
+[Signature Page to Seventh Amendment – BKV Upstream Midstream, LLC]
+
+Sumitomo Mitsui Banking Corporation, as a Lender By: | /s/ Nabeel Shah Name: | Nabeel Shah Title: | Executive Director
+
+[Signature Page to Seventh Amendment – BKV Upstream Midstream, LLC]
+
+TRUIST BANK, as a Lender By: | /s/ Joe Cooper Name: | Joe Cooper Title: | Vice President
+
+[Signature Page to Seventh Amendment – BKV Upstream Midstream, LLC]
+
+ROYAL BANK OF CANADA, as a Lender By: | /s/ Sue Carol Sedillo Name: | Sue Carol Sedillo Title: | Authorized Signatory
+
+[Signature Page to Seventh Amendment – BKV Upstream Midstream, LLC]
+
+Standard Chartered Bank, as a Lender By: | /s/ Jacqueline Edwards Name: | Jacqueline Edwards Title: | Executive Director, Relationship Manager
+
+[Signature Page to Seventh Amendment – BKV Upstream Midstream, LLC]
+
+FIRST HORIZON BANK, as a Lender By: | /s/ W. David McCarver IV Name: | W. David McCarver IV Title: | Senior Vice President
+
+[Signature Page to Seventh Amendment – BKV Upstream Midstream, LLC]
+
+Texas Capital Bank, as a Lender By: | /s/ Nupur Kumar Name: | Nupur Kumar Title: | Executive Director
+
+[Signature Page to Seventh Amendment – BKV Upstream Midstream, LLC]
+
+BP Energy Company, as a Lender By: | /s/ Will Shappley Name: | Will Shappley Title: | Vice President
+
+[Signature Page to Seventh Amendment – BKV Upstream Midstream, LLC]
+
+Goldman Sachs Bank USA, as a Lender By: | /s/ Elizabeth Tosin Name: | Elizabeth Tosin Title: | Authorized Signatory
+
+[Signature Page to Seventh Amendment – BKV Upstream Midstream, LLC]
+
+MORGAN STANLEY SENIOR FUNDING, INC., as a Lender By: | /s/ Ivan Kolembus Name: | Ivan Kolembus Title: | Vice President
+
+[Signature Page to Seventh Amendment – BKV Upstream Midstream, LLC]

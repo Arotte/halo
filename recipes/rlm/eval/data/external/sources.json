@@ -1,0 +1,97 @@
+{
+  "bfcl-multiple-gold.jsonl": {
+    "bytes": 32254,
+    "sha256": "244e00ce9395df948bcafc7bee64e8f9c87ef70887587d83cae45b13699f3047",
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_multiple.json"
+  },
+  "bfcl-multiple-input.jsonl": {
+    "bytes": 316583,
+    "sha256": "aef168155ebd74b7ac2401198b201343bc7d16d7a3d7e0d4e6d8ee82c6969b2a",
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_multiple.json"
+  },
+  "bfcl-parallel-gold.jsonl": {
+    "bytes": 65905,
+    "sha256": "3af54bf04e5b7640b03a9b6a82440f52474feb24b398f94435fd2b155c7727de",
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_parallel.json"
+  },
+  "bfcl-parallel-input.jsonl": {
+    "bytes": 172094,
+    "sha256": "fad375d68295776efb63e5aa331dd884f8635e7bb50e05908113c74f14281c3c",
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_parallel.json"
+  },
+  "bfcl-parallel_multiple-gold.jsonl": {
+    "bytes": 74601,
+    "sha256": "df4d2c16238c1465dc04697c273cf3ab4a450075fcd274e3dc86ad5bf0049b75",
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_parallel_multiple.json"
+  },
+  "bfcl-parallel_multiple-input.jsonl": {
+    "bytes": 347080,
+    "sha256": "8863ea8433239f55c5f016154cf0830853c89f693c6ea270396a2fa121960579",
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_parallel_multiple.json"
+  },
+  "bfcl-simple-gold.jsonl": {
+    "bytes": 60809,
+    "sha256": "2911a2bc00df82c4f999ffa64fedb0164cb88e96212ffa5972087eb91fd496ee",
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_simple.json"
+  },
+  "bfcl-simple-input.jsonl": {
+    "bytes": 280474,
+    "sha256": "fbc37b2ad252bf9af985582e0e07b456173fe627d957491472ea9cef5fb83158",
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_simple.json"
+  },
+  "cuad.zip": {
+    "bytes": 18309308,
+    "sha256": "f8161d18bea4e9c05e78fa6dda61c19c846fb8087ea969c172753bc2f45b999a",
+    "url": "https://raw.githubusercontent.com/TheAtticusProject/cuad/67faa0e6023b04fcaae6cc09497ab00e5d63a2a2/data.zip"
+  },
+  "gsm.jsonl": {
+    "bytes": 749738,
+    "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "url": "https://raw.githubusercontent.com/openai/grade-school-math/b0bb162abedc65e1fdd8e93ed090fd7598ee68bc/grade_school_math/data/test.jsonl"
+  },
+  "ifeval.jsonl": {
+    "bytes": 207111,
+    "sha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49",
+    "url": "https://raw.githubusercontent.com/google-research/google-research/26d8ccdab6fec61b5c83ad6327ea8bda9e580288/instruction_following_eval/data/input_data.jsonl"
+  },
+  "lex.parquet": {
+    "bytes": 146864,
+    "sha256": "cf3a30be32f5635bc269b12685290a27b144ad837391e776a2070ff0c3a521c4",
+    "url": "https://huggingface.co/datasets/coastalcph/lex_glue/resolve/c23fdff1a6bf74e0e1a71cb86f1e781d37da888c/unfair_tos/test-00000-of-00001.parquet"
+  },
+  "mmlu.parquet": {
+    "bytes": 4144185,
+    "sha256": "0e24a191921c2f453518a537a8b2117bd137e7714d4ef1565e9ba06c1ecb9ad8",
+    "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro/resolve/b189ec765aa7ed75c8acfea42df31fdae71f97be/data/test-00000-of-00001.parquet"
+  },
+  "niah_single_1-00000-of-00001.parquet": {
+    "bytes": 784459,
+    "sha256": "3219cf44d4966a7949f99f98831a203f7660346955a1293e47631e8ce6a1cf9f",
+    "url": "https://huggingface.co/datasets/lighteval/RULER-8192-Qwen-3/resolve/20332844dad052074010dc43056402f179ee2be2/data/niah_single_1-00000-of-00001.parquet"
+  },
+  "niah_single_2-00000-of-00001.parquet": {
+    "bytes": 6017857,
+    "sha256": "6ebb171fae738b9bf9c4a0350ed564cd0b5fc4050949f80b4126b0e13356ff32",
+    "url": "https://huggingface.co/datasets/lighteval/RULER-8192-Qwen-3/resolve/20332844dad052074010dc43056402f179ee2be2/data/niah_single_2-00000-of-00001.parquet"
+  },
+  "nli.zip": {
+    "bytes": 65362913,
+    "sha256": "e03fc77bbf8b53e2976a250e81d8a294bc3d5e5fb014521e477dee9340d6287b",
+    "url": "https://raw.githubusercontent.com/stanfordnlp/contract-nli/eced6528dd3c1d14d73f9a87df8f7bdbc03126f9/resources/contract-nli.zip"
+  },
+  "oo2.parquet": {
+    "bytes": 201037,
+    "sha256": "50baebacc54e46add67d8fddf5e882e2ab051f64b74860b0cc49603fe875ba71",
+    "url": "https://huggingface.co/datasets/oolongbench/oolong-synth/resolve/81d2f8d9349f6ff329d695f9be494051e9f05cb9/data/validation-00002-of-00009.parquet"
+  },
+  "oo3.parquet": {
+    "bytes": 773810,
+    "sha256": "ad294595113adc6c2bb7bbe5ef696ebddc8f32c045d7b7e4f7fd595a7f424a67",
+    "url": "https://huggingface.co/datasets/oolongbench/oolong-synth/resolve/81d2f8d9349f6ff329d695f9be494051e9f05cb9/data/validation-00003-of-00009.parquet"
+  },
+  "pairs.json": {
+    "bytes": 105644,
+    "sha256": "e14baad4ff09f327287e2a583c207b68e824761f84dd1d9b351fb654e61b3fcf",
+    "url": "https://huggingface.co/datasets/mit-oasys/oolong-pairs/resolve/d1e1522b86ac0c169bbc890b0471408aaa29e8fa/data/oolong-pairs-8192.json"
+  }
+}

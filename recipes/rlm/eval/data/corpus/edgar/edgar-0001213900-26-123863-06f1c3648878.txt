@@ -1,0 +1,247 @@
+Exhibit 10.1
+
+LOAN CONVERSION AGREEMENT
+
+(Initial Conversion of 3,000,000 Shares)
+
+Dated as of November 24, 2026
+
+This LOAN CONVERSION AGREEMENT (this “Agreement”) is made and entered into as of November 24, 2026 (the “Effective Date”), by and between:
+
+PLANET GREEN HOLDINGS CORP., a Nevada corporation (the “Company”), and BIN ZHOU, an individual and the Chairman of the Board of Directors of the Company (the “Lender”). The Company and the Lender are each a “Party” and together, the “Parties.”
+
+RECITALS
+
+WHEREAS, the Lender has from time to time advanced funds to the Company, and the Company is indebted to the Lender for certain outstanding loans and advances (collectively, the “Loans”);
+
+WHEREAS, the Company’s Board of Directors has approved, and the Company’s stockholders have approved, an arrangement permitting the Lender, at his option, to convert up to an aggregate principal amount of US$5,000,000 of loans made or to be made by the Lender to the Company into shares of the Company’s common stock, par value US$0.001 per share (the “Common Stock”), at a conversion price determined by reference to the five-Trading-Day VWAP immediately preceding the applicable Conversion Date, in each case subject to the terms of the applicable stockholder approval and applicable law and exchange rules;
+
+WHEREAS, the Lender wishes to effect an initial conversion of a portion of the outstanding principal amount of the Loans into 3,000,000 shares of Common Stock, and the Company wishes to issue such shares on the terms set forth herein;
+
+NOW, THEREFORE , in consideration of the mutual covenants and agreements contained herein, the Parties agree as follows:
+
+1. ACKNOWLEDGMENT OF LOANS; CONVERSION LIMIT
+
+1.1 Acknowledgment of Indebtedness. The Company acknowledges that the Lender has made loans and advances to the Company from time to time. The outstanding principal amount of the Loans as of the Effective Date shall be evidenced by the Company’s books and records. The Company shall not be required to convert any amount that is not supported by its books and records and reasonably satisfactory documentation of the relevant advance.
+
+1.2 Aggregate Authorization Limit. The Parties intend that the conversion contemplated by this Agreement be made within, and count toward, the aggregate US$5,000,000 principal amount authorization approved by the Company’s stockholders. The aggregate principal amount converted pursuant to this Agreement and any other conversion under the same approval shall not exceed that limit. No provision of this Agreement increases or renews that authorization.
+
+1.3 Principal Only. The amount of indebtedness discharged in the Initial Conversion (as defined below) shall be applied solely against outstanding principal of the Loans. Accrued and unpaid interest, if any, shall not be converted under this Agreement and shall remain payable in accordance with the applicable loan arrangements, unless otherwise separately agreed in writing and duly authorized.
+
+2. INITIAL CONVERSION
+
+2.1 Initial Conversion Shares. Subject to the satisfaction or waiver of the conditions in Section 5, the Company shall issue to the Lender, and the Lender shall accept, an aggregate of 3,000,000 shares of Common Stock (the “Initial Conversion Shares”) in exchange for the discharge of a portion of the outstanding principal amount of the Loans calculated in accordance with this Section 2 (the “Initial Conversion”).
+
+Planet Green Holdings Corp. – Loan Conversion Agreement | Page 1
+
+2.2 Conversion Date. The “Conversion Date” for the Initial Conversion shall be November 24, 2026, provided that (a) the Company has received from the Lender a duly executed conversion notice substantially in the form of Exhibit A on or before that date, and (b) the issuance can lawfully be completed on that date. If the conversion notice is received after November 24, 2026, or if issuance cannot lawfully be completed on that date, the Conversion Date shall instead be the date specified in a replacement or amended conversion notice accepted by the Company, and the applicable VWAP period shall be determined by reference to that Conversion Date.
+
+2.3 Conversion Price; Approved VWAP Formula. The conversion price per share (the “Conversion Price”) shall be the five-Trading-Day volume-weighted average price (“VWAP”) of the Common Stock immediately preceding the Conversion Date, determined in the manner required by the stockholder-approved proposal and the Company’s definitive proxy statement relating to that approval (the “Approved VWAP Formula”). The five Trading Days for a November 24, 2026 Conversion Date are expected to be November 17, 18, 19, 20 and 23, 2026, assuming each was a Trading Day on the principal market for the Common Stock.
+
+For clarity, the Conversion Price shall be obtained from Bloomberg L.P. or the other nationally recognized financial data service specified or reasonably selected in accordance with the Approved VWAP Formula. The Parties shall use the precise calculation methodology and source prescribed by the Approved VWAP Formula. This Agreement does not substitute a simple average of daily closing prices, a typical-price estimate, or an arithmetic average of daily VWAPs for the Approved VWAP Formula unless that is expressly the methodology required by the definitive proxy statement.
+
+2.4 Principal Amount Discharged. The aggregate principal amount of the Loans to be discharged in the Initial Conversion (the “Conversion Amount”) shall equal 3,000,000 multiplied by the Conversion Price. The Conversion Amount shall be calculated in U.S. dollars and rounded to the nearest cent. The Company shall prepare a written calculation statement showing the applicable five-Trading-Day period, the source report, the Conversion Price and the Conversion Amount, and shall deliver it to the Lender before Closing. If the Conversion Amount exceeds the outstanding principal balance of the Loans eligible for conversion or would cause the aggregate converted principal to exceed the US$5,000,000 authorization, the Initial Conversion shall not close unless the Parties first amend the number of shares or other terms in a manner consistent with the stockholder approval and applicable law.
+
+2.5 No Fractional Shares. The Initial Conversion is for exactly 3,000,000 whole shares. No fractional share calculation is required.
+
+2.6 Remaining Indebtedness. Immediately following the Initial Conversion, the outstanding principal amount of the Loans shall be reduced by the Conversion Amount. All remaining principal, together with any accrued and unpaid interest, shall remain outstanding and subject to the terms of the applicable loan documents or, if there are no separate written loan documents, the terms otherwise agreed by the Parties in writing.
+
+2.7 No Further Conversion Commitment. This Agreement documents only the Initial Conversion. It does not obligate the Lender to convert, or the Company to issue, any additional shares. Any subsequent conversion shall require a separate written conversion notice and shall remain subject to the remaining availability under the stockholder-approved authorization, applicable corporate approvals, securities laws and exchange requirements.
+
+3. CLOSING AND ISSUANCE
+
+3.1 Closing. The closing of the Initial Conversion (the “Closing”) shall take place on November 24, 2026, or on such other date as the Parties may agree in writing after the Conversion Price and Conversion Amount have been determined and the conditions in Section 5 have been satisfied or waived to the extent legally permissible (the “Closing Date”).
+
+Planet Green Holdings Corp. – Loan Conversion Agreement | Page 2
+
+3.2 Company Deliveries. At Closing, the Company shall: (a) issue the Initial Conversion Shares in the name of the Lender or in the name of a securities account or nominee designated in writing by the Lender, subject to applicable law; (b) instruct its transfer agent to register the Initial Conversion Shares in the Company’s stock ledger and deliver the applicable book-entry statement or other customary evidence of issuance; (c) deliver the Conversion Price and Conversion Amount calculation statement; and (d) deliver an updated loan balance statement reflecting the reduction of principal by the Conversion Amount.
+
+3.3 Lender Deliveries. At Closing, the Lender shall deliver the conversion notice in the form of Exhibit A, together with any customary documentation reasonably required by the Company, its transfer agent or counsel to issue the Initial Conversion Shares in compliance with applicable securities laws.
+
+3.4 Discharge Effective Upon Issuance. The Conversion Amount shall be deemed paid, satisfied, discharged and extinguished only upon the actual issuance and registration of the Initial Conversion Shares in the name of the Lender or his permitted designee. If the Initial Conversion Shares are not issued, the relevant principal indebtedness shall remain outstanding and shall not be deemed discharged.
+
+3.5 Status of Shares. When issued in accordance with this Agreement, the Initial Conversion Shares shall be duly authorized, validly issued, fully paid and non-assessable, and shall rank pari passu with the Company’s other issued and outstanding shares of Common Stock, subject to applicable securities-law restrictions and the Company’s governing documents.
+
+4. REPRESENTATIONS AND WARRANTIES
+
+4.1 Company Representations. The Company represents and warrants to the Lender, as of the Effective Date and the Closing Date, that:
+
+(a) The Company is a corporation duly incorporated, validly existing and in good standing under the laws of the State of Nevada.
+
+(b) The Company has the corporate power and authority to execute and deliver this Agreement and, subject to satisfaction of the conditions herein, to perform its obligations hereunder.
+
+(c) The execution, delivery and performance of this Agreement and the issuance of the Initial Conversion Shares have been or will be duly authorized by all necessary corporate action, including approval by the Board of Directors and stockholder approval to the extent required.
+
+(d) The Company will reserve and maintain a sufficient number of authorized but unissued shares of Common Stock to issue the Initial Conversion Shares.
+
+(e) The Initial Conversion Shares, when issued in accordance with this Agreement, will be duly authorized, validly issued, fully paid and non-assessable.
+
+(f) The Company will make such filings and notices with the Securities and Exchange Commission, NYSE American, its transfer agent and other applicable authorities as are required in connection with the Initial Conversion.
+
+4.2 Lender Representations. The Lender represents and warrants to the Company, as of the Effective Date and the Closing Date, that:
+
+(a) The Lender has full legal capacity and authority to execute and perform this Agreement.
+
+(b) The Lender is acquiring the Initial Conversion Shares for his own account and not with a view to, or for resale in connection with, any distribution in violation of the Securities Act of 1933, as amended (the “Securities Act”).
+
+(c) The Lender understands that the Initial Conversion Shares may not be registered under the Securities Act, may constitute restricted securities, and may not be offered, sold, pledged or otherwise transferred except pursuant to an effective registration statement or an available exemption from registration and in compliance with applicable securities laws.
+
+Planet Green Holdings Corp. – Loan Conversion Agreement | Page 3
+
+(d) The Lender has had the opportunity to review the Company’s publicly available filings and to consult his own legal, tax and financial advisers regarding the Initial Conversion.
+
+(e) The Lender is the beneficial owner of the Loans being converted, free and clear of any lien or adverse claim created by the Lender, and has full right to exchange the applicable principal amount for the Initial Conversion Shares.
+
+5. CONDITIONS TO CLOSING
+
+5.1 Conditions to Each Party’s Obligations. The obligations of each Party to consummate the Initial Conversion are subject to: (a) the accuracy in all material respects of the other Party’s representations and warranties as of the Closing Date; (b) the absence of any law, order or injunction prohibiting the Initial Conversion; and (c) the execution and delivery of the documents reasonably required to effect the Initial Conversion.
+
+5.2 Conditions to Company’s Obligations. The Company’s obligation to issue the Initial Conversion Shares is subject to: (a) receipt of the Lender’s conversion notice; (b) confirmation that the Conversion Amount is supported by outstanding principal indebtedness and is within the approved US$5,000,000 aggregate limit; (c) receipt of all corporate approvals required for the issuance; (d) confirmation by the Company’s counsel that the issuance may be made in compliance with applicable securities laws; and (e) completion of any required NYSE American notice, application or other exchange process before issuance.
+
+5.3 Conditions to Lender’s Obligations. The Lender’s obligation to complete the Initial Conversion is subject to the Company’s delivery of the calculation statement and confirmation that the Initial Conversion Shares will be issued in accordance with this Agreement.
+
+5.4 No Waiver of Mandatory Requirements. No Party may waive a condition to the extent that such waiver would violate applicable law, the Company’s governing documents or applicable NYSE American requirements.
+
+6. CORPORATE GOVERNANCE; RELATED-PARTY MATTERS
+
+6.1 Interested-Party Transaction. The Parties acknowledge that the Lender is the Company’s Chairman and may be an officer or other related party of the Company. The Company shall ensure that the Initial Conversion is reviewed, approved and documented in accordance with applicable Nevada law, the Company’s governing documents, applicable NYSE American requirements and the Company’s related-party transaction policies, including appropriate disclosure of the Lender’s interest and any required recusal.
+
+6.2 Stockholder Approval. The Company shall maintain in its corporate records evidence of the stockholder approval on which the Initial Conversion relies, including the definitive proxy statement and the voting results reported by the Company. The Initial Conversion shall not exceed or materially depart from the terms and limits of that approval.
+
+6.3 Exchange and SEC Compliance. The Company shall determine, in consultation with its securities counsel, whether any advance notice, listing of additional shares application, supplemental listing documentation, Form 8-K, registration statement, resale registration obligation or other filing or notice is required in connection with the issuance. Nothing in this Agreement shall be construed as a representation that stockholder approval alone satisfies all exchange or securities-law requirements.
+
+7. TAXES; EXPENSES
+
+7.1 Taxes. Each Party shall be responsible for its own taxes arising from or relating to the transactions contemplated by this Agreement.
+
+7.2 Expenses. Each Party shall bear its own legal, accounting and other professional fees and expenses in connection with this Agreement and the Initial Conversion, unless otherwise agreed in writing.
+
+Planet Green Holdings Corp. – Loan Conversion Agreement | Page 4
+
+8. MISCELLANEOUS
+
+8.1 Entire Agreement. This Agreement, including its schedules and exhibits, constitutes the entire agreement between the Parties with respect to the Initial Conversion and supersedes all prior discussions and understandings concerning the subject matter hereof.
+
+8.2 Amendments; Waivers. No amendment or waiver shall be effective unless in writing and signed by both Parties. No amendment may increase the aggregate conversion authorization or materially change the stockholder-approved conversion terms without obtaining any additional approvals required by law or exchange rules.
+
+8.3 Governing Law. This Agreement shall be governed by and construed in accordance with the laws of the State of Nevada, without regard to its conflict-of-laws principles.
+
+8.4 Notices. Notices under this Agreement shall be in writing and delivered personally, by recognized overnight courier or by email to the addresses set forth below, or to such other address as a Party designates by notice. Notices to the Company shall be addressed to its principal executive offices, Attention: Chief Financial Officer and General Counsel, with a copy to the Company’s outside counsel. Notices to the Lender shall be sent to the address and email address most recently provided by the Lender to the Company.
+
+8.5 Assignment. Neither Party may assign this Agreement without the prior written consent of the other Party, except that the Lender may designate a securities account or nominee solely to receive the Initial Conversion Shares, subject to applicable law and the Company’s reasonable transfer-agent requirements.
+
+8.6 Severability. If any provision is held invalid or unenforceable, the remaining provisions shall remain in full force and effect, and the Parties shall negotiate in good faith a valid provision that most closely reflects the original intent.
+
+8.7 Counterparts; Electronic Signatures. This Agreement may be executed in counterparts, each deemed an original, and all of which together constitute one instrument. PDF and electronic signatures shall be effective to the extent permitted by applicable law.
+
+8.8 Further Assurances. Each Party shall execute and deliver such additional documents and take such further actions as may be reasonably necessary to carry out the transactions contemplated by this Agreement.
+
+8.9 No Third-Party Beneficiaries. This Agreement is for the sole benefit of the Parties and their permitted successors and assigns and creates no rights in any other person.
+
+8.10 Construction. Headings are for convenience only and shall not affect interpretation. References to “including” mean “including without limitation.”
+
+Planet Green Holdings Corp. – Loan Conversion Agreement | Page 5
+
+SIGNATURE PAGE
+
+TO LOAN CONVERSION AGREEMENT
+
+IN WITNESS WHEREOF, the Parties have executed this Loan Conversion Agreement as of the Effective Date.
+
+PLANET GREEN HOLDINGS CORP. a Nevada corporation By: | /s/ Wei Li Name: | Wei Li Title: | Chief Financial Officer Date: | November 24, 2026
+
+LENDER /s/ Bin Zhou BIN ZHOU Date: | November 24, 2026
+
+Planet Green Holdings Corp. – Loan Conversion Agreement | Page 6
+
+SCHEDULE 1
+
+LOAN LEDGER / OUTSTANDING PRINCIPAL
+
+Total outstanding principal as of Conversion Date: US$3,109,174
+
+Less: Conversion Amount: US$1,057,200
+
+Remaining principal after Initial Conversion: US$2,051,974
+
+The Parties confirm that this Schedule 1 reflects the Loans outstanding and eligible for conversion immediately before the Initial Conversion.
+
+COMPANY: | /s/ Wei Li | LENDER: | /s/ Bin Zhou Date: | November 24, 2026 | Date: | November 24, 2026
+
+Planet Green Holdings Corp. – Loan Conversion Agreement | Page 7
+
+EXHIBIT A
+
+FORM OF CONVERSION NOTICE
+
+Date: November 24, 2026
+
+To: Planet Green Holdings Corp. (the “Company”)
+
+Re: Loan Conversion Agreement dated November 24, 2026 (the “Agreement”)
+
+Pursuant to Section 2 of the Agreement, the undersigned, Bin Zhou (the “Lender”), hereby irrevocably elects to convert a portion of the outstanding principal amount of the Loans into 3,000,000 shares of the Company’s common stock, par value US$0.001 per share, on the following basis:
+
+1. Conversion Date: November 24, 2026.
+
+2. Applicable VWAP Period: The five consecutive Trading Days immediately preceding the Conversion Date, expected to be November 17, 18, 19, 20 and 23, 2026.
+
+3. Conversion Price: To be determined strictly in accordance with the Approved VWAP Formula described in Section 2.3 of the Agreement and supported by the applicable Bloomberg or other qualifying market-data report.
+
+4. Number of Shares: 3,000,000 shares of Common Stock.
+
+5. Conversion Amount: 3,000,000 multiplied by the Conversion Price, to be confirmed in the Company’s calculation statement.
+
+The Lender requests that the Company issue the Initial Conversion Shares in accordance with the Agreement. The Lender acknowledges that the principal amount discharged shall be the Conversion Amount and that any remaining principal and accrued interest shall remain outstanding.
+
+LENDER: /s/ Bin Zhou BIN ZHOU Date: | November 24, 2026
+
+Acknowledged for receipt by: PLANET GREEN HOLDINGS CORP. By: | /s/ Wei Li Name/Title: | Wei Li / Chief Financial Officer Date: | November 24, 2026
+
+Planet Green Holdings Corp. – Loan Conversion Agreement | Page 8
+
+EXHIBIT B
+
+CONVERSION PRICE CALCULATION CERTIFICATE
+
+Company: Planet Green Holdings Corp.
+
+Lender: Bin Zhou
+
+Conversion Date: November 24, 2026
+
+Number of Initial Conversion Shares: 3,000,000
+
+Applicable five-Trading-Day period: November 17–20 and 23, 2026
+
+Market-data provider: Bloomberg L.P.
+
+Report identifier / date and time retrieved: Bloomberg VWAP <GO> (Price and Volume Dashboard), PLAG US Equity, Bloomberg Definition, November 17–20 and 23, 2026; retrieved in Hong Kong on November 24, 2026 at 9:26 a.m. HKT (01:26 GMT on November 24, 2026; 8:26 p.m. ET on November 23, 2026). See Appendix.
+
+VWAP calculation methodology under the Approved VWAP Formula: Bloomberg Definition VWAP for PLAG US Equity for 09:30-16 : 00 ET on each of November 17-20 and 23, 2026. See Appendix.
+
+Conversion Price per share: US$0.3524
+
+Initial Conversion Shares: 3,000,000
+
+Conversion Amount (3,000,000 × Conversion Price): US$1,057,200
+
+Outstanding principal immediately before conversion: US$3,109,174
+
+Remaining principal immediately after conversion: US$2,051,974
+
+The undersigned certify that the above calculation has been prepared using the Approved VWAP Formula and the market-data source required by Section 2.3 of the Agreement.
+
+PLANET GREEN HOLDINGS CORP. By: | /s/ Wei Li Name/Title: | Wei Li / Chief Financial Officer Date: | November 24, 2026
+
+ACKNOWLEDGED: BIN ZHOU /s/ Bin Zhou Date: | November 24, 2026
+
+Planet Green Holdings Corp. – Loan Conversion Agreement | Page 9
+
+APPENDIX
+
+BLOOMBERG VWAP REPORT (NOVEMBER 17–20 AND 23, 2026)
+
+The time period shown below is displayed in Hong Kong time (HKT, UTC+8): 22:39:25 on November 17, 2026 to 04:50:31 on November 24, 2026 HKT, corresponding to 09:39:25 ET on November 17, 2026 to 15:50:31 ET on November 23, 2026. Bloomberg set the start and end times automatically to the first and last qualifying trades in the period under its VWAP methodology.
+
+Planet Green Holdings Corp. – Loan Conversion Agreement | Page 10

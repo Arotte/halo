@@ -1,0 +1,77 @@
+Exhibit 10.1
+
+AMENDMENT TO COMMON STOCK PURCHASE WARRANTS This AMENDMENT TO COMMON STOCK PURCHASE WARRANTS (this “ Amendment ”) is entered into as of ___________, 2026, by and between Jaguar Health, Inc., a Delaware corporation (the “ Company ”), and [________] (the “ Holder ”). All share and per share amounts of the Common Stock (as defined hereunder) in this Amendment have been retroactively adjusted to give effect to (i) the 1-for-35 reverse stock split of the Company’s issued and outstanding shares of Common Stock that took effect on April 30, 2026 (the “ April 2026 RSS ”), (ii) the 1-for-15 reverse stock split of the Company’s issued and outstanding shares of Common Stock that took effect on September 17, 2026 (the “ September 2026 RSS ”), and (iii) the 1-for-25 reverse stock split of the Company’s issued and outstanding shares of Common Stock that took effect on November 24, 2026 (the “ November 2026 RSS ”).
+
+WHEREAS , the Holder is the holder of the common stock purchase warrants listed under Exhibit A to this Amendment, previously issued by the Company, each to acquire up to such number of shares (the “ Warrant Shares ”) of voting common stock of the Company, par value $0.001 per share (the “ Common Stock ”), as indicated under Exhibit A (collectively, the “ Amended Warrants ”); WHEREAS , pursuant to Section 12 of each of the Amended Warrants, the terms of the Amended Warrants may be amended or waived with the written consent of the Company, on the one hand, and the Holder, on the other hand;
+
+WHEREAS , the Company and the Holder desire to amend the Amended Warrants as set forth in this Amendment;
+
+WHEREAS , pursuant to Nasdaq Listing Rule 5635(d), the amendment to the exercise price of the Amended Warrants, as contemplated in Section 1 hereunder, may not take effect unless and until it is approved by the stockholders of the Company; and WHEREAS , the Company agrees to hold a special meeting of its stockholders (the “Stockholder Meeting”) to, inter alia, approve the amendments to the Amended Warrants as set forth in this Amendment (the “ Stockholder Approval ”).
+
+NOW, THEREFORE , in consideration of the mutual agreements contained herein and other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, and intending to be legally bound hereby, the Company and the Holder hereby agree as follows:
+
+1. Amendment to “Exercise Price” . If the Company’s stockholders approve the terms of this Amendment at the Stockholder Meeting (such date of approval, the “ Stockholder Approval Date ”), the second and third sentences of the second paragraph of the preamble of each of the Amended Warrants shall hereby be amended and restated in its entirety as follows:
+
+1
+
+“For purposes of this Warrant, the term “Exercise Price” with respect to the Warrant Shares issued hereunder shall, subject to adjustment under Section 2 below, be $1.00, and the term ‘ Exercise Period ’ shall mean the period commencing on the Issuance Date and ending on the Expiration Date (as defined in Section 6 below).” 2. Amendment to “Cashless Exercise” . If the Company’s stockholders approve the terms of this Amendment at the Stockholder Meeting: (a) the first paragraph of Section 1(b) of each of the Amended Warrants shall hereby be amended and restated in its entirety as follows: “(b) Cashless Exercise . This Warrant may also be exercised, in whole or in part, at such time by means of a “cashless exercise” in which the Holder shall be entitled to receive a number of Warrant Shares equal to the quotient obtained by dividing [(A-B) (X)] by (A), where:” Only for purposes of further clarity, the following is a redlined comparison of the first paragraph of Section 1(b) of each of the Amended Warrants before and after the amendment:
+
+“(b) Cashless Exercise . Solely in the event that if at any time after ninety (90) calendar days following the Execution Date of the Purchase Agreement there is no effective registration statement registering, or the prospectus contained therein is not available for the resale of the Warrant Shares, then this This Warrant may also be exercised, in whole or in part, at such time by means of a “cashless exercise” in which the Holder shall be entitled to receive a number of Warrant Shares equal to the quotient obtained by dividing [(A-B) (X)] by (A), where:” (b) the last paragraph of Section 1(b) of each of the Amended Warrants shall hereby be amended and restated in its entirety as follows: “Notwithstanding anything herein to the contrary, on the Expiration Date, this Warrant shall be automatically exercised via cashless exercise pursuant to this Section 1(b).” Only for purposes of further clarity, the following is a redlined comparison of the last paragraph of Section 1(b) of each of the Amended Warrants before and after the amendment:
+
+“Notwithstanding anything herein to the contrary, on the Termination Date Expiration Date , this Warrant shall be automatically exercised via cashless exercise pursuant to this Section 1(b).”
+
+2
+
+The form of the Notice of Exercise is attached hereto as Annex I .
+
+3. Amendment to “Expiration Date” Defined Term . If the Company’s stockholders approve the terms of this Amendment at the Stockholder Meeting, Section 6 of each of the Amended Warrants shall hereby be amended and restated in its entirety as follows:
+
+“6. EXPIRATION OF WARRANT . This Warrant shall expire and shall no longer be exercisable on the 30 th calendar day following the Stockholder Approval Date (as defined in that certain Amendment to Common Stock Purchase Warrants, dated as of _____________, 2026, by and between the Company and the Holder) (the “ Expiration Date ”).” 4. No Further Amendment . Except as amended by this Amendment, the Amended Warrants remain unaltered and shall remain in full force and effect. 5. Conditions to Effectiveness of this Amendment . This Amendment shall be effective upon the Company obtaining the approval of the amendments to the Amended Warrants set forth herein by the Company’s stockholders at the Stockholder Meeting. In the event that the Company’s stockholders shall not approve the amendments to the Amended Warrants as set forth in this Amendment at the Stockholder Meeting, this Amendment shall be null and void.
+
+6. Jurisdiction . All questions concerning the construction, validity, enforcement and interpretation of this Amendment shall be governed by and construed and enforced in accordance with the internal laws of the State of New York, without regard to the principles of conflicts of law thereof.
+
+7. Counterparts . This Amendment may be executed in any number of counterparts, each of which will be deemed an original and all of which together will constitute one and the same instrument. Signatures delivered by facsimile, electronic mail (including as a PDF file) or other transmission method shall be deemed to be original signatures, shall be valid and binding, and, upon delivery, shall constitute due execution of this Amendment. [Signature page follows]
+
+3
+
+IN WITNESS WHEREOF, each of the Company and the Holder has caused this Amendment to be executed by its officer thereunto duly authorized as of the date first above indicated.
+
+COMPANY JAGUAR HEALTH, INC. By: Name: | Lisa A. Conte Title: | President & CEO HOLDER [NAME] By: Name: Title:
+
+[Signature Page to Amendment to Common Stock Purchase Warrant]
+
+EXHIBIT A
+
+SUMMARY OF THE AMENDED WARRANTS
+
+Exhibit A to Amendment to Common Stock Purchase Warrant
+
+ANNEX I
+
+NOTICE OF EXERCISE
+
+TO: | JAGUAR HEALTH, INC.
+
+(1) The undersigned hereby elects to purchase ________ Warrant Shares of the Company pursuant to the terms of the attached Warrant (only if exercised in full), and tenders herewith payment of the exercise price in full, together with all applicable transfer taxes, if any. (2) Payment shall take the form of (check applicable box): [ ] in lawful money of the United States; or
+
+[ ] the cancellation of such number of Warrant Shares as is necessary, in accordance with the formula set forth in subsection 1(b), to exercise this Warrant with respect to the maximum number of Warrant Shares purchasable pursuant to the cashless exercise procedure set forth in subsection 1(b).
+
+(3) Please issue said Warrant Shares in the name of the undersigned or in such other name as is specified below:
+
+The Warrant Shares shall be delivered to the following DWAC Account Number:
+
+Brokerage House Name & DTC Number: _______________________________
+
+Account Name:_______________________________
+
+Account Number:_______________________________
+
+(4) Accredited Investor . The undersigned is an “accredited investor” as defined in Regulation D promulgated under the Securities Act of 1933, as amended. [SIGNATURE OF HOLDER]
+
+Name of Investing Entity: ___________________________________________________
+
+Signature of Authorized Signatory of Investing Entity : ______________________
+
+Name of Authorized Signatory: ___________________________ Title of Authorized Signatory: _____________________________ Date: __________________________________________________________________
+
+Annex I to Amendment to Common Stock Purchase Warrant

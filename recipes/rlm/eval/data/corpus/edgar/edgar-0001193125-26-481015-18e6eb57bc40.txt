@@ -1,0 +1,153 @@
+Exhibit 10.1
+
+Execution Version VOTING AGREEMENT
+
+dated 29 November 2026 among
+
+SABIC International Holdings B.V. , Strawinskylaan 1475, 1077 XX Amsterdam, The Netherlands
+
+(hereinafter referred to as the “ Shareholder ”),
+
+and Ashland Inc. , 8145 Blazer Drive, Wilmington, Delaware, 19808, United States (hereinafter referred to as the “ Target ”),
+
+and Clariant AG , Rothausstrasse 61, 4132 Muttenz, Switzerland (hereinafter referred to as the “ Acquiror Parent ”, and together with the Shareholder and the Target, the “ Parties ” and each a “ Party ”)
+
+Contents
+
+Section | Page RECITALS | 3 1. | VOTING UNDERTAKING | 4 2. | TRANSFER RESTRICTIONS | 4 3. | ACQUIRED SHARES | 4 4. | REPRESENTATIONS AND WARRANTIES | 5 4.1. | Representations and Warranties of Each Party | 5 4.2. | Representations and Warranties of the Shareholder | 5 5. | TERMINATION | 6 6. | MISCELLANEOUS | 7 6.1. | Disclosure | 7 6.2. | Notices | 7 6.3. | Entire Agreement | 8 6.4. | Amendments and Waivers | 8 6.5. | Severability | 9 6.6. | Specific Performance; Remedies Cumulative | 9 7. | GOVERNING LAW AND JURISDICTION | 9 SIGNATURES | 10
+
+2
+
+RECITALS
+
+(A) | The Target is a Delaware corporation listed on the New York Stock Exchange and the Acquiror Parent is a Swiss stock corporation ( Aktiengesellschaft ) listed on the SIX Swiss Exchange.
+
+(B) | On the date hereof, the Target is entering into an Agreement and Plan of Merger (the “ Merger Agreement ”) with the Acquiror Parent and a Delaware limited liability company which is a wholly-owned subsidiary of the Acquiror Parent (“ Merger Sub ”), pursuant to which, on the terms and subject to the conditions set forth therein, at the Effective Time, Merger Sub will be merged with and into the Target, with the Target surviving as the surviving corporation as a wholly-owned subsidiary of the Acquiror Parent (the “ Merger ”).
+
+(C) | Completion of the Merger is subject to, among others, the satisfaction of the condition set forth in Section 7.1(d) of the Merger Agreement requiring that at a general meeting of the Acquiror Parent (the “ EGM ”), the introduction of a transaction-related capital band (the “ Capital Band ”) provision in the Acquiror Parent’s articles of association and the introduction of a conditional capital (the “ Conditional Capital ”) provision in the Acquiror Parent’s articles of association authorizing the issuance of Shares upon the exercise of conversion or option rights granted in connection with financial instruments issued for the purpose of issuing new shares of the Acquiror Parent (“ Shares ”) to an entity affiliated with Clayton, Dubilier & Rice LLC (the “ Investor ”, and such investment by the Investor, the “ Investment ”) in order to partially finance the Merger (the “ Capital Resolutions ”) will be approved with a majority of at least 66 2 ⁄ 3 % of the Shares present or represented at such EGM.
+
+(D) | Further, at the EGM, the board of directors of the Acquiror Parent (the “ Board ”) will propose to its shareholders the election of two nominees of the Investor to the Board, and the election of one such nominee to the Compensation Committee, each such election conditional upon closing of the Investment, which proposals will require the approval of a majority of at least 50% of the Shares present or represented at the EGM (the “ Election Resolutions ”, and together with the Capital Resolutions, the “ Resolutions ”).
+
+(E) | The Shareholder is a Dutch private limited company ( besloten vennootschap ). As of the date hereof, the Shareholder is the record and beneficial owner of 104,560,848 Shares (the “ Owned Shares ”) representing 31.5% of the Acquiror Parent’s voting rights and share capital as registered in the commercial register of the canton of Basel-Landschaft.
+
+(F) | The Shareholder acknowledges that as an inducement to and condition of the Target and the Acquiror Parent entering into the Merger Agreement, the Target and the Acquiror Parent have each requested that the Shareholder enter into this voting agreement (the “ Voting Agreement ”), and the Shareholder agrees to the undertakings set forth in this Voting Agreement for the benefit of the Target and the Acquiror Parent.
+
+(G) | Capitalized terms used but not defined herein shall have the meaning set forth in the Merger Agreement.
+
+3
+
+IT IS AGREED as follows:
+
+1. | VOTING UNDERTAKING
+
+The Shareholder hereby irrevocably and unconditionally agrees that it shall participate, whether in person or by way of granting a proxy, at the EGM at which the Resolutions are tabled, and, at such EGM, vote any and all Shares held on such date by it or any of its Controlled Affiliates (as defined below):
+
+(a) | in favour of the Resolutions;
+
+(b) | in favour of any proposal to adjourn or postpone such EGM to a later date if there are not sufficient votes to approve and adopt the Resolutions (in which case, it will vote in favour of the Resolutions at such postponed EGM); and
+
+(c) | against any action, agreement, transaction or proposal that would reasonably be expected to result in a material breach of any representation, warranty, agreement or other obligation of the Acquiror Parent under the Merger Agreement or that would reasonably be expected to prevent, impede or materially delay the consummation of the Merger.
+
+2. | TRANSFER RESTRICTIONS
+
+(a) | For a period starting from the date hereof until the termination of this Voting Agreement pursuant to Section 5, the Shareholder shall not, directly or indirectly, (i) sell or otherwise Transfer or dispose of any of its Shares, whether any such Transfer or disposal is to be settled by delivery of Shares or other securities, in cash, or otherwise, (ii) otherwise take or permit any other action that would in any way restrict, limit or interfere with the performance of the Shareholder’s obligations hereunder or the transactions contemplated hereby or (iii) announce its intention to do any of the foregoing.
+
+(b) | “ Transfer ” shall mean (i) a direct or indirect offer, sale, lease, encumbrance, pledge, lending, charge, assignment, grant of a security interest, hypothecation, granting of instruction rights, sale of any option or contract to purchase, purchase of any option or contract to sell, grant of any option to subscribe for or purchase any Shares, or other transfer or disposal (by operation of law or otherwise) of any Shares or entry into any contract, option or other arrangement or understanding to take any of the foregoing actions, or (ii) entry into any swap or any other transaction of any kind, which leads to a transfer to a third party of title to any Shares or which poses, limits or transfers any risk arising from the possibility of price movement in respect of such Shares.
+
+3. | ACQUIRED SHARES
+
+(a) | Any Shares or other voting securities of the Acquiror Parent with respect to which beneficial ownership is acquired by the Shareholder or any of its Controlled Affiliates, including, without limitation, by purchase, as a result of any dividend payable in shares, share split, recapitalization, combination, reclassification, exchange or change of such securities or upon exercise or conversion of any securities of the Acquiror Parent or any of its Controlled Affiliates, if any, after the date hereof shall automatically become subject to the terms of this Voting Agreement and shall become “Owned Shares” for all purposes hereof.
+
+4
+
+(b) | (i) “ Controlled Affiliates ” shall mean, with respect to the Shareholder, any affiliates of the Shareholder controlled by or under common control with the Shareholder and (ii) “control” (when used with respect to the foregoing clause (i)) means the power to direct or cause the direction of the management and policies of a Person, directly or indirectly, whether through ownership of voting securities or by contract or otherwise, and the term “controlled by” has a correlative meaning to the foregoing.
+
+4. | REPRESENTATIONS AND WARRANTIES
+
+4.1. | Representations and Warranties of Each Party
+
+Each Party hereby represents and warrants to the other Parties that:
+
+(a) | Such Party is duly incorporated and validly existing in good standing under the Laws of the jurisdiction in which it is incorporated or constituted. Such Party has the requisite capacity and authority to enter into and perform its obligations under this Voting Agreement.
+
+(b) | This Voting Agreement has been duly executed and delivered by such Party and, assuming the due authorization, execution and delivery of this Voting Agreement by the other Parties, this Voting Agreement constitutes the valid and binding agreement of such Party, enforceable against such Party in accordance with its terms (except in all cases as such enforceability may be limited by bankruptcy, insolvency, moratorium, reorganization or similar Laws affecting the rights of creditors generally and the availability of equitable remedies).
+
+4.2. | Representations and Warranties of the Shareholder
+
+The Shareholder hereby represents and warrants to the Target and the Acquiror Parent that:
+
+(a) | No filing with, and no permit, authorization, consent or approval of, any governmental authority is necessary on the part of the Shareholder for the execution, delivery and performance of this Voting Agreement by the Shareholder or the consummation by the Shareholder of the transactions contemplated hereby.
+
+(b) | The execution and delivery of this Voting Agreement by the Shareholder does not, and the performance by the Shareholder of the Shareholder’s obligations hereunder and the consummation by the Shareholder of the transactions contemplated hereby will not, violate or conflict with, or constitute a default or breach under, any agreement, instrument, contract or other obligation or any order, arbitration award, judgment or decree to which the Shareholder is a party or by which the Shareholder or the Shareholder’s property or assets are bound, or any statute, rule or regulation to which the Shareholder or the Shareholder’s property or assets are subject. The Shareholder has not appointed or granted a proxy or power of attorney to any Person with respect to any Shares that remains in effect. Except for this Voting Agreement, the Shareholder is not a party to any voting agreement, voting trust or any other contract with respect to the voting, transfer or ownership of any Shares.
+
+5
+
+(c) | Except for the restrictions in favor of the Target and the Acquiror Parent pursuant to this Voting Agreement, the Shareholder is the sole legal and beneficial owner of the Owned Shares, free and clear of any proxy, voting restriction, adverse claim or other liens or encumbrances and has sole voting power and sole power of disposition with respect to the Shares with no restrictions on the Shareholder’s rights of voting or disposition pertaining thereto, and no Person other than the Shareholder has any right to direct or approve the voting or disposition of any of the Shares. The Shareholder does not have any other interest in any Shares or any other equity interests or voting securities of the Acquiror Parent other than the Owned Shares.
+
+(d) | There is no action, suit, investigation, complaint or other proceeding pending against the Shareholder or, to the knowledge of the Shareholder, any other Person or, to the knowledge of the Shareholder, threatened against the Shareholder or any other Person that restricts or prohibits (or, if successful, would restrict or prohibit) the exercise by the Target or the Acquiror Parent of its rights under this Voting Agreement or the performance by the Shareholder of its obligations under this Voting Agreement.
+
+(e) | The Shareholder understands and acknowledges that the Target and the Acquiror Parent are entering into the Merger Agreement in reliance upon the Shareholder’s execution and delivery of this Voting Agreement and the representations, warranties and undertakings of the Shareholder contained herein.
+
+5. | TERMINATION
+
+(a) | This Voting Agreement will terminate upon the earliest of (i) the conclusion of the EGM in which the Capital Resolutions have been obtained, (ii) the date of termination of the Merger Agreement in accordance with its terms and (iii) the written agreement of the Shareholder and the Acquiror Parent with the prior written consent of the Target (the “ Expiration Time ”); subject to survival of (A) Section 6.1 and 6.6 until the earlier of (x) the consummation of the Merger and (y) the date of the termination of the Merger Agreement in accordance with its terms and (B) this Section 5 and Section 7 (collectively, the “ Surviving Provisions ”).
+
+(b) | Upon the termination or expiration of this Voting Agreement, except for the Surviving Provisions, all obligations of the Parties hereto will terminate without any liability or other obligation in respect of this Voting Agreement to the other Party, and no Party shall have any claim against any other Party with respect to the subject matter of this Voting Agreement; provided, however, that no such termination or expiration shall relieve any Party hereto from any liability for any intentional breach of this Voting Agreement or fraud occurring prior to such termination.
+
+6
+
+6. | MISCELLANEOUS
+
+6.1. | Disclosure
+
+(a) | The Shareholder acknowledges and agrees that the Target and the Acquiror Parent may publish and disclose in documents and schedules filed with the SEC, SIX Exchange Regulation AG or any other governmental authority, and any press release or other disclosure document that the Target reasonably determines to be necessary in connection with the Merger and any other transactions expressly contemplated by the Merger Agreement or pursuant to applicable Laws, the Shareholder’s identity and ownership of Shares and the nature of the Shareholder’s commitments, arrangements, and understandings under this Voting Agreement. The Target and the Acquiror Parent shall give the Shareholder reasonable advance notice prior to any such disclosure or publication and provide at the same time a copy of any such disclosure or publication to the Shareholder, in each case to the extent reasonably practicable and permitted by applicable law.
+
+(b) | The Shareholder acknowledges that, subject to the terms of this paragraph, the Target may file this Voting Agreement or a form hereof with the SEC or any other governmental authority. The Shareholder agrees to promptly notify the Target and the Acquiror Parent of any required corrections with respect to any written information supplied by it specifically for use in any such disclosure document, if and to the extent that the Shareholder becomes aware that any such information shall have become false or misleading in any material respect. Except as required by applicable law, the Shareholder shall not make any public announcement regarding this Voting Agreement, the Merger Agreement or the transactions contemplated hereunder or thereunder without the prior written consent of the Target and the Acquiror Parent (such consent not to be unreasonably withheld, conditioned or delayed).
+
+6.2. | Notices
+
+(a) | Any notices or other communications to be given or made under or in connection with this Voting Agreement shall be given or made in writing and delivered by hand or sent (postage prepaid) by registered, certified or express post (return receipt requested), courier or by electronic transmission in .pdf format or similar format to the following addresses:
+
+if to the Shareholder: | SABIC International Holdings B.V. Strawinskylaan 1475 1077 XX Amsterdam The Netherlands Attn. Paolo Vacca Email: [***] with a copy to: | Walder Wyss AG Seefeldstrasse 123 8008 Zürich Switzerland Attn. Hans-Jakob Diem Email: [***]
+
+7
+
+if to the Target: | Ashland Inc. 8145 Blazer Drive Wilmington, Delaware 19808 Attention: Robin Lampkin, Senior Vice President, General Counsel and Secretary Email: [***] with a copy to: | Latham & Watkins LLP 330 North Wabash Avenue, Suite 2800 Chicago, Illinois 60611 Attention: Ryan Maierson, Christopher Drewry Email: [***] if to the Acquiror Parent: | Clariant AG, Rothausstrasse 61, 4132 Muttenz, Switzerland Attn: General Counsel Email: [***] with a copy to: | Niederer Kraft Frey AG Bahnhofstrasse 53 8001 Zurich Switzerland Attn: Philippe Weber, Deirdre Ní Annracháin Email: [***]
+
+(b) | Notices delivered by hand shall be deemed delivered when actually delivered. Notices given by post or courier shall be deemed delivered when received. Notices given by electronic transmission or e-mail shall be deemed to be delivered at the time such notices are sent to the relevant addresses above, if no delivery failure or error messages are received by the sender.
+
+6.3. | Entire Agreement
+
+This Voting Agreement constitutes the entire agreement of the Parties regarding the subject matter of this Voting Agreement and supersedes all previous agreements or negotiations, correspondence, undertakings and communications, oral or in writing, between the Parties and/or their Affiliates with respect to the subject matter hereof.
+
+6.4. | Amendments and Waivers
+
+(a) | This Voting Agreement, including amendments to or a waiver of this Section 6.4, may only be modified or amended by a written document signed by all Parties.
+
+8
+
+(b) | Any waiver of any term or condition of this Voting Agreement, waiver of any breach of any term or condition of this Voting Agreement, or waiver of, or election whether or not to enforce, any right or remedy arising under this Voting Agreement or at law, must be in writing and signed by or on behalf of the Person granting the waiver, and no waiver or election shall be inferred from a Party’s conduct.
+
+(c) | Any waiver of a breach of any term or condition of this Voting Agreement shall not be, or be deemed to be, a waiver of any subsequent breach.
+
+6.5. | Severability
+
+Should any part or provision of this Voting Agreement be held to be invalid or unenforceable by any court, governmental or administrative authority having jurisdiction, the other provisions of this Voting Agreement shall remain valid. In this case, the Parties shall endeavour to negotiate a substitute provision that best reflects the intentions of the Parties without being unenforceable, and shall execute all agreements and documents required in this connection.
+
+6.6. | Specific Performance; Remedies Cumulative
+
+The Parties agree that irreparable damage would occur if any provision of this Voting Agreement were not performed by the Shareholder in accordance with the terms hereof and, accordingly, that the Target or the Acquiror Parent shall be entitled to seek an injunction or injunctions to prevent breaches of this Voting Agreement or to enforce specifically the performance of the terms and provisions hereof, in addition to any other remedy to which the Target or the Acquiror Parent may be entitled at law or in equity, including without limitation, (a) the Shareholder’s obligations to vote, and to cause its Controlled Affiliates to vote, its or any of its Controlled Affiliates’ Shares as provided in this Voting Agreement, without proof of damages, and (b) the right of specific enforcement is an integral part of the transactions contemplated by this Voting Agreement and the Shareholder acknowledges that without these rights, the Target and the Acquiror Parent would not have entered into this Voting Agreement. The Shareholder hereby further waives (i) any defense in any action for specific performance that a remedy at law would be adequate and (ii) any requirement under any Law to post security or a bond as a prerequisite to obtaining equitable relief. The Shareholder agrees that it will not oppose the granting of specific performance and other equitable relief on the basis that the Target or the Acquiror Parent has an adequate remedy at law or that an award of specific performance is not an appropriate remedy for any reason at law or equity.
+
+7. | GOVERNING LAW AND JURISDICTION
+
+(a) | This Voting Agreement shall be governed by, and construed in accordance with, the substantive laws of Switzerland, excluding its rules on conflict of laws and excluding international treaties.
+
+(b) | Any dispute, controversy, or claim arising out of, or in relation to, this Voting Agreement shall be exclusively resolved by the ordinary courts of the City of Zurich, Switzerland, venue being Zurich 1. [ signature page follows ]
+
+9
+
+SIGNATURES
+
+SABIC International Holdings B.V. /s/ Ying Gu Name: Ying Gu Ashland Inc. /s/ Guillermo Novo Name: Guillermo Novo Clariant AG /s/ Conrad Keijzer | /s/ Alexander Gehrt Name: Conrad Keijzer | Name: Alexander Gehrt
+
+10

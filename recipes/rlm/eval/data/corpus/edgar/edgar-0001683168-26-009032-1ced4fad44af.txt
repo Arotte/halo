@@ -1,0 +1,129 @@
+Exhibit 10.1
+
+LETTER OF INTENT
+
+Regarding Cooperation on an Approximately 10 MW AI Data Center Project in Alberta
+
+This Letter of Intent (this “LOI”) is entered into as of the date on which it is signed by the last of the Parties to sign it, as indicated on the signature page (the “Effective Date”), by and between:
+
+BitRock Ltd. , a corporation incorporated under the laws of the Province of Alberta, Canada, with its registered office at 253 Nolancrest Cir NW, Calgary, Alberta T3R 0T5, Canada (“ BitRock ”); and
+
+Nocera, Inc. , a corporation incorporated under the laws of the State of Nevada, United States, whose common stock is listed on the Nasdaq Capital Market (ticker: NCRA), with its principal executive office at 3F (Building B), No. 185, Sec. 1, Datong Rd., Xizhi Dist., New Taipei City 221, Taiwan (R.O.C.) (“ Nocera ”).
+
+BitRock and Nocera are each referred to herein as a “Party” and together as the “Parties.”
+
+RECITALS
+
+(A) | BitRock owns its own natural gas-fired power generation equipment and has obtained the permits required to generate and supply electricity in the Province of Alberta (collectively, the “Generation Rights”); (B) | BitRock intends to build and operate an artificial intelligence data center with an IT load of approximately 10 MW, based on the above power generation equipment and the Generation Rights (the “Project”); and (C) | Nocera is a publicly listed company focused on artificial intelligence infrastructure and wishes to participate in the Project by making a cash investment in BitRock.
+
+NOW, THEREFORE, following friendly negotiations, the Parties agree as follows:
+
+1. | FORM OF INVESTMENT
+
+1.1 | Nocera agrees, on the terms of this LOI, to invest directly in BitRock by subscribing in cash for newly issued shares of BitRock, and thereby to become a shareholder of BitRock. 1.2 | Nocera’s investment funds shall be used solely for the construction of the Project. The specific use and disbursement of such funds shall be set out in the definitive investment agreement to be entered into between the Parties (the “Definitive Agreement”).
+
+1
+
+2. | INVESTMENT AMOUNT AND VALUATION
+
+2.1 | The Parties agree that the investment shall be made on the basis of the following valuation:
+
+Item | Amount | Notes BitRock pre-money valuation | Approximately US$28,000,000 | Based on BitRock’s power generation equipment, the Generation Rights and land use rights
+
+Item | Amount | Notes Nocera investment amount | Approximately US$22,000,000 | Cash, to be used for the construction of the Project BitRock post-money valuation | Approximately US$50,000,000 | —
+
+2.2 | Nocera’s percentage shareholding in BitRock shall be determined as Nocera’s investment amount divided by BitRock’s post-money valuation. 2.3 | If the results of Nocera’s due diligence differ materially from the information provided by BitRock, the Parties shall adjust BitRock’s pre-money valuation in accordance with such results. At the request of either Party, a valuation may be carried out by an independent valuation firm jointly selected by the Parties. 2.4 | The instalments and disbursement conditions of Nocera’s investment (including any arrangements linked to construction progress) shall be set out in the Definitive Agreement.
+
+3. | OPERATIONS AND MANAGEMENT
+
+3.1 | BitRock shall be responsible for the construction management and day-to-day business operations of the Project. 3.2 | As a shareholder of BitRock, Nocera shall have the right to appoint directors, to receive periodic financial reports and to participate in decisions on major matters, as further set out in the Definitive Agreement.
+
+4. | CUSTOMERS AND REVENUE
+
+4.1 | BitRock represents that certain customers have entered into memoranda of understanding (“MOUs”) with BitRock for computing power hosting services. 4.2 | BitRock estimates that the net profit margin of the Project’s hosting revenue, after deduction of operating costs, will be approximately 25% to 30%. 4.3 | BitRock shall ensure that all information it provides to Nocera is true, accurate and complete. The customer and revenue information described above shall be subject to, and governed by, the results of Nocera’s due diligence.
+
+2
+
+5. | DUE DILIGENCE
+
+5.1 | From the Effective Date, Nocera may conduct due diligence on the Project and BitRock within the scope set out in the Annex. BitRock shall cooperate by providing the relevant documents. 5.2 | Due diligence materials shall be provided on a rolling basis following receipt of written requests, without a fixed deadline. 5.3 | Nocera’s investment funds shall be disbursed only after the completion of due diligence and the satisfaction of all conditions precedent set out in Section 9.2.
+
+6. | NON-EXCLUSIVITY, NON-CIRCUMVENTION AND NON-SOLICITATION
+
+6.1 | This LOI does not contain any exclusivity arrangement, and each Party may hold discussions with third parties. If either Party enters into substantive discussions with a third party regarding the Project, it shall notify the other Party. Such notice shall be limited to that fact, and the notifying Party shall not be required to disclose the name of the third party or the terms discussed. 6.2 | During the term of this LOI and for six (6) months after its termination, neither Party shall use Confidential Information provided by the other Party to circumvent the other Party by transacting directly with the other Party’s land, power or equipment suppliers or customers in connection with the Project. 6.3 | During the term of this LOI and for six (6) months after its termination, Nocera shall not, directly or indirectly, solicit or hire any director, officer, employee or consultant of BitRock, or induce any of them to terminate his or her employment or engagement with BitRock, except with the prior written consent of BitRock.
+
+7. | CONFIDENTIALITY AND DISCLOSURE
+
+7.1 | Each Party shall keep confidential the contents of this LOI and all non-public information obtained in connection with this LOI (collectively, “Confidential Information”). This confidentiality obligation shall continue for a period of three (3) years. 7.2 | The Parties acknowledge that Nocera is a company listed on Nasdaq and may file or publicly announce this LOI as required by U.S. securities laws and stock exchange rules, and that such filing or announcement shall not constitute a breach of this LOI. However, any such filing or announcement shall be limited to the minimum content required by law, and the text thereof shall be provided to BitRock for review prior to release. BitRock shall provide its comments within a reasonable period of time. 7.3 | Except as provided in Section 7.2, neither Party shall issue any press release regarding the Project without the prior consent of the other Party, which consent shall not be unreasonably withheld.
+
+3
+
+8. | EXPENSES
+
+8.1 | Each Party shall bear its own costs and expenses incurred in connection with this LOI and the due diligence, and neither Party shall be entitled to claim reimbursement from the other Party.
+
+9. | BINDING EFFECT, CONDITIONS PRECEDENT AND TERMINATION
+
+9.1 | This LOI shall be legally binding on both Parties upon execution. The Parties shall, in good faith, execute the Definitive Agreement as soon as practicable on the terms of this LOI.
+
+9.2 | Nocera’s obligation to make the investment is subject to the satisfaction of all of the following conditions precedent:
+
+(a) | Nocera has completed its due diligence, and the results are reasonably satisfactory to Nocera; (b) | the Parties have executed the Definitive Agreement;
+
+(c) | each Party has obtained all necessary internal corporate approvals and regulatory approvals; and (d) | the information provided by BitRock is true and accurate, and no material adverse change has occurred in BitRock’s business, assets or financial condition since the Effective Date.
+
+9.3 | This LOI shall remain in effect for sixty (60) days from the Effective Date. If due diligence is still in progress, the term may be extended by thirty (30) days with the written consent of both Parties. Upon execution of the Definitive Agreement, this LOI shall be superseded by the Definitive Agreement.
+
+9.4 | This LOI may be terminated in any of the following circumstances:
+
+(a) | by mutual written agreement of the Parties; (b) | by Nocera by written notice, if the conditions precedent set out in Section 9.2 have not all been satisfied within the term of this LOI; or (c) | by the non-breaching Party by written notice, if the other Party commits a material breach of this LOI and fails to cure such breach within fifteen (15) days after receiving written notice from the non-breaching Party.
+
+9.5 | If this LOI is terminated under Section 9.4(a) or 9.4(b), neither Party shall be liable to the other Party for any damages. Section 6 (for the periods stated therein), Section 7, Section 10 and Section 11 shall survive the termination of this LOI.
+
+4
+
+10. | GOVERNING LAW AND DISPUTE RESOLUTION
+
+10.1 | This LOI shall be governed by and construed in accordance with the laws of the Province of Alberta and the federal laws of Canada applicable therein. 10.2 | Any dispute arising out of or in connection with this LOI shall first be resolved through friendly negotiation between the Parties. If the dispute cannot be resolved through negotiation, it shall be submitted to arbitration in Calgary, Alberta, conducted in English before a sole arbitrator in accordance with the Arbitration Rules of the ADR Institute of Canada, Inc. (ADRIC). The arbitral award shall be final and binding on the Parties.
+
+11. | MISCELLANEOUS
+
+11.1 | This LOI is made in the Chinese and English languages. In the event of any inconsistency between the two versions, the English version shall prevail. 11.2 | Any amendment to this LOI shall be made in writing and signed by both Parties. Neither Party may assign any of its rights or obligations under this LOI to any third party (including its affiliates or wholly-owned subsidiaries) without the prior written consent of the other Party. 11.3 | This LOI may be executed in counterparts and by electronic signature, each of which shall have the same legal effect as an original.
+
+[Remainder of page intentionally left blank. Signature page follows.]
+
+5
+
+SIGNATURE PAGE
+
+IN WITNESS WHEREOF, this LOI has been executed by the duly authorized representatives of the Parties as of the Effective Date.
+
+BITROCK LTD.
+
+By: /s/ Li Defeng
+
+Name: Li Defeng
+
+Title: Chief Executive Officer
+
+Date: 11/11/2026
+
+NOCERA, INC.
+
+By: /s/ Song-Yuan Teng
+
+Name: Song-Yuan Teng
+
+Title: Asia Director
+
+Date: 11/19/2026
+
+6
+
+ANNEX – SCOPE OF DUE DILIGENCE
+
+BitRock shall provide the documents in its possession or reasonably available to it.
+
+No. | Item | Content 1 | Corporate and Shareholding | BitRock’s corporate registration records, articles, current shareholders and shareholding structure; the registered holder of the power generation equipment and the Generation Rights 2 | Generation Rights | Approval documents or application status of the power generation and supply permits (including AUC and EPEA approvals) 3 | Generation Equipment | Equipment list, ownership or purchase order documents, capacity and redundancy configuration 4 | Site and Gas Supply | Title or land use rights documents for the Project site; natural gas supply arrangements 5 | Construction | Construction budget, construction schedule and major contractors 6 | Customers | Signed hosting MOUs or contracts and pricing terms 7 | Financial | BitRock’s financial statements, financial model (including the calculation basis for the 25%–30% net profit margin), use-of-funds plan, and all existing liabilities and guarantees 8 | Legal | Litigation, regulatory investigations and other material legal matters
+
+7

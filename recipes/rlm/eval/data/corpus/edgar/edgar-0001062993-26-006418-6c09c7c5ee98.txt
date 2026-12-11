@@ -1,0 +1,165 @@
+STOCK REPURCHASE, OPTION SURRENDER AND ASSET SALE AGREEMENT
+
+This Stock Repurchase, Option Surrender and Asset Sale Agreement (this " Agreement "), dated as of December 5, 2026 is entered into by and among ZeroStack Corp., a Texas corporation (the " Corporation "), Michael Heinrich (" Heinrich ") and Zero Gravity Labs Inc., a Delaware corporation (" Zero Gravity " and together with Heinrich, the " Heinrich Parties ") (each, a " Party " and, collectively, the " Parties ").
+
+RECITALS
+
+WHEREAS , Zero Gravity owns 4,608,575 shares of common stock, $0.0001 par value, of the Corporation issued on July 20, 2026 (the " Zero Gravity Shares ");
+
+AND WHEREAS , Heinrich owns 400,000 shares of common stock, $0.0001 par value, of the Corporation issued on November 30, 2026 upon settlement of restricted stock awards granted to Heinrich (the " Heinrich Shares ");
+
+AND WHEREAS , Heinrich owns an aggregate of 971,208 stock options of the Corporation, consisting of (i) 471,208 stock options issued on December 19, 2025 and (ii) 500,000 stock options issued on May 6, 2026 (collectively, the " Options ");
+
+AND WHEREAS , the exercise price of all the Options exceeds the market price of the Corporation's common stock;
+
+AND WHEREAS , the Corporation indirectly owns an aggregate of 200,000,000 $0G tokens, the native token of the 0G chain, a layer-1 blockchain (the " 0G Tokens ");
+
+AND WHEREAS , prior to the effective time of the transactions contemplated by this Agreement, the Corporation caused one or more of its wholly-owned subsidiaries to distribute to it a sufficient number of 0G Tokens to effect the transactions contemplated by this Agreement;
+
+AND WHEREAS , the Corporation desires to sell, transfer and assign the 0G Tokens to the Heinrich Parties in exchange for the Zero Gravity Shares, Heinrich Shares, the surrender of the Options and the Cash Consideration (as defined below).
+
+NOW, THEREFORE , in consideration of the mutual covenants and agreements hereinafter set forth and for other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the Parties agree as follows:
+
+1. Stock Repurchase , Option Surrender and Asset Sale . Subject to the terms and conditions set forth herein, at the Closing (as defined below):
+
+(a) Zero Gravity shall sell, transfer and deliver to the Corporation, and the Corporation shall accept from Zero Gravity, all of Zero Gravity's rights, title and interest in the Zero Gravity Shares;
+
+(b) Heinrich shall sell, transfer and deliver to the Corporation, and the Corporation shall accept from Heinrich, all of Heinrich's rights, title and interest in the Heinrich Shares;
+
+1
+
+(c) Heinrich shall surrender and deliver to the Corporation, and the Corporation shall accept from Heinrich, all of Heinrich's Options;
+
+(d) Zero Gravity shall transfer in full by wire transfer to the Corporation of immediately available cash funds, in accordance with the wire instructions provided by the Corporation, Nil (the " Cash Consideration "); and
+
+(e) the Corporation shall sell, transfer, and deliver to Heinrich, and Heinrich shall accept from the Corporation, all of the Corporation's rights, title and interest in 200,000,000 of the 0G Tokens in exchange for Heinrich's Options; and
+
+(f) the Corporation shall sell, transfer, and deliver to Zero Gravity, and Zero Gravity shall accept from the Corporation, all of the Corporation's rights, title and interest in 200,000,000 of the 0G Tokens in exchange for Zero Gravity's Shares.
+
+2. Closing . Subject to the satisfaction or waiver of the terms and conditions of this Agreement, the closing (the " Closing ") of the transactions contemplated by this Agreement shall take place remotely within three (3) business days after the date on which all of the conditions set forth in Section 4 are satisfied or waived by the Parties (the " Closing Date ").
+
+3. Withholding . The Corporation and each of its agents shall be entitled to deduct and withhold, or caused to be deducted and withheld, from the consideration otherwise payable to either of the Heinrich Parties pursuant to this Agreement such amounts as the Corporation determines may be required to be deducted and withheld with respect to the making of such payment under the U.S. Internal Revenue Code of 1986, as amended (the " Code "), or any provision of state, local or non-U.S. tax law. To the extent such amounts are so deducted or withheld (and are paid to the applicable governmental authority) such amounts shall be treated for all purposes of this Agreement as having been paid to the Heinrich Party in respect of which such deduction and withholding was made. To satisfy the amount required to be deducted or withheld from any payment to either Heinrich Party, each of the Corporation and its agents is hereby authorized to sell or otherwise dispose of, on behalf of such Heinrich Party in respect of which a deduction of withholding was made, any portion of the 0G Tokens payable to such Heinrich Party as is necessary to provide sufficient funds (after deducting commissions payable, fees and other costs and expenses) to such Heinrich Party to enable it to comply with such deduction and/or withholding requirements, and the payor shall notify such Heinrich Party and remit the applicable portion of the net proceeds of such sale to the appropriate governmental authority and, if applicable, any portion of such net proceeds (after deduction of all fees, commissions or costs in respect of such sale) that is not required to be so remitted shall be paid to such Heinrich Party. Any such sale will be made in accordance with applicable laws and at prevailing market prices and the payor shall not be under any obligation to obtain a particular price for any portion of the 0G Tokens so sold. ‎Neither the payor, nor any other person will be liable for any loss arising out of any sale under this Section 3.
+
+4. Closing Deliverables . At the Closing:
+
+(a) the Corporation shall have provided its wire instructions for the Cash Consideration to the Heinrich Parties;
+
+2
+
+(b) the Heinrich Parties shall have provided its transfer instructions for the 0G Tokens to the Corporation;
+
+(c) each of the Heinrich Parties shall have provided the Corporation, and the Corporation shall have provided each of the Heinrich Parties, a properly completed and duly executed IRS Form W-9;
+
+(d) Zero Gravity shall deliver or cause to be delivered to the Corporation certificates representing the Zero Gravity Shares, duly endorsed in blank or accompanied by stock powers duly endorsed in blank in proper form for transfer;
+
+(e) Heinrich shall deliver or cause to be delivered to the Corporation certificates representing the Heinrich Shares, duly endorsed in blank or accompanied by stock powers duly endorsed in blank in proper form for transfer;
+
+(f) Heinrich shall surrender and deliver to the Corporation the executed stock option agreements evidencing the Options;
+
+(g) Zero Gravity shall transfer in full by wire transfer to the Corporation the Cash Consideration in accordance with the wire instructions provided by the Corporation; and
+
+(h) the Corporation shall transfer 200,000,000 0G Tokens to Zero Gravity in accordance with the transfer instructions provided by Zero Gravity and Nil 0G Tokens to Heinrich in accordance with the transfer instructions provided by Heinrich.
+
+5. Closing Conditions . The obligations of the Parties under this Agreement, and the consummation of the transactions contemplated hereby, shall be subject to the following conditions:
+
+(a) the representations and warranties of each Party contained herein shall be true and correct in all material respects, except for those representations and warranties qualified by materiality, which shall be true and correct in all respects, as of the date of this Agreement and as of the Closing Date, as though made on and as of such date;
+
+(b) each Party shall have made the deliveries required by Section 4;
+
+(c) Heinrich and the Corporation shall have concurrently executed and entered into a Separation and Release Agreement;
+
+(d) this Agreement and the transactions contemplated hereby shall have been duly approved by the Corporation and Zero Gravity; and
+
+(e) the transactions contemplated by this Agreement shall not be prohibited or enjoined by any law or governmental or court order or regulation and no such prohibition shall have been threatened in writing.
+
+3
+
+6. Representations and Warranties of the Heinrich Parties . Zero Gravity and Heinrich each represent and warrant to the Corporation, as applicable, that:
+
+(a) Zero Gravity, together with Heinrich, are the sole legal and beneficial owners of the Zero Gravity Shares and Heinrich Shares and such ownership is free and clear of all encumbrances other than restrictions on transfer imposed by the Securities Act of 1933, as amended (the " Securities Act ");
+
+(b) Heinrich is the sole legal and beneficial owner of the Options and such ownership is free and clear of all encumbrances other than restrictions on transfer imposed by the Securities Act;
+
+(c) Zero Gravity and Heinrich each have the full legal power, authority, and capacity to execute, deliver, and perform this Agreement and, when executed and delivered to the Corporation, this Agreement shall constitute valid and legally binding obligations of each of Zero Gravity and Heinrich, enforceable against Zero Gravity and Heinrich in accordance with its terms;
+
+(d) the Zero Gravity Shares, Heinrich Shares and Options represent all of the shares of the Corporation's capital stock owned (directly, indirectly or by attribution) by the Heinrich Parties and the Heinrich Parties have no other options or other rights to acquire any other shares of capital stock or other securities of the Corporation;
+
+(e) upon Closing, and taking into account the attribution rules contemplated by Section 302(c) of the Code, each of the Heinrich Parties' interests in the Corporation will be completely terminated within the meaning of section 302(b)(3) of the Code as a result of the transactions contemplated under this Agreement;
+
+(f) none of the execution, delivery, or performance by Zero Gravity or Heinrich, nor the consummation of the transaction contemplated hereby by Zero Gravity or Heinrich will conflict with, result in the breach of, constitute a default under or accelerate the performance required by the terms of:
+
+(i) any applicable law;
+
+(ii) the provisions of any contract or agreement to which Zero Gravity or Heinrich is a party or to which any of Zero Gravity's and Heinrich's assets are bound; or
+
+(iii) any of the Zero Gravity's organizational documents;
+
+(g) there is no action pending, or to the knowledge of Zero Gravity and Heinrich, threatened against Zero Gravity, Heinrich or their affiliates which, if adversely determined, would prevent the consummation of the transaction contemplated by this Agreement. There is no action by Zero Gravity or Heinrich pending or threatened against any other person relating to the Zero Gravity Shares, Heinrich Shares or Options owned by Zero Gravity or Heinrich;
+
+4
+
+(h) by reason of Zero Gravity's and Heinrich's business or financial experience (either alone or together with their advisers), both Zero Gravity and Heinrich have the capacity to protect their own interests in connection with the transactions contemplated by this Agreement and to evaluate the potential risks and benefits hereunder;
+
+(i) each of Zero Gravity and Heinrich have received all of the information that each considers necessary or appropriate for deciding whether to sell the Zero Gravity Shares, Heinrich Shares and Options hereunder and perform the other transactions contemplated hereby;
+
+(j) Zero Gravity and Heinrich acknowledge that neither will have any future participation in any Corporation gains, losses, profits, or distributions with respect to the Zero Gravity Shares, Heinrich Shares or Options or otherwise as a securityholder of the Corporation;
+
+(k) Heinrich acknowledges and agrees that he is voluntarily surrendering the Options, will have no further rights with respect to the Options and consents to such voluntary surrender notwithstanding any rights or provisions in the applicable stock option agreement to which the Options were awarded and issued or any rights or provisions in the Corporation's 2022 Incentive Compensation Plan, as amended on June 6, 2023, August 14, 2024, June 30, 2025, December 19, 2025 and July 20, 2026; and
+
+(l) Zero Gravity and Heinrich have had an opportunity to review with their respective tax advisers the federal, state, local and foreign tax consequences of the transactions contemplated by this Agreement. Zero Gravity and Heinrich are relying solely on such advisers and not on any statements or representations of the Corporation or any of its agents. Zero Gravity and Heinrich each understand that they are individually (and not the Corporation) responsible for their respective tax liability and any related interest and penalties that may arise as a result of the transactions contemplated by this Agreement.
+
+7. Representations and Warranties of the Corporation . The Corporation represents and warrants to the Heinrich Parties that:
+
+(a) the execution and delivery by the Corporation of this Agreement and performance by the Corporation of its obligations hereunder have been duly authorized by all necessary corporate action on the part of the Corporation. This Agreement has been duly executed and delivered to the Heinrich Parties by the Corporation and constitutes a legal, valid, and binding obligation of the Corporation, enforceable against the Corporation in accordance with its terms, except as may be limited by bankruptcy, insolvency, reorganization, moratorium, and other similar laws of general applicability relating to or affecting creditors' rights or general equity principles (regardless of whether considered at law or in equity);
+
+(b) none of the execution, delivery, or performance by the Corporation, nor the consummation of the transaction contemplated hereby by the Corporation will conflict with, result in the breach of, constitute a default under or accelerate the performance required by the terms of:
+
+5
+
+(i) any applicable law;
+
+(ii) the provisions of any material contract or agreement to which the Corporation is a party or to which any of the Corporation's material assets are bound; or
+
+(iii) any of the Corporation's organizational documents, including its certificate of formation and by-laws.
+
+(c) There is no action pending, or to the knowledge of the Corporation, threatened against the Corporation which, if adversely determined, would prevent the consummation of the transaction contemplated by this Agreement.
+
+8. Governing Law; Submission to Jurisdiction . This Agreement shall be governed by and construed in accordance with the internal laws of the State of Texas without giving effect to any choice or conflict of law provision or rule (whether of the State of Texas or any other jurisdiction) that would cause the application of laws of any jurisdiction other than those of the State of Texas. Any legal suit, action, or proceeding arising out of or based upon this Agreement or the transactions contemplated hereby shall be instituted in the federal courts of the United States of America or the courts of the State of Texas in each case located in the city of Dallas and County of Dallas, and each party irrevocably submits to the exclusive jurisdiction of such courts in any such suit, action, or proceeding.
+
+9. Further Assurances . The Parties shall execute and deliver such additional documents, instruments, conveyances, and assurances and take such further action as may be reasonably required to effectuate the transactions contemplated by this Agreement.
+
+10. Survival of Representations and Warranties . The representations and warranties contained herein or made in writing by the Parties shall survive the closing.
+
+11. Expenses . All costs and expenses incurred in connection with this Agreement and the transactions contemplated hereby shall be paid by the Party incurring such costs and expenses.
+
+12. Notices . Any notice or other communication under this Agreement shall be in writing and shall be deemed given (a) upon personal delivery to the Party to be notified, (b) when sent by e-mail to the e-mail address set forth on the signature page hereto or (c) by registered or certified mail, postage prepaid, addressed to the Party to be notified at the addresses set forth on the signature page hereto.
+
+13. Interpretation; Headings . This Agreement shall be construed without regard to any presumption or rule requiring construction or interpretation against the Party drafting an instrument or causing any instrument to be drafted. The headings in this Agreement are for reference only and shall not by themselves affect the interpretation of this Agreement.
+
+14. Severability . The invalidity or unenforceability of any provision of this Agreement shall not affect the validity or enforceability of any other provision of this Agreement, and each provision of this Agreement shall be severable and enforceable to the extent permitted by law.
+
+6
+
+15. Entire Agreement . This Agreement and the documents to be delivered hereunder constitute the sole and entire agreement of the Parties with respect to the subject matter contained herein and therein, and supersede all prior and contemporaneous understandings and agreements, both written and oral, with respect to such subject matter.
+
+16. Successors and Assigns . This Agreement shall be binding upon and inure to the benefit of the heirs, legal representatives, successors, and permitted assigns of the Parties.
+
+17. Amendments; Waiver . No supplement, modification, or amendment of this Agreement shall be binding unless executed in writing by each of the Parties. No waiver of any of the provisions of this Agreement shall be binding unless in the form of a writing signed by the Party against whom enforcement of the waiver is sought, and no such waiver shall operate as a waiver of any other provisions hereof (whether or not similar), nor shall such waiver constitute a continuing waiver. Except as specifically provided herein, no failure to exercise or any delay in exercising any right or remedy hereunder shall constitute a waiver thereof.
+
+18. Waiver of Jury Trial . Each Party acknowledges and agrees that any controversy which may arise under this Agreement is likely to involve complicated and difficult issues and, therefore, such Party irrevocably and unconditionally waives any right it may have to a trial by jury in respect of any legal action arising out of or relating to this Agreement or the transactions contemplated hereby.
+
+19. Counterpa rts . This Agreement may be executed in counterparts, each of which shall be deemed an original, but all of which together shall be deemed to be one and the same agreement. A signed copy of this Agreement delivered by e-mail or other means of electronic transmission shall have the same legal effect as delivery of an original signed copy of this Agreement.
+
+[ Signature Page Follows ]
+
+7
+
+IN WITNESS WHEREOF, THE PARTIES HERETO HAVE EXECUTED THIS AGREEMENT AS OF THE DATE FIRST WRITTEN ABOVE.
+
+ZEROSTACK CORP. By: | "signed" Name: Dany Vaiman Title: Chief Financial Officer Address for Notice: Dany Vaiman, Chief Financial Officer ZeroStack Corp. 2626 Cole Ave., Suite 300 Dallas, Texas, 75204 Email: dany.vaiman@floragrowth.com
+
+ZERO GRAVITY LABS INC. By: | "signed" Name: Michael Heinrich Title: CEO Address for Notice: Address on File Email: michael@0g.ai
+
+MICHAEL HEINRICH "signed" Address for Notice: Address on File Email: michael@0g.ai
+
+[Signature Page to Stock Repurchase, Option Surrender and Asset Sale Agreement]

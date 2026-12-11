@@ -1,0 +1,255 @@
+Exhibit 10.1
+
+Aegon Loan No. 10526561: $20,300,000.00 Aegon Loan No. 10526562: $ 19,700,000.00 Aggregate Principal Amount: $40,000,000.00
+
+Loan, CROSS DEFAULT AND CROSS COLLATERALIZATION AGREEMENT THIS LOAN, CROSS DEFAULT AND CROSS COLLATERALIZATION AGREEMENT (this “ Loan Agreement ” or this “ Agreement ”) is made as of November 19, 2026 (the “ Effective Date ”) by and among GWL 2998 BANNON LLC , a Delaware limited liability company, with a principal place of business at 1399 Franklin Avenue, Suite 100, Garden City, New York 11530 (the “ Bannon Borrower ”) and GWL 9111 CHEETOS LLC , a Delaware limited liability company, with a principal place of business at 1399 Franklin Avenue, Suite 100, Garden City, New York 11530 (the “ Cheetos Borrower ”, herein each a “ Borrower ” or collectively, the “ Borrowers ”, as the context requires), GTJ REIT, INC. , a Maryland corporation, with a principal place of business at 1399 Franklin Avenue, Suite 100, Garden City, New York 11530 (the “ Carveout Obligor ”) and GTJ REALTY, LP, a Delaware limited partnership, with a principal place of business at 1399 Franklin Avenue, Suite 100, Garden City, New York 11530 (the “ Guarantor ”) and TRANSAMERICA LIFE INSURANCE COMPANY , an Iowa corporation having an office c/o AEGON USA Realty Advisors, LLC, 6300 C Street SW, Cedar Rapids, Iowa 52499 (together with its successors and assigns, “ Lender ”).
+
+Section 1.01 RECITALS
+
+a. AEGON USA Realty Advisors, LLC (“ Aegon ”) issued its Loan Application/Commitment dated August 25, 2026, as amended by First Amendment dated October 14, 2026, which has been approved as a commitment (collectively, the “ Commitment ”), to fund the loan contemplated thereby in two (2) separate loans in the aggregate principal amount of $40,000,000 (sometimes in the aggregate, the “ Loan ” or the “ Loans ” as the context requires), consisting of one loan in the principal amount of $20,300,000 to the Bannon Borrower (the “ Bannon Loan ”), and a second loan in the principal amount of $19,700,000 (the “ Cheetos Loan ”) made by Lender to the Cheetos Borrower. The Bannon Borrower and the Cheetos Borrower are herein called the “ Borrowers. ”
+
+b. The Bannon Loan is (i) evidenced by a Secured Promissory Note dated as of the Effective Date made by the Bannon Borrower in favor of the Lender (the “ Bannon Note ”) and (ii) secured by, inter alia , that certain Mortgage, Security Agreement and Fixture Filing given by the Bannon Borrower to the Lender dated as of the Effective Date (the “ Bannon Mortgage ”) encumbering or conveying as security for the Bannon Loan certain interests in real property owned by the Bannon Borrower as more particularly described in the Bannon Mortgage, the legal description of which is attached hereto as Exhibit A-1 (the “ Bannon Parcel ”). The Bannon Note, the Bannon Mortgage and the other loan documents in connection with the Bannon Loan shall be referred to as the “ Bannon Loan Documents ”).
+
+c. The Cheetos Loan is (i) evidenced by a Secured Promissory Note dated as of the Effective Date made by the Cheetos Borrower in favor of the Lender (the “ Cheetos Note ”) and (ii) secured by, inter alia , that certain Mortgage, Security Agreement and Fixture Filing given by the Cheetos Borrower to the Lender dated as of the Effective Date (the “ Cheetos Mortgage ”) encumbering or conveying as security for the Cheetos Loan certain interests in real property owned by the Cheetos Borrower as more particularly described in the
+
+Cheetos Mortgage, the legal description of which is attached hereto as Exhibit A-2 (the “ Cheetos Parcel ”). The Cheetos Note, the Cheetos Mortgage and the other loan documents in connection with the Cheetos Loan shall be referred to as the “ Cheetos Loan Documents ”.
+
+d. The Bannon Note and the Cheetos Note are herein called the “ Notes. ” The Bannon Mortgage and the Cheetos Mortgage are herein sometimes each called a “ Mortgage ” and collectively, the “ Mortgages. ” Each of the Bannon Parcel and the Cheetos Parcel are sometimes referred to herein as a “ Parcel ” and collectively as the “ Real Property ”).
+
+e. Each Borrower is an affiliate of the other Borrower and will receive a direct and material benefit from the making of the Loans as herein described. In order to realize the benefits of the Loans, each Borrower desires to guarantee the obligations of the other Borrower with respect to the Loans and to secure its guarantee described below with a further secured interest in its respective Parcel.
+
+f. Consequently, in addition to securing its respective Note therein described, each Mortgage secures the applicable Borrower’s guarantee of the other Borrower’s Loan obligations. Each Borrower grants a security interest in its fee-simple Parcel to cross-collateralize the Related Loan.
+
+g. Under the Commitment, the Lender has agreed to the principal amount of each Loan, as well as the interest rate, maturity, and other provisions of the Notes, upon the express condition that the Borrowers enter into this Loan Agreement evidencing the willingness of each of them for that portion of the Real Property owned by it to serve as collateral for the Loan to the other, and as a whole, in the event that either Borrower defaults in its obligations under any of the Loan Documents, and evidencing certain other agreements between Borrowers and Lender relating to the Loans.
+
+Section 1.02 AGREEMENT
+
+To complete the transactions contemplated by the Commitment, to induce the Lender to make the Loans, and in consideration of the sum of ten dollars ($10.00) and other valuable consideration, the receipt and sufficiency of which are acknowledged, the Borrowers, the Carveout Obligor, the Guarantor and the Lender hereby enter into this Agreement on the terms that follow. Capitalized terms used but not defined in this Agreement shall have the definitions given them in the Notes, the Mortgages, or other Loan Documents. Section 1.03 DEFINITIONS
+
+“ Business Day ” means any weekday when state and federal banks are open for business in New York, New York. “ Indebtedness ” means all sums that are owed or become due pursuant to the terms of either Note or other Loan Document, or any of the other Loan Documents or any other communications or writings by or between the Borrowers and the Lender and the Lender relating to the Loans, including scheduled principal payments, scheduled interest payments, default interest, late charges, prepayment premiums, accelerated or matured principal balances, advances, collection costs (including reasonable attorneys’ fees), reasonable attorneys’ fees and costs in enforcing or protecting the Notes, the Loan Agreement, the Mortgages, or any of the other Loan Documents in any bankruptcy proceeding, receivership costs and all other financial obligations of the Borrowers incurred in connection with the Loans. “ Loan Documents ” means the Bannon Loan Documents and the Cheetos Loan Documents, whether entered into at closing or in the future, as the same may be amended or modified. “ Mortgage Taxes ” means all mortgage recording, documentary stamp taxes, intangible personal property taxes, transfer or other taxes to be paid upon recordation of the Mortgages. “ Notice ” means a notice given in accordance with the provisions of Subsection 9.3.
+
+2
+
+“ Parcel ” means any or either of the parcels of land described on Exhibit A-1 and Exhibit A-2 . “ Permitted Par Prepayment ” means any prepayment made under Subsection 5. “ Related Borrower ” means (a) with respect to the Bannon Borrower, the Cheetos Borrower; and (b) with respect to the Cheetos Borrower, the Bannon Borrower. “ Related Indebtedness ” means all sums that are owed or become due pursuant to the terms of the Related Note, the Related Mortgage or any of the other Related Loan Documents or any other writing executed by the Related Borrower in connection with the Related Loan, as described more fully in the Related Loan Documents. “ Related Loan ” means (a) with respect to the Bannon Loan, the Cheetos Loan; and (b) with respect to the Cheetos Loan, the Bannon Loan. “ Related Loan Documents ” means (a) with respect to the Bannon Loan Documents, the Cheetos Loan Documents; and (b) with respect to the Cheetos Loan Documents, the Bannon Loan Documents. “ Related Mortgage ” means (a) with respect to the Bannon Mortgage, the Cheetos Mortgage; and (b) with respect to the Cheetos Mortgage, the Bannon Mortgage. “ Related Note ” means (a) with respect to the Bannon Note, the Cheetos Note; and (b) with respect to the Cheetos Note, the Bannon Note. “ Related Parcel ” (a) with respect to the Bannon Parcel, the Cheetos Parcel; and (b) with respect to the Cheetos Parcel, the Bannon Parcel.
+
+Section 1.04 BORROWERS’ AGREEMENTS
+
+(a) Agreement to Borrow
+
+Each of the Borrowers agrees to borrow the proceeds of its respective Loan, in accordance with the terms of this Agreement and the other Loan Documents. (b) Representations and Warranties
+
+Each Borrower represents and warrants to the Lender, as of the date hereof, that (a) it is not the subject of any bankruptcy court filing, insolvency proceeding, receivership, composition or assignment for the benefit of creditors, (b) it is adequately capitalized and has the ability to pay its debts as they become due, (c) it is solvent and will not be rendered insolvent as a result of its obligations under this Agreement or the other Loan Documents, (d) it has received reasonably equivalent value in exchange for encumbering its Parcel to secure its obligations under this Agreement and the other Loan Documents, (e) it is an affiliate of the Related Borrower and will receive a direct and material benefit from the making of the Loan to such Borrower and the Related Borrower, and (f) the benefits derived by such Borrower from this Agreement and the other Loan Documents are equivalent to the burdens imposed upon such Borrower and its Parcel by this Agreement and the other Loan Documents, notwithstanding that such Borrower’s Note and the Related Note are of differing amounts. (c) Loan Allocation
+
+The Borrowers consent to the allocation of the Loan amount between the Notes as follows:
+
+Loan Number | Borrower | Note Original Balance 10526561 | GWL 2998 Bannon LLC | $20,300,000
+
+3
+
+10526562 | GWL 9111 Cheetos LLC | $19,700,000
+
+This allocation is made solely for the purpose of determining the amount of the Mortgage Taxes to be paid upon the recordation of each of the Mortgages, and shall not limit the extent or priority of the lien or security interest created by the Mortgages. If any Legal Requirement requires that additional Mortgage Taxes be paid in order to ensure that the lien or security interest created by either Mortgage extend to the full amount of the Loans, the Borrowers shall promptly pay such additional Mortgage Taxes upon Lender’s written demand therefor. (d) Cross Default
+
+Any “Default” as defined under any of the Loan Documents entered into by the Borrowers, or either of them, shall constitute a default (a “ Default ”) under the terms of this Agreement. Any Default under this Agreement shall constitute a “Default” under the Notes and other Loan Documents entered into by Borrowers or either of them and the other Loan Documents entered into by either or both Borrowers. (e) Cross Collateralization Guarantees
+
+Each of the Borrowers (for purposes of this Section, collectively, the “ Guaranteeing Borrower” ) hereby unconditionally guarantees to the Lender that all payment obligations of the other Borrower, including, without limitation, all principal, interest and other amounts due under the Loan Documents, will be paid in the amounts, at the times and in the manner set forth in the Loan Documents, and that all of the terms, covenants and conditions required in the Loan Documents to be kept, observed or performed by the other Borrower will be performed at the time and in the manner set forth in the Loan Documents. The payment and performance obligations set forth in this paragraph are collectively referred to as the “ Guaranteed Obligations .” The guarantee of each of the Guaranteeing Borrowers herein set forth is irrevocable, absolute and unconditional, and is one of payment and not just collection, and is subject only to the occurrence and during the continuance of a Default under the Loan Documents. In any enforcement action against a Guaranteeing Borrower, the Guaranteeing Borrower shall not assert or exercise against the Lender any right of setoff, recoupment, or counterclaim, whether such right is independent of, or derives from, the Borrower whose Default has given rise the enforcement action (for purposes of this Agreement, the “ Defaulting Borrower ”). No modification, limitation or discharge of any of the liabilities or obligations of a Defaulting Borrower or the other Borrower, arising out of, or by virtue of, any bankruptcy or similar proceeding for relief of debtors under federal or state law initiated by or against the Defaulting Borrower or the other Borrower shall modify, limit, reduce, impair, discharge, or otherwise affect the liability of the Guaranteeing Borrower in any manner whatsoever, and the guarantee of the Guaranteeing Borrower in this Agreement shall continue in full force and effect, notwithstanding any such proceeding. The Guaranteeing Borrower waives any right to require the Lender to: (i) proceed against the Defaulting Borrower or any other guarantor, (ii) proceed against any collateral, (iii) pursue any other remedy in the Lender’s power whatsoever, or (iv) notify the Guaranteeing Borrower of any default by the Defaulting Borrower in the payment of any amounts due under the Loan Documents or in the performance of any agreement of the Defaulting Borrower under the Loan Documents. The Guaranteeing Borrower waives any defense arising by reason of any of the following: (i) any disability or any counterclaim or right of set-off or other defense of the Defaulting Borrower, (ii) any lack of authority of the Defaulting Borrower with respect to the Loan Documents, (iii) the
+
+4
+
+invalidity, illegality or lack of enforceability of the Loan Documents or any provision thereof from any cause whatsoever, including any action or inaction by the Lender, (iv) the failure of the Lender to perfect or maintain perfection of any security interest in any collateral, (v) the cessation from any cause whatsoever of the liability of the Defaulting Borrower, (vi) that the Loan Documents shall be void or voidable as against the Defaulting Borrower or any of the Defaulting Borrower’s creditors, including a trustee in bankruptcy of the Defaulting Borrower, by reason of any fact or circumstance, (vii) the delay or failure of the Lender to exercise any of its rights and remedies against the Defaulting Borrower or any collateral or security for the Loan Documents or this Agreement, (viii) any event or circumstance that might otherwise constitute a legal or equitable discharge of the Guaranteeing Borrower’s obligations hereunder; provided, however, that the Guaranteeing Borrower does not waive any defense arising from the due performance by the Defaulting Borrower of the terms and conditions of the Loan Documents, (ix) all errors and omissions in connection with the Lender’s administration of all indebtedness guaranteed by this Agreement, except errors and omissions resulting from the Lender’s acts of bad faith, (x) any right or claim of right to cause a marshaling of the assets of the Defaulting Borrower or the other Borrower, (xi) any act or omission of the Lender (except acts or omissions in bad faith) that changes the scope of the Guaranteeing Borrower’s risk hereunder, and (xii) all other notices and demands otherwise required by law which the Guaranteeing Borrower or the other Borrower may lawfully waive. Until the payment of all amounts due under the Loan Documents and the performance of all of the terms, covenants and conditions therein required to be kept, observed or performed by the other Borrower, the Guaranteeing Borrower waives (i) any right to enforce any remedy that the Lender now has or may hereafter have against the other Borrower, and (ii) any benefit of, and any right to participate in, any security now or hereafter held by the Lender. The Guaranteeing Borrower waives all rights of subrogation against the Defaulting Borrower, for the express purpose that the Guaranteeing Borrower shall not be deemed a “creditor” of the Defaulting Borrower under applicable bankruptcy law with respect to the Defaulting Borrower’s obligations to the Lender. The Guaranteeing Borrower waives all presentments, demands for performance, notices of nonperformance, protests, notices of dishonor, and notices of acceptances of this Agreement. The Guaranteeing Borrower waives the benefit of any statute of limitations affecting its liability hereunder or the enforcement thereof. The Guaranteeing Borrower hereby subordinates the payment and the time of payment of all indebtedness and obligations of the other Borrower to the Guaranteeing Borrower or the Guarantor of every kind and nature whatsoever whether now in existence or hereafter entered into (the “ Subordinated Indebtedness ”) to the payment of all obligations of the Guaranteeing Borrower under this Agreement. At such time as there is a Default, the Guaranteeing Borrower shall not receive any payment or distribution on account of, or accept any collateral or security for, or bring any action to collect, the Subordinated Indebtedness. The Guaranteeing Borrower shall not assign, transfer, pledge or dispose of the Subordinated Indebtedness while this Agreement is in effect. If the Guaranteeing Borrower does receive any such payment or distribution, whether voluntary or involuntary, and whether or not under any state or federal bankruptcy or other insolvency proceedings, after a Default, then the Guaranteeing Borrower agrees and directs that any such payment or distribution shall be paid or delivered directly to the Lender for application to the obligations of the Guaranteeing Borrower under this Agreement (whether due or not and in such order and manner as the Lender may elect). If any such payment or distribution is received by the Guaranteeing Borrower after a Default, the Guaranteeing Borrower will deliver the same to the Lender, and until so delivered, the same shall be held in trust by the Guaranteeing Borrower as
+
+5
+
+property of the Lender. As further assurance of the authorization herein given, the Guaranteeing Borrower agrees to execute and deliver to the Lender any power of attorney, assignment, endorsement, or other instrument as may be requested by the Lender to enable the Lender to enforce any claims upon the Subordinated Indebtedness and to collect and receive any payment or distribution with respect to the Subordinated Indebtedness. The Guaranteeing Borrower hereby irrevocably authorizes and empowers the Lender to demand, sue for, collect and receive every such payment or distribution on account of the Subordinated Indebtedness and to file claims and take such other proceedings in the name of the Lender or in the name of the Guaranteeing Borrower as the Lender may deem necessary or advisable to carry out the provisions of this Agreement. To secure the performance by the Guaranteeing Borrower of the provisions of this Agreement, Guaranteeing Borrower assigns, pledges and grants to the Lender a security interest in, and lien on, the Subordinated Indebtedness, all proceeds thereof and all and any security and collateral therefor. Upon the request of the Lender, the Guaranteeing Borrower shall endorse, assign and deliver to the Lender all notes, instruments and agreements evidencing, securing, guaranteeing or made in connection with the Subordinated Indebtedness. No modification, limitation or discharge of any of the liabilities or obligations of either Guaranteeing Borrower arising out of, or by virtue of, any bankruptcy or similar proceeding for relief of debtors under federal or state law initiated by or against any Guaranteeing Borrower or any Defaulting Borrower shall modify, limit, reduce, impair, discharge, or otherwise affect the liability of any Guaranteeing Borrower in any manner whatsoever, and the guarantee contained in this Section shall continue in full force and effect, notwithstanding any such proceeding. (f) Payment of Monthly installments of Debt Service
+
+The Borrowers agree to pay monthly installments of debt service on the Loans through separate payments on each of the Notes. (g) Additional Default
+
+It shall be a “Default” if the obligation of either Borrower to pay any of the Indebtedness or the Related Indebtedness becomes subject to a claim that collateralization of such Borrower’s Parcel secured by the Related Mortgage or any of the Related Loan Documents constitutes a fraudulent conveyance or transfer, or otherwise becomes subject to avoidance under any fraudulent transfer law, in either case, including Section 548 of Title 11 of the United States Code or any applicable provisions of comparable laws of any state where such Borrower is formed or qualified to do business or any state in which a Parcel is located, unless a motion for the dismissal of the petition or proceeding or other action is filed within fifteen (15) days and results in its dismissal within ninety (90) days of the filing of the petition or proceeding or other action. Section 1.05 SEPARATE IDENTITY COVENANTS
+
+(a) Organizational Documents.
+
+The Borrowers covenant and agree not to modify or amend their respective organizational documents in any way which would conflict with, modify or eliminate the requirement that the Borrowers observe the provisions of the Loan Documents set forth in this Section or of Section 6.5 of the Mortgages. Without limiting the generality of the foregoing, none of the following provisions shall be modified without the prior written consent of Lender. (b) Intentionally Deleted.
+
+(c) Operational Matters.
+
+Each Borrower represents, warrants and covenants as follows:
+
+6
+
+a. It is and will remain solvent and, subject to its right to contest debts in good faith, it will pay its debts from its own assets as the same shall become due.
+
+b. It has done or caused to be done and will do all things necessary to preserve its existence.
+
+c. It will maintain books, records, accounts, stationery, invoices, and checks separate from those of any other person, including its affiliates and any constituent party.
+
+d. It will be, and at all times will hold itself out to the public as, a legal entity separate and distinct from any other entity (including any affiliate or constituent party), and will conduct its own business in its own name.
+
+e. It will maintain adequate capital for the normal obligations reasonably foreseeable in a business of its size and character and in light of its contemplated business operations.
+
+f. It will not seek dissolution or winding up, in whole or in part, or merge or consolidate with any other person or entity.
+
+g. It will not commingle its funds and other assets with those of any other person, including any constituent party.
+
+h. It has and will maintain its assets in such a manner as to segregate, ascertain and readily identify its individual assets from those of any other party, including any constituent or affiliate.
+
+i. It will observe all formalities required of it, based on its form of organization and on its domicile.
+
+j. It will maintain an arm’s length relationship with its affiliates and constituents.
+
+k. If it has employees, it will pay the salaries of its own employees.
+
+l. It will not guarantee or become obligated for the debts of any other person, except as provided in the Loan Documents, or hold out its credit as being available to satisfy the obligations of others.
+
+m. It will maintain separate office space, or if office space is shared, it will allocate fairly and reasonably any overhead for such shared office space.
+
+n. Except as provided in the Loan Documents, it will not pledge any of its assets for the benefit of any other person.
+
+o. It will maintain separate financial statements and file separate, non-consolidated tax returns.
+
+(d) Inspection
+
+Lender and its agents, upon not less than two (2) days’ notice, shall have the right from time to time to inspect the books and records of Borrower at its principal office in order to verify whether or not Borrower is complying with the provisions of Section 5.3. Section 1.06 PREPAYMENTS
+
+(a) Prepayments
+
+Prepayment of the Loans is permitted in whole only, as more fully set forth in the Notes. Notwithstanding anything to the contrary contained herein, in the Notes or in the other Loan Documents to the contrary, unless otherwise provided in this Section 6, the exercise of either Borrower of its rights under Section 7 of its Note shall require that the Related Borrower
+
+7
+
+simultaneously exercise its respective rights under Section 7 of the Related Note, so as to prepay the Loans in whole in connection with any voluntary prepayment. Section 1.07 tRANSFERS
+
+(i) Permitted Transfer to an Approved Purchaser
+
+Notwithstanding anything to the contrary contained herein or the other Loan Documents to the contrary, the exercise of either Borrower’s rights under Subsection 14.1 of its Mortgage shall require that the Related Borrower simultaneously exercise its respective rights under Subsection 14.1 of the Related Mortgage and that the single or multiple New Borrower (as defined in the Mortgages) of the Loans following such exercise be under identical beneficial ownership and Legal Control of the Borrowers following such transfer, pursuant to permitted assumptions and fully cross-defaulted, cross-collateralized transaction(s). (ii) Permitted Transfers of Certain Passive Interests
+
+Notwithstanding anything to the contrary contained herein or the other Loan Documents to the contrary, the exercise of either Borrower’s rights under Subsection 14.2 and Subsection 14.3, as applicable, of a Mortgage shall require that the Related Borrower simultaneously exercise its respective rights under Subsection 14.2 and Subsection 14.3, as applicable, of the Related Mortgage, so as to keep identical beneficial ownership and Legal Control of the Borrowers following such transfer. Section 1.08 ELECTION OF REMEDIES
+
+In the event of Default, the Lender need not resort first to its remedies under the Loan Documents executed by the Borrower that has executed the Note or Loan Documents from which the Default arises. The Lender may instead exercise its remedies for Default under any of the Loan Documents executed by the other Borrower, at its sole and absolute discretion. Section 1.09 MISCELLANEOUS
+
+(a) Applicable Law
+
+This Loan Agreement and the Loan Documents shall be interpreted, construed, applied, and enforced according to, and will be governed by, the laws of the State of Florida, without regard to any choice of law principles which, but for this provision, would require the application of the law of another jurisdiction and regardless of where executed or delivered, where payable or paid, where any cause of action accrues in connection with this transaction, where any action or other proceeding involving this Agreement is instituted or pending, and whether the laws of the State of Florida or any other jurisdiction in which a Parcel is located otherwise would apply the laws of another jurisdiction. The Borrowers, the Carveout Obligor, the Guarantor and the Lender agree that the sole and exclusive forum for the determination of any action relating to the validity and enforceability of this Agreement, the Notes, the other Loan Documents and this Loan Agreement shall be either in an appropriate court of the State of Florida or the applicable United States District Court. Each Borrower waives any objection that it may now or hereafter have based on venue and/or forum non conveniens of any such action or proceeding. (b) Release of Claims
+
+The Borrowers, the Carveout Obligor and the Guarantor hereby RELEASE, DISCHARGE and ACQUIT forever the Lender and its officers, directors, trustees, agents, employees and counsel (in each case, past, present or future) from any and all Claims existing as of the Effective Date (or the date of actual execution hereof by the Borrowers, the Carveout Obligor and the Guarantor, if later). As used herein, the term “Claim” shall mean any and all liabilities, claims, defenses, demands, actions, causes of action, judgments, deficiencies, interest, liens, costs or expenses (including court
+
+8
+
+costs, penalties, attorneys’ fees and disbursements, and amounts paid in settlement) of any kind and character whatsoever, including claims for usury, breach of contract, breach of commitment, negligent misrepresentation or failure to act in good faith, in each case whether now known or unknown, suspected or unsuspected, asserted or unasserted or primary or contingent, and whether arising out of written documents, unwritten undertakings, course of conduct, tort, violations of laws or regulations or otherwise. (c) Notices
+
+In order for any demand, consent, approval or other communication to be effective under the terms of this Agreement, “Notice” must be provided under the terms of this Subsection. All Notices must be in writing. Notices may be (a) delivered by hand, (b) transmitted as a pdf attachment by email (with a duplicate copy sent by first class mail, postage prepaid), (c) sent by certified or registered mail, postage prepaid, return receipt requested, or (d) sent by reputable overnight courier service, delivery charges prepaid. Notices shall be addressed as set forth below: If to the Lender: Transamerica Life Insurance Company c/o AEGON USA Realty Advisors, LLC 6300 C Street SW Cedar Rapids, Iowa 52499 Attn: Mortgage Loan Department – 3B-CR Reference: Loan #10526561 and 10526562 Email Address: aamservicing@aegonam.com If to the Borrowers, the Carveout Obligor or the Guarantor, as applicable: Each Borrower, the Carveout Obligor and the Guarantor hereby agrees that the address listed below shall serve as the address to receive Notices under this Agreement for such party. GTJ REIT, Inc. 1399 Franklin Avenue, Suite 100 Garden City, New York 11530 Attn: Louis Sheinker Email Address: lsheinker@gtjreit.com With a copy to: Arent Fox Schiff LLP 1301 Avenue of the Americas, 42 nd Floor New York, New York 10019 Attn: Christine A. McGuinness Email Address: christine.mcguinness@afslaw.com Notices delivered by hand or by overnight courier shall be deemed given when actually received or when refused by their intended recipient. Notices sent by email will be deemed delivered when a read receipt has been received (provided receipt has been verified by telephone confirmation or one of the other permitted means of giving Notices under this Subsection). Mailed Notices shall be deemed given on the date of the first attempted delivery (whether or not actually received). The parties to this Agreement may change its address for Notice by giving Notice of such change to the other parties to this Agreement. (d) No Partnership
+
+Nothing contained in the Loan Documents is intended to create any partnership, joint venture or association between the Borrowers, the Carveout Obligor, the Guarantor and the Lender, or in any
+
+9
+
+way make the Lender a co-principal with any one or all of the Borrowers, the Carveout Obligor or the Guarantor with reference to the Property. (e) Successors and Assigns
+
+The terms, covenants, conditions and warranties contained herein and the powers granted hereby shall run with the land, shall inure to the benefit of and bind the parties hereto and their respective heirs, executors, administrators, successors and assigns, and all tenants, sub-tenants and assigns of same, and all occupants and subsequent owners of the Real Property. (f) Severability
+
+In the event that any one or more of the provisions of this Agreement shall for any reason be held to be invalid, illegal or unenforceable, in whole or in part, or in any respect, or in the event that any one or more of the provisions of this Agreement shall operate, or would prospectively operate, to invalidate this Agreement, then, and in any such event, such provision or provisions only shall be deemed to be null and void and of no force or effect, and shall not affect any other provision of this Agreement which other provisions shall remain operative and in full force and effect and shall in no way be affected, prejudiced or disturbed thereby. (g) Amendment
+
+This Agreement may be amended, revised, waived, discharged, released or terminated only by a written instrument or instruments executed by the party against which enforcement of the amendment, revision, waiver, discharge, release or termination is asserted. Any alleged amendment, revision, waiver, discharge, release or termination that is not so documented shall be null and void. (h) Sole Benefit
+
+This Agreement and the other Loan Documents have been executed for the sole benefit of the Borrowers, the Carveout Obligor, the Guarantor and the Lender, including the successors and assigns of the Lender. No other party shall have rights thereunder or be entitled to assume that the parties thereto will insist upon strict performance of their mutual obligations hereunder, any of which may be waived from time to time. None of the Borrowers, the Carveout Obligor or the Guarantor shall have any right to assign any of its rights under this Agreement or the Loan Documents to any party whatsoever. (i) Interpretation
+
+(i) Headings and General Application
+
+The section, subsection, paragraph and subparagraph headings of this Agreement are provided for convenience of reference only and shall in no way affect, modify or define, or be used in construing, the text of the sections, subsections, paragraphs or subparagraphs. If the text requires, words used in the singular shall be read as including the plural, and pronouns of any gender shall include all genders. (ii) Sole Discretion
+
+The Lender may take any action or decide any matter under the terms of this Agreement or of any other Loan Document (including any consent, approval, acceptance, option, election or authorization) in its sole and absolute discretion, for any reason or for no reason, unless the related Loan Document contains specific language to the contrary. Any approval or consent which the Lender might withhold may be conditioned in any way.
+
+10
+
+(iii) Result of Negotiations
+
+This Agreement results from negotiations between the Borrowers, the Carveout Obligor, the Guarantor and the Lender and from their mutual efforts. Therefore, it shall be so construed, and not as though it had been prepared solely by the Lender. (iv) Reference to Particulars
+
+The scope of a general statement made in this Agreement or in any other Loan Document shall not be construed as having been reduced through the inclusion of references to particular items that would be included within the statement’s scope. Therefore, unless the relevant provision of a Loan Document contains specific language to the contrary, the term “include” shall mean “include, but shall not be limited to” and the term “including” shall mean “including, without limitation.” The term “Borrower” may refer to an individual Borrower or group of Borrowers as the context may require, and shall be interpreted in the light most favorable to the Lender. The term “Real Property” may refer to an individual Parcel or group of Parcels as the context may require and shall be interpreted in the light most favorable to the Lender (j) Counterparts
+
+This Agreement may be executed in one or more counterparts, each of which shall be deemed an original but all of which taken together shall constitute one and the same agreement. (k) Adjustment of Obligations
+
+If any Borrower’s obligation to pay the Indebtedness or the Related Indebtedness becomes subject to avoidance under any fraudulent transfer law, including Section 548 of Title 11 of the United States Code or any applicable provisions of comparable laws of the State of Florida, then the Indebtedness and Related Indebtedness for which such Borrower will be liable and the amount of the Indebtedness and the Related Indebtedness for which its Parcel will constitute security will be limited to the largest amount that would not be subject to avoidance as a fraudulent transfer or conveyance under such fraudulent transfer laws. Further, at any time at the Lender’s sole option, the Lender may record among the applicable land records a complete or partial termination of the Mortgage or Related Mortgage, as applicable, evidencing the Lender’s election to treat such Mortgage or Related Mortgage, as applicable, as null and void with respect to one or more or all of the Parcels (a “ Terminated Parcel ”). Each Borrower, at the Lender’s request, must join in any such termination or partial termination, and each Borrower hereby irrevocably appoints the Lender as such Borrower’s agent and attorney-in-fact to execute, deliver and record such termination or partial termination in such Borrower’s name. Following any such termination or partial termination, the Lender may enforce the Mortgage or the Related Mortgage, as applicable, in accordance with their respective terms as if the Mortgage or Related Mortgage, as applicable, had never been executed and delivered as to any Terminated Parcel. (l) Joint and several liability
+
+If there is more than one individual or entity executing this Agreement as the Borrower, liability of such individuals and entities under this Agreement shall be joint and several.
+
+THE REMAINDER OF THIS PAGE HAS INTENTIONALLY BEEN LEFT BLANK.
+
+11
+
+IN WITNESS WHEREOF, the Borrowers, the Carveout Obligor, the Guarantor and the Lender have caused this Loan Agreement to be duly executed under seal as of the Effective Date first above written.
+
+BORROWERS:
+
+BANNON BORROWER:
+
+GWL 2998 BANNON LLC , a Delaware limited liability company By: GTJ Realty, LP, a Delaware limited partnership, its sole Member and sole Manager
+
+By: GTJ GP, LLC, a Maryland limited liability company, its General Partner
+
+By: GTJ REIT, Inc., a Maryland corporation, its sole Member and sole Manager
+
+By: /s/ Paul A. Cooper Paul A. Cooper Chief Executive Officer
+
+AND
+
+GWL 9111 CHEETOS LLC , a Delaware limited liability company By: GTJ Realty, LP, a Delaware limited partnership, its sole Member and sole Manager
+
+By: GTJ GP, LLC, a Maryland limited liability company, its General Partner
+
+By: GTJ REIT, Inc., a Maryland corporation, its sole Member and sole Manager
+
+By: /s/ Paul A. Cooper Paul A. Cooper Chief Executive Officer
+
+[Signatures Continue on Following Two Pages]
+
+CARVEOUT OBLIGOR:
+
+12
+
+GTJ REIT, INC ., a Maryland corporation
+
+By: /s/ Paul A. Cooper Paul A. Cooper Chief Executive Officer
+
+GUARANTOR:
+
+GTJ REALTY, LP , a Delaware limited partnership
+
+By: GTJ GP, LLC, a Maryland limited liability company, its General Partner
+
+By: GTJ REIT, Inc., a Maryland corporation, its sole Member and sole Manager
+
+By: /s/ Paul A. Cooper Paul A. Cooper Chief Executive Officer
+
+[Lender’s Signature on Following Page]
+
+[Signature Page – Loan Agreement]
+
+13
+
+LENDER: TRANSAMERICA LIFE INSURANCE COMPANY , an Iowa corporation
+
+By: /s/ Deborah Sealy Name: Deborah Sealy Title: Authorized Signatory
+
+[Signature Page – Loan Agreement]
+
+14
+
+EXHIBIT A-1
+
+[Legal Description Continued on Following Two Pages]
+
+15
+
+EXHIBIT A-1 PAGE TWO OF THREE PAGES
+
+[Legal Description Continued on Following Page]
+
+16
+
+EXHIBIT A-1 PAGE THREE OF THREE PAGES
+
+17
+
+EXHIBIT A-2
+
+18

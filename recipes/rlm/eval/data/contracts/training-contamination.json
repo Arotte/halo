@@ -1,0 +1,40 @@
+{
+  "status": "not_checked_no_training_data",
+  "eval_inputs": [
+    "core/data/test",
+    "core/data/fresh",
+    "everyday",
+    "external/data/bfcl/inputs.jsonl.gz",
+    "external/data/contractnli/inputs.jsonl.gz",
+    "external/data/cuad/inputs.jsonl.gz",
+    "external/data/gsm8k/inputs.jsonl.gz",
+    "external/data/ifeval/inputs.jsonl.gz",
+    "external/data/mmlu_pro/inputs.jsonl.gz",
+    "external/data/oolong_pairs/inputs.jsonl.gz",
+    "external/data/oolong_trec_coarse/inputs.jsonl.gz",
+    "external/data/s_niah/inputs.jsonl.gz",
+    "external/data/unfair_tos/inputs.jsonl.gz"
+  ],
+  "training_inputs": [],
+  "eval_rows": 1990,
+  "eval_texts": 4194,
+  "training_rows": 0,
+  "training_texts": 0,
+  "unscannable_eval_rows": 0,
+  "unscannable_training_rows": 0,
+  "training_rows_with_matches": 0,
+  "method": {
+    "exact": "SHA256 of NFKC casefolded Unicode word tokens",
+    "near": "bottom-k MinHash estimated Jaccard on five-word shingles",
+    "k": 128,
+    "min_words_for_near_match": 20,
+    "threshold": 0.8,
+    "scope": "Whole supplied text fields/documents. Clipped passages and short embedded excerpts may escape detection."
+  },
+  "matches_by_type": {
+    "exact": 0,
+    "source_id": 0,
+    "near": 0
+  },
+  "examples": []
+}

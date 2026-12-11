@@ -1,0 +1,127 @@
+Exhibit 10.1
+
+INITIAL SUPPLY AGREEMENT
+
+This Initial Supply Agreement (this “ Agreement ”), dated November 23, 2026, is made between Verde Renewables Inc. (“ Verde ”) and Lignetics, Inc. (“ LIG ” and together with Verde, each a “ Party ,” and together, the “ Parties ”).
+
+WHEREAS, Verde, a wholly owned subsidiary of Verde Resources Inc., and LIG wish to formalize and expand their existing collaboration into a structured commercial supply arrangement, pursuant to which LIG will manufacture, supply, and distribute biocarbon pellets for incorporation into Verde’s products, with both Parties intending for this Agreement to serve as the foundation of a further binding commercial agreement governing long term biocarbon pellet supply and related commercialization activities; and
+
+WHEREAS , following the Initial Period (as defined herein), Verde and LIG will evaluate their commercial arrangement and make updates or modifications to this Agreement based on their collective experience under this Agreement.
+
+NOW, THEREFORE , in consideration of the foregoing, and for other good and valuable consideration, the receipt and sufficiency of which is hereby acknowledged by each of the Parties, the Parties hereby agree as follows:
+
+1. Purpose; Binding Nature
+
+This Agreement sets forth the agreed commercial framework between Verde and LIG regarding:
+
+(a) LIG’s annual supply of biocarbon pellets produced with biochar supplied to LIG by Verde or its designated supplier or vendor (“ LIG Pellets ”) and related products as described herein for Verde’s BioAsphalt™ and related carbon-sequestering roadway or other construction products; and
+
+(b) LIG’s ability to provide mutually agreed upon designated distribution centers, warehousing and logistics services with respect to the LIG Pellets.
+
+This Agreement is legally binding upon execution. The Parties anticipate that this Agreement will be superseded following the Initial Period (as defined below) (or sooner if agreed to by Verde and LIG) by a mutually executed Biocarbon Pellet Supply Agreement (the “ Subsequent Agreement ”). If the Subsequent Agreement is not entered into for any reason, this Agreement shall remain in effect until it expires or is terminated in accordance with Section 5, and neither Party shall have any obligation to enter into the Subsequent Agreement.
+
+2. Supply Commitment
+
+(a) Supplier: LIG and its affiliated or subcontracted biocarbon pellet production facilities.
+
+(b) Buyer: Verde and its affiliates and designated suppliers or vendors.
+
+(c) Minimum Purchase and Schedule
+
+(i) | The following volumes and timeline constitute LIG’s production schedule for LIG Pellets and Verde’s binding minimum purchase commitment for LIG Pellets to be purchased by Verde from LIG during the period from July 2026 through June 2027:
+
+[*]
+
+(ii) | The months of April – June (referenced as columns 4 – 6 in the above table) of 2027 have additional tons of production capacity available at Verde’s request. Additional tons of LIG Pellet production can be added to the above minimum purchase and production schedule if written notice is provided by Verde to LIG at least sixty (60) calendar days prior to the first day of the month in which the production is desired (such minimum purchase amounts and additional requested production, the “ Initial Supply ”).
+
+(iii) | LIG and Verde acknowledge that the foregoing schedule is the required production schedule for LIG for LIG Pellets and the required minimum purchase schedule for Verde, and that Verde’s minimum purchase commitment is a take-or-pay obligation. Verde will provide LIG with purchase orders for LIG Pellets in accordance with Section 2(g) of this Agreement and the volume and timing detailed in the foregoing schedule, and Verde shall purchase and pay for not less than the minimum monthly tonnage set forth in Figure 1 whether or not Verde issues or approves a corresponding purchase order or takes delivery. If Verde fails to order or take delivery of any scheduled minimum tonnage, other than as a result of LIG’s failure to produce LIG Pellets for reasons not excused under this Agreement or LIG’s failure to produce LIG Pellets that comply with the warranty in Section 3, Verde shall pay LIG the per-ton rate set forth in Section 2(d)(ii) for each shortfall ton, invoiced at the end of the applicable month.
+
+(iv) | Verde acknowledges that the foregoing schedule corresponds to the related delivery schedule for Verde to provide the biochar to LIG for incorporation into the LIG Pellets. Verde shall deliver, at its cost, biochar meeting the applicable Specifications to LIG’s CLOR facility at least fourteen (14) days prior to the scheduled start of the applicable LIG Pellet production, in quantities sufficient for the scheduled production (the “ Biochar Lead Time ”). LIG may reject any biochar that does not meet the Specifications. LIG’s obligation to produce and supply LIG Pellets under this Agreement is expressly conditioned upon Verde’s delivery of biochar meeting the Specifications within the Biochar Lead Time, and LIG shall have no obligation to produce any LIG Pellets for which conforming biochar has not been so delivered. If Verde (or its designated supplier or vendor) fails to timely deliver conforming biochar, (A) LIG shall have no obligation to supply the affected LIG Pellets and shall not be in breach of this Agreement, (B) LIG may reschedule the affected production at its next reasonably available capacity, and (C) such shortfall shall not reduce Verde’s minimum purchase commitment under Section 2(c)(iii), unless LIG agrees otherwise in writing.
+
+(d) Pricing:
+
+(i) | Verde will supply LIG with the required biocarbon at zero cost to LIG at the CLOR facility for the production of LIG Pellets. The CLOR facility is located at 5 Cramblett Way, Cascade Locks, OR 97014.
+
+(ii) | Verde will purchase LIG Pellets from LIG on a toll basis at the rate of $[*] FOB CLOR. All tonnage of LIG Pellets will be sold on an as-is weight basis.
+
+(e) Warehousing and Logistics: LIG will provide onsite warehousing of finished LIG Pellets at no cost to Verde as a Virtual Distribution Center (“ VDC ”) for up to one hundred eighty (180) days following completion of production, for a quantity not exceeding [*] tons at any one time, and ship them upon Verde’s request. LIG Pellets stored beyond such period or quantity shall be subject to LIG’s then-current storage and handling charges, and title and risk of loss to all stored LIG Pellets shall pass to Verde upon completion of production. LIG will also, at Verde’s request, ship full trucks of LIG Pellets to store at a site in Lake Anna, Virginia (“ LOLA ”) for similar VDC warehousing. The cost for LOLA VDC is the standard cost plus the related cost of logistics and handling for shipping to LOLA.
+
+(f) Quality Standards: All biochar products provided by Verde and all LIG Pellets provided by LIG hereunder shall meet specifications agreed to in writing and in advance by Verde and LIG (the “ Specifications ”). Such agreement as to Specifications may be undertaken via email. The Specifications for the Initial Supply and the biochar to be provided for the production of the Initial Supply are attached to this Agreement as Schedule A . These initial Specifications will apply unless and until superseded by written agreement of the Parties.
+
+(g) Order Process: Each time Verde desires to purchase LIG Pellets, Verde shall provide a written purchase order (which may via email) indicating the amount of LIG Pellets to be purchased by Verde. LIG shall promptly confirm receipt of the purchase order and its approval of the order, absent good cause to reject the order (e.g., insufficient lead time to fulfill the order) and begin working to fulfill the order.
+
+3. Limited Warranty; Disclaimer
+
+(a) Limited Warranty; Inbound Inspection: LIG warrants to Verde that, at the time of delivery FOB CLOR, the LIG Pellets will materially conform to the LIG Pellet Specifications set forth in Schedule A , provided that the biochar supplied by or on behalf of Verde used in the applicable LIG Pellets conformed to the Specifications. Verde shall be solely responsible for inbound inspection and testing of all LIG Pellets and must notify LIG in writing of any nonconformity within thirty (30) days after delivery and, in any event, before any use or further distribution of such LIG Pellets. Verde’s use of any LIG Pellets in its production, or its incorporation of LIG Pellets into, or shipment of, any Verde Product, shall constitute conclusive and irrevocable acceptance of such LIG Pellets as conforming to the Specifications, and LIG shall have no liability of any kind for such LIG Pellets or any Verde Product thereafter. For LIG Pellets timely rejected before use as nonconforming, Verde’s sole and exclusive remedy, and LIG’s sole obligation, shall be for LIG to replace the nonconforming LIG Pellets with conforming LIG Pellets and to reimburse Verde’s reasonable, documented freight and handling costs to return the nonconforming LIG Pellets and deliver the replacements (or, at LIG’s option, to credit the price paid for such LIG Pellets).
+
+(b) Disclaimer: EXCEPT FOR THE EXPRESS WARRANTY IN SECTION 3(a), LIG MAKES NO OTHER WARRANTIES, EXPRESS OR IMPLIED, AND HEREBY DISCLAIMS ALL IMPLIED WARRANTIES, INCLUDING ANY WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. WITHOUT LIMITING THE FOREGOING, LIG MAKES NO WARRANTY OR REPRESENTATION REGARDING THE PERFORMANCE, DURABILITY, SAFETY, CARBON SEQUESTRATION CHARACTERISTICS, OR REGULATORY OR SPECIFICATION COMPLIANCE OF BIOASPHALT™ OR ANY OTHER VERDE PRODUCT, ROADWAY, OR CONSTRUCTION PROJECT INCORPORATING THE LIG PELLETS (COLLECTIVELY, “ VERDE PRODUCTS ”). Verde is solely responsible for the formulation, testing, qualification, and end use of Verde Products and for determining the suitability of the LIG Pellets for such use.
+
+(c) Biochar: Verde represents and warrants that all biochar supplied to LIG by or on behalf of Verde will conform to the Specifications and will be free of hazardous substances and contaminants not identified in the Specifications. LIG shall have no liability for any defect or nonconformity in LIG Pellets attributable to such biochar.
+
+4. Indemnification; Limitation of Liability
+
+(a) Indemnification by Verde: Verde shall defend, indemnify, and hold harmless LIG, its affiliates, and their respective officers, directors, employees, agents, and subcontractors (the “ LIG Indemnitees ”) from and against any and all losses, damages, liabilities, judgments, settlements, fines, costs, and expenses (including reasonable attorneys’ fees) arising out of any third-party claim, suit, or proceeding to the extent arising from or relating to (i) the design, formulation, manufacture, marketing, sale, installation, or use of any Verde Products, including any roadway or pavement failure, property damage, personal injury, or death, and including any claim alleging that LIG Pellets used in or incorporated into a Verde Product caused or contributed to such failure or harm; (ii) biochar supplied by or on behalf of Verde; (iii) any representation or claim made by Verde regarding carbon sequestration, environmental attributes, or performance of Verde Products; or (iv) Verde’s negligence, willful misconduct, or breach of this Agreement; except, in each case, to the extent finally determined to have been caused by the gross negligence or willful misconduct of LIG. Verde shall not assert, and hereby waives, any claim against the LIG Indemnitees, and shall not seek contribution or apportionment of fault from any LIG Indemnitee in any proceeding, arising from the failure or performance of any Verde Product.
+
+(b) Procedure: LIG shall give Verde prompt written notice of any claim for which indemnification is sought (provided that delay shall relieve Verde only to the extent it is materially prejudiced), and reasonable cooperation at Verde’s expense. Verde shall control the defense with counsel reasonably acceptable to LIG, provided that Verde shall not settle any claim that imposes any obligation or admission on any LIG Indemnitee without LIG’s prior written consent. LIG may participate with counsel of its choice at its own expense.
+
+(c) Exclusion of Damages: EXCEPT FOR LIG’S REPLACEMENT AND COST REIMBURSEMENT OBLIGATIONS EXPRESSLY SET FORTH IN SECTION 3(a) OR INSTANCES OF LIG’S GROSS NEGLIGENCE, FRAUD OR WILLFUL MISCONDUCT, IN NO EVENT SHALL LIG BE LIABLE TO VERDE OR ANY THIRD PARTY FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR LOST PROFITS, LOST REVENUE, COVER COSTS, PROJECT DELAY, OR REMEDIATION OR REPLACEMENT COSTS OF ANY ROADWAY OR CONSTRUCTION PROJECT, ARISING OUT OF OR RELATING TO THIS AGREEMENT OR THE LIG PELLETS, HOWEVER CAUSED AND UNDER ANY THEORY OF LIABILITY, EVEN IF ADVISED OF THE POSSIBILITY THEREOF.
+
+(d) Limitation of Liability: OTHER THAN IN INSTANCES OF LIG’S GROSS NEGLIGENCE, FRAUD OR WILLFUL MISCONDUCT, LIG’S TOTAL AGGREGATE LIABILITY ARISING OUT OF OR RELATING TO THIS AGREEMENT, WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY, OR OTHERWISE, SHALL NOT EXCEED THE AMOUNTS ACTUALLY PAID BY VERDE TO LIG UNDER THIS AGREEMENT FOR THE LIG PELLETS GIVING RISE TO THE CLAIM. THE LIMITATIONS IN THIS SECTION 4 SHALL NOT LIMIT VERDE’S INDEMNIFICATION OR PAYMENT OBLIGATIONS.
+
+(e) Insurance: Each Party shall maintain, during the term of this Agreement and for three (3) years thereafter, commercial general liability insurance, including products and completed operations coverage, with limits of not less than $[*] per occurrence and $[*] in the aggregate. Each Party shall name the other Party as an additional insured under its respective policy and shall provide certificates of insurance upon request.
+
+5. Term and Renewal
+
+(a) This Agreement shall be in effect until June 30, 2027 (the “ Initial Period ”). Either Party may terminate this Agreement for any reason on sixty (60) days prior written notice, during which time the Parties shall collaborate in good faith in winding down their business relationship, including LIG’s good-faith continued fulfillment of LIG Pellet shipments to Verde during such period, subject to Section 2(c). Either Party may also terminate this Agreement with written notice upon material breach of the terms hereof by the other Party, provided that the breaching Party shall be provided a fifteen (15) day period to cure such breach. Upon any termination other than by Verde for LIG’s uncured material breach, Verde shall purchase and pay for all LIG Pellets produced, in process, or held in inventory for Verde, and all minimum tonnage scheduled under Section 2(c) for the sixty (60) day notice period. If the Subsequent Agreement is not executed by the conclusion of the Initial Period, this Agreement shall continue on a month-to-month basis unless terminated on sixty (60) days prior written notice. Sections 3, 4, 6(b), 10 and 11 shall survive any expiration or termination of this Agreement.
+
+(b) At any time during or following the Initial Period, Verde and LIG may elect to negotiate and execute the Subsequent Agreement. The Subsequent Agreement shall have a 5-year term commencing on the date of execution thereof, renewable for an additional five (5) years upon mutual written consent no later than 120 days before expiry. The Subsequent Agreement shall also contain customary additional terms for the abilities of the Parties to terminate the Subsequent Agreement.
+
+6. Future Pricing; Payment
+
+(a) Pricing: Per-ton pricing to be mutually established and reviewed annually on or about July 1 of each year, reflecting production costs, freight, and market conditions. Any changes in pricing shall be mutually agreed in writing.
+
+(b) Payment Terms: Payment due within 30 days from date of invoice unless otherwise agreed.
+
+7. Logistics and Delivery
+
+(a) Delivery: FOB (Free on Board) at LIG facility or 3 rd party contracted secondary manufacturing, warehouse or other agreed upon location.
+
+(b) Freight: LIG warrants that it has access to rail, intermodal, barge, and over the road transportation, and can coordinate transportation of LIG Pellets to facilities and locations designated by Verde throughout the United States, Canada and Mexico. Verde will have the right to coordinate its own logistics if advantageous to its operations.
+
+(c) Storage and Post Processing: LIG represents that it shall use its existing network of VDCs and 3 rd party postproduction facilities in order to store, manufacture, and facilitate any post processing necessary to create the LIG Pellets that meet the Specifications required by Verde. As Verde’s demand for this mix increases, LIG may, in its sole discretion and subject to mutually agreed volume commitments from Verde, expand existing production facilities or onboard additional postproduction facilities to meet this demand.
+
+8. Force Majeure:
+
+(a) Neither Party shall be liable for any delay or failure in performance resulting from events beyond its reasonable control (a “force majeure”), including but not limited to acts of God, natural disasters, wildfire, flood, pandemic, labor disputes, governmental actions, war, supply chain disruptions, material shortages, or transportation interruptions.
+
+(b) In the event a force majeure occurrence materially and adversely impacts raw material availability, logistics, production capacity, or pricing structures, the Parties agree to promptly engage in good faith negotiations to equitably adjust pricing, delivery schedules, or other affected commercial terms to reflect the changed circumstances. If such conditions persist beyond a commercially reasonable period, the Parties shall work collaboratively to determine an appropriate path forward that preserves the economic intent of this Agreement.
+
+9. Right of First Refusal
+
+LIG will give Verde (by written notice, which may be undertaken via email) the first opportunity to purchase LIG’s available biocarbon pellet production capacity, upon terms consistent with those set forth in this Agreement. If Verde declines, or fails to accept in writing, within ten (10) business days of receipt of written notice, LIG may offer that capacity to other clients. Future commitments by the Parties related to the production and sale of LIG Pellets will be forecasted by the Parties one (1) year in advance utilizing a July to June fiscal forecast, and as may be agreed between the Parties in writing. The Parties agree that at a minimum, each future quarterly production schedule should be forecast and agreed to in advance by the Parties in writing. Per Section 2(c) above, the Parties have confirmed available production and supply through March 2027, with the option of utilizing potential additional production in the months of April, May and June 2027. While not finalized or otherwise agreed to under this Agreement, as of the date hereof, the production capacity for the year beginning July 2027 and ending June 2028 is currently forecasted as [*] tons of LIG Pellets per month, or [*] tons for the twelve-month period. Once the CLOR plant reaches its currently projected production capacity of [*] tons per annum, LIG intends to explore increasing the production capacity at its CLOR facility, or otherwise expand its LIG Pellet production capacity at its LOLA facility or another facility.
+
+10. Intellectual Property; Confidentiality
+
+(a) Both Parties acknowledge that they entered into a mutual non-disclosure agreement with one another dated August 12, 2026 (the “ NDA ”). The Parties further acknowledge that obligations contained in the NDA are in effect as of the date hereof, and that any Confidential Information (as such term is defined in the NDA) disclosed to one Party by another Party in connection with this Agreement shall be treated as Confidential Information disclosed pursuant to the NDA.
+
+(b) Further, each of the Parties agrees that the intellectual property (“ IP ”), including proprietary know-how and trade secrets, of each Party will remain the property of such Party and will be treated by the other Party as such and in compliance with the terms of the NDA. Each Party is responsible for identifying any Confidential Information or IP disclosed to it to ensure that each of their Representatives (as such term is defined in the NDA) is aware of what information is considered confidential and can act accordingly in compliance with the terms of the NDA. The phrase “act accordingly” means treating Confidential Information and IP with no less of a degree of care than a Party would treat its own Confidential Information, and in no event treating the Confidential Information of the Party with less than due care; setting up internal IP applications with the correct attribution of IP ownership for any IP owned or shared by the other Party; and protecting each Party’s individual and collective IP, if any, to preserve its value and viability.
+
+11. Governing Law
+
+This Agreement and the Subsequent Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, USA, without regard to the conflicts of laws principles thereof.
+
+12. Entire Agreement; Amendments; Due Execution
+
+This Agreement represents the entire, integrated agreement of the Parties with respect to the subject matter hereof. Any amendment or modification to this Agreement shall only be binding if agreed to in a writing executed by both Parties. This Agreement has been duly authorized by the applicable governing bodies of the Parties and represents the binding obligation of each of the Parties, respectively.
+
+[Signature Page Follows]
+
+IN WITNESS WHEREOF , the Parties hereto have executed this Agreement as of the date first above written.
+
+Verde Renewables Inc. By: | /s/ Eric J. Bava Name: | Eric J. Bava Title: | Chief Operating Officer For Lignetics, Inc. By: | /s/ Jonah Levine Name: | Jonah Levine Title: | Director of Carbon
+
+[Signature Page to Verde-Lignetics Initial Supply Agreement]
+
+SCHEDULE A
+
+SPECIFICATIONS

@@ -1,0 +1,97 @@
+AMENDMENT NO. 1 AND JOINDER
+
+TO
+
+REIMBURSEMENT AGREEMENT
+
+This Amendment No. 1 and Joinder to Reimbursement Agreement (this “Amendment”) is entered into as of November 25, 2026 (the “Amendment Date”), by and among BERNARD HSIAO (“Bernard”) and MICHAEL HSIAO (“Michael” and, together with Bernard, the “Hsiao Parties”); GLEN STEWARD (“Glen”); SHAUN QUIN (“Shaun”); STEWARDS, INC., a Nevada corporation (the “Issuer”); STEWARDS INTERNATIONAL FUNDS PCC, on behalf of the Stewards Private Credit Fund, a Mauritius protected cell company (“Stewards International”); and STEWARDS (INTERNATIONAL) LIMITED, a Mauritius company (“SIL”).
+
+RECITALS
+
+A. The Hsiao Parties, Glen, Shaun, the Issuer and Stewards International are parties to the Reimbursement Agreement dated as of September 23, 2026 (the “Agreement”), which allocates among them the Obligations under the Guaranty of Recourse Obligations dated as of September 23, 2026, made by Bernard, Michael, Glen, Shaun and the Issuer in favor of LoanCore Capital Credit REIT LLC (the “Lender”). Under the Agreement, Glen, Shaun and the Issuer are the “Stewards Guarantors,” and Stewards International and the Issuer are the “Stewards Parties.”
+
+B. SIL is the CIS manager of Stewards International. Under the First Amendment to the Membership Interests Purchase and Sale Agreement dated as of November 13, 2026, SIL replaced Stewards International as guarantor of the obligations described in that amendment.
+
+C. The parties desire that SIL replace Stewards International as a Stewards Party under the Agreement, and that Stewards International be released from the Agreement, on the terms of this Amendment.
+
+NOW, THEREFORE, in consideration of the mutual covenants in this Amendment and the Agreement, and for other good and valuable consideration, the receipt and sufficiency of which are acknowledged, the parties agree as follows:
+
+1. Definitions . Capitalized terms used but not defined in this Amendment have the meanings given in the Agreement.
+
+2. Joinder and Assumption . Effective as of the Amendment Date, SIL (a) becomes a party to the Agreement and a Stewards Party in place of Stewards International; (b) assumes and agrees to pay and perform all obligations of Stewards International under the Agreement, whether arising before, on or after the Amendment Date, including its joint and several obligations as a Stewards Party; and (c) agrees to be bound by all terms of the Agreement applicable to Stewards International, including the waivers in Section 4 and the reinstatement provisions in Section 5, as if SIL had been an original party to the Agreement in place of Stewards International.
+
+3. Substitution and Release . Effective as of the Amendment Date, (a) each reference in the Agreement to “Stewards International,” or to Stewards International Funds PCC on behalf of the Stewards Private Credit Fund, means SIL; and (b) each of the Hsiao Parties, Glen, Shaun and the Issuer releases and discharges Stewards International, the Stewards Private Credit Fund and the assets of each cell of Stewards International from all obligations and liabilities under the Agreement, whether arising before, on or after the Amendment Date, all of which are assumed by SIL under Section 2.
+
+4. Other Obligations Unchanged . The obligations of the Stewards Guarantors and of the Issuer, in each capacity, under the Agreement are not changed by this Amendment. Nothing in this Amendment amends, modifies or waives the Guaranty, the Loan Agreement or any other document in favor of the Lender, or any obligation of any Guarantor to the Lender.
+
+5. Representations of SIL . SIL makes to each other party, as of the Amendment Date, each representation set forth in Section 6.1 of the Agreement, and further represents that it executes, delivers and performs this Amendment and the Agreement in its own right and not on behalf of any protected cell, fund or other Person.
+
+6. Consent and Confirmation of the Hsiao Parties . Each Hsiao Party (a) consents, for purposes of Sections 6.2 and 6.6 of the Agreement, to the assignment to and assumption by SIL of the rights and obligations of Stewards International and to this Amendment; and (b) confirms that, as of the Amendment Date, no Claim has been made under the Agreement against Stewards International.
+
+7. Lender . The Lender is not a party to, or a third-party beneficiary of, the Agreement (Section 6.3 of the Agreement), and no consent of the Lender is required for this Amendment.
+
+8. Notices . Schedule 6.5 of the Agreement is amended to replace Stewards International with SIL, with notices to SIL delivered to: Stewards (International) Limited, c/o Stewards, Inc., 4300
+
+N. University Drive, Suite D105, Lauderhill, Florida 33351, Attention: Nathaniel Tsang Mang Kin. Each reference in Section 6.10 of the Agreement to “Schedule 7.5” means Schedule 6.5.
+
+9. Ratification . Except as amended by this Amendment, the Agreement remains in full force and effect and is ratified and confirmed. From and after the Amendment Date, each reference in the Agreement to “this Agreement” means the Agreement as amended by this Amendment.
+
+10. Miscellaneous . Sections 6.10 (governing law and jurisdiction), 6.11 (waiver of jury trial) and 6.13 (counterparts and electronic signatures) of the Agreement apply to this Amendment as if set forth in full. This Amendment is the entire agreement of the parties on its subject matter and may be amended only by a writing signed by each party.
+
+(Signature page follows)
+
+2
+
+IN WITNESS WHEREOF, the parties have executed this Amendment as of the Amendment Date.
+
+HSIAO PARTIES:
+
+/s/ Bernard Hsiao
+
+Bernard Hsiao
+
+/s/ Michael Hsiao
+
+Michael Hsiao
+
+STEWARDS GUARANTORS:
+
+/s/ Glen Steward
+
+Glen Steward
+
+/s/ Shaun Quin
+
+Shaun Quin
+
+ISSUER:
+
+STEWARDS, INC.
+
+By: /s/ Katuischia Murless
+
+Name: Katuischia Murless
+
+Title: Chief Financial Officer
+
+STEWARDS INTERNATIONAL:
+
+STEWARDS INTERNATIONAL FUNDS PCC, on behalf of the Stewards Private Credit Fund
+
+By: /s/ Nathaniel Tsang Mang Kin
+
+Name: Nathaniel Tsang Mang Kin
+
+Title: Director
+
+SIL:
+
+STEWARDS (INTERNATIONAL) LIMITED
+
+By: /s/ Nathaniel Tsang Mang Kin
+
+Name: Nathaniel Tsang Mang Kin
+
+Title: Director
+
+3

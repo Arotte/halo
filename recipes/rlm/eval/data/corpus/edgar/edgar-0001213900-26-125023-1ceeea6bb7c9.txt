@@ -1,0 +1,313 @@
+Exhibit 10.3
+
+CONFIDENTIAL
+
+CONSULTING AGREEMENT
+
+(Feasibility Assessment — Offshore Renewable-Powered Data Center Assets)
+
+This Consulting Agreement (this “ Agreement ”) is entered into as of November 23, 2026 (the “ Effective Date ”), by and between Ocean Power Technologies, Inc. , a Delaware corporation (“ OPT ”), and Stratum Holdings Corp. , a Nevada corporation (“ Stratum ”). OPT and Stratum are referred to individually as a “ Party ” and collectively as the “ Parties .”
+
+RECITALS
+
+A. The Parties entered into a Letter of Intent dated October 24, 2026 (the “ LOI ”) regarding a proposed strategic collaboration to demonstrate the technical and commercial feasibility of offshore data center assets powered by renewable wave, wind, and solar energy, combining OPT’s PowerBuoy® platforms with Stratum’s GPU compute assets.
+
+B. Stratum wishes to engage OPT to assess the technical and commercial feasibility of such offshore data center assets and to propose a work plan, milestones, and success criteria for a potential demonstration program, and OPT is willing to provide such services on the terms of this Agreement.
+
+C. The Parties intend this Agreement to govern the initial feasibility phase of the strategic collaboration contemplated by the LOI, and intend to negotiate in good faith a Demonstration Program Agreement (as defined in Section 2.2) consistent with the terms of the LOI, which shall remain in effect to the extent provided in Section 11.1.
+
+NOW, THEREFORE, in consideration of the mutual covenants set forth herein, and for other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the Parties agree as follows:
+
+1. DEFINITIONS
+
+In this Agreement:
+
+“ Background IP ” means all intellectual property, technology, know-how, data, and materials owned or controlled by a Party before the Effective Date or developed independently of this Agreement, including, in the case of OPT, all of its trademarks, patents and patent applications, including without limitation those regarding the PowerBuoy® platform, Merrows™, WAM-V® and MDAS, and all related designs, software, and technical data.
+
+“ Change of Control ” means, with respect to a Party, (a) any transaction or series of related transactions by which any person or group (other than such Party’s existing affiliates) acquires beneficial ownership of more than fifty percent (50%) of the voting power of such Party; (b) any merger, consolidation, or similar transaction after which the holders of such Party’s voting securities immediately before the transaction hold less than fifty percent (50%) of the voting power of the surviving or resulting entity; or (c) any sale, lease, exclusive license, or other transfer of all or substantially all of the assets of such Party or, in the case of OPT, of its PowerBuoy® business or the patents and patent applications to be licensed under the Demonstration Program Agreement.
+
+“ Confidential Information ” has the meaning given in the NDA.
+
+“ Deliverables ” means the deliverables described in Exhibit A, including the Feasibility Report.
+
+OPT / Stratum Consulting Agreement — Page 1
+
+CONFIDENTIAL
+
+“ Feasibility Report ” means the written feasibility report described in Exhibit A.
+
+“ Field ” means renewable-powered offshore data center, AI compute, and edge-compute applications.
+
+“ NDA ” means the Mutual Non-Disclosure Agreement between the Parties in the form attached as Exhibit B, which is an integral part of this Agreement.
+
+“ OPT Strategic Transaction ” means any merger, consolidation, sale, financing, security transaction, change of control, or other strategic transaction involving OPT, or any sale, license, or other transfer of all or any part of OPT’s PowerBuoy® business, assets, or intellectual property.
+
+“ Services ” means the feasibility assessment services described in Exhibit A.
+
+“ Trading Market ” means The Nasdaq Stock Market LLC or any other national securities exchange or market on which Stratum common stock is then listed or quoted for trading.
+
+2. ENGAGEMENT AND SERVICES
+
+2.1 Engagement. Stratum engages OPT, and OPT agrees, to perform the Services and deliver the Deliverables in accordance with this Agreement and Exhibit A.
+
+2.2 Scope. The Services consist of a feasibility assessment and planning effort. The Services do not include the fabrication, refurbishment, transportation, deployment, operation, or retrieval of any platform or equipment, any at-sea testing, or the integration of any GPU or other compute hardware, all of which will be addressed, if at all, in a separate written agreement between the Parties governing a demonstration program (a “ Demonstration Program Agreement ”).
+
+2.3 Stratum Cooperation. Stratum shall timely provide OPT with the information, specifications, and access reasonably required to perform the Services, including the specifications, power, thermal, and communications requirements of the GPU and other compute hardware and the compute workloads to be evaluated. OPT shall not be responsible for any delay or deficiency in the Services to the extent caused by Stratum’s failure to do so.
+
+2.4 Personnel. OPT shall determine the personnel, methods, and means of performing the Services, and may use subcontractors with Stratum’s prior written consent (not to be unreasonably withheld).
+
+2.5 Independent Contractor. OPT is an independent contractor. Nothing in this Agreement creates a partnership, joint venture, agency, or employment relationship between the Parties, and neither Party may bind the other.
+
+2.6 Demonstration Program Agreement. Promptly following delivery of the Feasibility Report, and in any event during the Term, the Parties shall negotiate in good faith a Demonstration Program Agreement on terms consistent with Sections 3, 4, 5, and 6 of the LOI, as modified by this Agreement, including (a) a non-exclusive, non-transferable license under OPT’s Background IP, limited to the United States, for the demonstration program and, upon satisfaction of the success criteria, for commercial use in the Field, on terms (including the consideration payable to OPT) to be agreed by the Parties, together with a covenant by OPT, for the term of the Demonstration Program Agreement, not to compete, and not to license or otherwise grant rights to any third party, in the Field, which covenant shall be personal to OPT and shall continue to bind OPT notwithstanding any OPT Strategic Transaction, but shall not bind or restrict any acquirer, assignee, licensee, or other transferee of OPT’s PowerBuoy® business, assets, or intellectual property; (b) the loan, insurance, and risk-of-loss terms for the Prototype Assets and GPU Assets; (c) the allocation of intellectual property and the joint steering committee described in Section 4.3 of the LOI; (d) the Program Costs framework described in Section 4.4 of the LOI, including Stratum’s right to credit against the Retainer any share of Program Costs allocated to OPT and paid or advanced by Stratum; and (e) a change-of-control termination and withdrawal right for each Party no less favorable than Sections 3.2(c) and 3.3(d) of this Agreement. Capitalized terms used in this Section 2.6 and not defined in this Agreement have the meanings given in the LOI.
+
+OPT / Stratum Consulting Agreement — Page 2
+
+CONFIDENTIAL
+
+2.7 OPT Covenant in the Field. From the Effective Date until the earlier of (a) the effective date of the Demonstration Program Agreement and (b) the expiration or termination of this Agreement (other than a termination by Stratum under Section 3.2(b) or 3.2(c), in which case this Section 2.7 shall continue for twelve (12) months thereafter), OPT shall not, directly or indirectly, solicit, encourage, negotiate, or enter into any agreement with any third party regarding any collaboration, license, or other grant of rights in the Field with respect to the PowerBuoy® platform or the technology to be contributed under the LOI. This Section 2.7 (including during any such twelve (12)-month period) is personal to OPT and shall continue to bind OPT notwithstanding any OPT Strategic Transaction, but shall not bind or restrict any acquirer, assignee, licensee, or other transferee of OPT’s PowerBuoy® business, assets, or intellectual property, each of which may use, license, and otherwise exploit such business, assets, and intellectual property in the Field or otherwise without restriction under this Agreement. Nothing in this Section 2.7 restricts OPT from soliciting, negotiating, or entering into any OPT Strategic Transaction.
+
+3. TERM AND TERMINATION
+
+3.1 Term. This Agreement commences on the Effective Date and continues for an initial term of twelve (12) months, unless extended by mutual written agreement or earlier terminated under this Section 3 (as extended, the “ Term ”). If the Parties execute a Demonstration Program Agreement during the Term, this Agreement shall terminate on the effective date of the Demonstration Program Agreement, unless otherwise provided therein.
+
+3.2 Termination. This Agreement may be terminated:
+
+(a) | by either Party for convenience upon seven (7) days’ prior written notice to the other Party, in which case the Retainer shall continue to be earned through the effective date of termination, and Stratum shall pay all expenses approved under Section 4.7 committed or incurred through the effective date of termination, including, in the case of a termination by Stratum, reasonable wind-down costs;
+
+(b) | by either Party upon written notice if the other Party materially breaches this Agreement and fails to cure such breach within thirty (30) days after written notice describing the breach;
+
+(c) | by either Party upon written notice given within ninety (90) days after the other Party becomes insolvent or undergoes, or enters into a definitive agreement providing for, a Change of Control on terms inconsistent with this Agreement (as defined below); or
+
+(d) | by OPT upon written notice if any Deferred Amount has remained unconverted for more than thirty (30) days; or
+
+(e) | by OPT upon written notice if (i) the Registration Statement has not been declared effective within forty-five (45) days after the Effective Date, or (ii) Stratum common stock ceases to be listed or quoted on a Trading Market.
+
+For purposes of Section 3.2(c), a Change of Control is on terms inconsistent with this Agreement only if, under its terms, (i) the successor or acquirer does not assume this Agreement in writing, or (ii) the Party undergoing the Change of Control would no longer be able to perform its material obligations under this Agreement, including, in the case of OPT, to perform the Services and to grant the license described in Section 2.6(a). A sale, assignment, or other transfer of OPT’s PowerBuoy® business, assets, or intellectual property under which OPT retains rights sufficient to perform the Services and to grant such license shall not be on terms inconsistent with this Agreement.
+
+OPT / Stratum Consulting Agreement — Page 3
+
+CONFIDENTIAL
+
+3.3 Effect of Termination. Upon expiration or termination, (a) OPT shall deliver to Stratum all Deliverables (including work in progress); (b) no Retainer shall be earned for any period following the effective date of termination; (c) all Retainer amounts earned for periods before the effective date of termination shall be non-refundable and shall survive termination, and the Preferred Stock having a Stated Value equal to such amounts shall remain outstanding and convertible in accordance with Section 4, whereas the Preferred Stock having a Stated Value equal to the Retainer for any month following the effective date of termination shall be cancelled and returned to Stratum; and (d) upon any termination by a Party under Section 3.2(c), the terminating Party may withdraw all of its contributions, and the other Party shall, within thirty (30) days and at the other Party’s expense, return to the terminating Party all equipment, hardware, materials, data, and Confidential Information furnished by or on behalf of the terminating Party, and any license or other right granted by the terminating Party under this Agreement shall terminate.
+
+4. COMPENSATION
+
+4.1 Retainer. In consideration of the Services, Stratum shall pay OPT a monthly retainer of up to Two Hundred Fifty Thousand Dollars ($250,000) for each month of the Term, in the amount invoiced by OPT for such month (the “Retainer”). On the Effective Date, Stratum shall issue to OPT, in full payment of the Retainer for the initial twelve (12) months of the Term, shares of a series of preferred stock of Stratum designated by Stratum (the “Preferred Stock”) having an aggregate stated value of Three Million Dollars ($3,000,000) (the “Stated Value”), convertible at OPT’s option into shares of Stratum common stock (the “Retainer Shares”) in accordance with this Section 4. The Retainer for each month shall be earned upon OPT’s delivery to Stratum of an invoice for such month, which OPT may deliver on or after the first day of such month. Any Stated Value not earned through OPT’s monthly invoices as of the expiration or termination of this Agreement shall be cancelled and returned to Stratum.
+
+4.2 Performance Condition. Following delivery of each monthly invoice, OPT may convert Preferred Stock having a Stated Value equal to the Retainer for such month. Stratum may, upon written notice describing the deficiency, suspend OPT’s right to convert the Stated Value for any month in which OPT is in material breach of this Agreement or has failed to timely deliver any Deliverable (other than to the extent caused by Stratum’s failure to perform under Section 2.3 or 4.7), until such breach or failure is cured, whereupon such right shall be restored immediately. No such suspension shall affect Stratum’s obligations under Section 4.7.
+
+4.3 Number of Retainer Shares. The number of Retainer Shares issuable upon each conversion shall be determined by dividing the Stated Value being converted by the volume-weighted average price of Stratum common stock on the Trading Market over the ten (10) trading days immediately preceding the date of OPT’s conversion notice, subject to customary adjustments for stock splits, reverse splits, stock dividends, or similar events. Stratum shall deliver the Retainer Shares to OPT in book-entry form within two (2) trading days after OPT’s conversion notice. If Stratum common stock is not listed or quoted on a Trading Market on the date of any conversion notice, the number of Retainer Shares issuable upon such conversion shall be determined using the volume-weighted average price of Stratum common stock over the ten (10) trading days immediately preceding the last day on which it was so listed or quoted, and the Floor Price shall not apply to such conversion. OPT may not convert any Stated Value at a time when the volume-weighted average price determined under this Section 4.3 is less than One Dollar ($1.00) per share, as adjusted for stock splits, reverse splits, stock dividends, or similar events (the “Floor Price”); any earned Stated Value that cannot be converted for that reason shall be deferred and may be converted at any time thereafter when such price equals or exceeds the Floor Price.
+
+OPT / Stratum Consulting Agreement — Page 4
+
+CONFIDENTIAL
+
+4.4 Share Cap. In no event shall the aggregate number of Retainer Shares issued upon conversion of the Preferred Stock, together with any shares of Stratum common stock issued under Section 4.7, exceed nineteen and nine-tenths percent (19.9%) of the shares of Stratum common stock outstanding on the Effective Date, or any other limit that would require stockholder approval under the rules of the applicable Trading Market unless such approval has been obtained (the “ Share Cap ”). Any Stated Value earned by OPT that cannot be converted as a result of the Share Cap or the Floor Price shall be deferred (the “ Deferred Amount ”). Stratum shall, within ten (10) business days after the Share Cap is reached or is reasonably expected to be reached within the following sixty (60) days, file a proxy statement with the Securities and Exchange Commission and call a special meeting of its stockholders to approve the issuance of Retainer Shares in excess of the Share Cap, which meeting shall be held as soon as practicable and in any event within sixty (60) days after such filing. Stratum’s board of directors shall recommend that its stockholders approve such issuance, and Stratum shall use its best efforts to obtain such approval. Stratum shall issue the Retainer Shares in respect of the Deferred Amount promptly following such approval or, in the case of a deferral resulting from the Floor Price, upon OPT’s conversion notice once the volume-weighted average price equals or exceeds the Floor Price. Any Deferred Amount remaining unconverted upon expiration or termination of this Agreement shall remain convertible following such expiration or termination, and the Preferred Stock having a Stated Value equal to such Deferred Amount shall remain outstanding, without expiration. The proxy statement for each such meeting shall include a proposal to adjourn the meeting, and Stratum shall adjourn the meeting one or more times, to the extent permitted by applicable law, to solicit additional proxies if there are insufficient votes to obtain such approval. If such approval is not obtained at any meeting held under this Section 4.4 (including any adjournment thereof), Stratum shall call and hold a further meeting of its stockholders for such purpose at least once every two (2) months thereafter until such approval is obtained or no Deferred Amount remains, and Stratum’s obligations under this Section 4.4 shall survive expiration or termination of this Agreement.
+
+4.5 Registration. The Retainer Shares shall be registered for resale on a registration statement on Form S-1 (the “ Registration Statement ”), which Stratum shall file with the Securities and Exchange Commission within seven (7) days after the Effective Date and shall use commercially reasonable efforts to cause to be declared effective within forty-five (45) days after the Effective Date, such that upon effectiveness the Retainer Shares will be free of restrictive legends to the extent permitted by applicable securities laws. Stratum shall use commercially reasonable efforts to keep the Registration Statement effective until the earlier of the date on which OPT has sold all Retainer Shares and the date on which all Retainer Shares may be sold without restriction under Rule 144 under the Securities Act of 1933. OPT may convert the Preferred Stock in accordance with this Section 4 whether or not the Registration Statement is effective. OPT’s right to terminate this Agreement under Section 3.2(e)(i) shall be OPT’s sole remedy for any failure of the Registration Statement to be declared effective within such forty-five (45) day period.
+
+4.6 Sale Limitation. On any trading day, OPT and its affiliates shall not, directly or indirectly, sell or otherwise dispose of Retainer Shares in an aggregate amount exceeding ten percent (10%) of the total daily trading volume of Stratum common stock on the Trading Market on such trading day, as reported by Bloomberg L.P. (or another reputable source agreed by the Parties). This restriction shall not apply to privately negotiated transfers in which the transferee agrees in writing to be bound by it.
+
+OPT / Stratum Consulting Agreement — Page 5
+
+CONFIDENTIAL
+
+4.7 Expenses. Stratum shall pay to OPT in advance, before OPT incurs them, all reasonable third-party and out-of-pocket expenses to be incurred by OPT in performing the Services in accordance with a budget approved in writing by Stratum, including travel and third-party consultants, test data, or studies; provided that any individual expense in excess of $10,000, and any expense that would cause the approved budget to be exceeded, shall require Stratum’s prior written approval. Stratum shall pay each such expense within ten (10) business days after OPT’s written request, together with reasonable supporting documentation, at Stratum’s election in cash or in shares of Stratum common stock that are registered and freely tradable upon issuance, valued at the volume-weighted average price determined in the manner set forth in Section 4.3 as of the date of payment. If the net proceeds realized by OPT from the sale of any such shares within thirty (30) days after their issuance are less than the amount of the expense paid with them, Stratum shall pay the shortfall to OPT in cash within five (5) business days. Stratum’s approval of any budget or expense shall be deemed given if Stratum does not respond within five (5) business days after OPT’s written request. OPT shall not be required to advance or incur any third-party or out-of-pocket expense, or to use any portion of the Retainer for that purpose, unless and until Stratum has paid such expense to OPT in accordance with this Section 4.7. OPT shall account to Stratum for all amounts so paid and shall apply any unused portion to future expenses or refund it to Stratum upon expiration or termination of this Agreement. OPT shall not be responsible for any delay in the Services or the Deliverables, and Stratum may not suspend any conversion under Section 4.2, to the extent resulting from Stratum’s failure to pay or approve any such expense. Except as provided in this Section 4.7, each Party shall bear its own legal, accounting, and other transaction expenses.
+
+4.8 Payment Terms. The Retainer is in addition to, and not in lieu of, any other consideration payable to OPT under any other agreement between the Parties, except to the extent otherwise provided in such agreement. The Retainer for each month shall be fully earned upon delivery of OPT’s invoice for such month and shall be non-refundable (except as provided in Section 3.3(c)) and shall not be subject to set-off, deduction, or counterclaim, other than any credit provided for in the Demonstration Program Agreement.
+
+4.9 Preferred Stock and Retainer Shares. Stratum represents, warrants, and covenants that the Preferred Stock and the Retainer Shares, when issued, will be duly authorized, validly issued, fully paid, and non-assessable, free of all liens and encumbrances, and issued in compliance with applicable securities laws and the rules of the Trading Market, and that Stratum will timely make any notification to the Trading Market required for the listing of the Retainer Shares. Stratum has taken, or will take before the Effective Date, all corporate action necessary to designate and issue the Preferred Stock, and shall at all times reserve a sufficient number of authorized shares of common stock for issuance upon conversion of the Preferred Stock. The Preferred Stock shall not be redeemable, and the Stated Value shall be settled solely by the issuance of Retainer Shares. OPT represents that it is an “accredited investor” as defined in Rule 501(a) under the Securities Act of 1933 and acknowledges that the Preferred Stock and any Retainer Shares issued before the Registration Statement is effective will be restricted securities.
+
+OPT / Stratum Consulting Agreement — Page 6
+
+CONFIDENTIAL
+
+5. DELIVERABLES AND INTELLECTUAL PROPERTY
+
+5.1 Feasibility Report. Stratum shall own the Feasibility Report and the other Deliverables as delivered by OPT, subject to Section 5.2.
+
+5.2 Background IP; Program IP. Notwithstanding Section 5.1, OPT retains all right, title, and interest in and to its Background IP and its Confidential Information, including any of them incorporated in or disclosed by the Deliverables, and all improvements, modifications, and derivatives of OPT’s Background IP and the PowerBuoy® platform, including power generation, energy storage, power management, mooring, and platform-level thermal management and communications systems, whether developed by OPT alone or jointly with Stratum. Stratum retains all right, title, and interest in and to its Background IP, and shall own all intellectual property developed in the course of this Agreement (whether solely or jointly) relating to GPU and other compute hardware, AI and other compute workloads, and data center architecture. All data and results generated by the Services shall be jointly owned, and each Party may use them for any purpose, provided that no such use shall grant or imply any license under the other Party’s intellectual property except as expressly granted in writing.
+
+5.3 Use of Deliverables. Stratum may use the Deliverables for any internal business purpose, including evaluating, planning, and financing a demonstration program and disclosing them to its Representatives (as defined in the NDA). OPT’s Confidential Information contained in the Deliverables shall remain subject to the NDA, and Stratum shall not publish or otherwise disclose to any third party (other than its Representatives) any portion of the Deliverables containing OPT’s Confidential Information without OPT’s prior written consent, except as required by law or the rules of the Trading Market or as permitted by Section 11.4.
+
+5.4 License. OPT hereby grants Stratum a non-exclusive, non-transferable, non-sublicensable, royalty-free license under OPT’s Background IP, within the United States, solely to the extent necessary to receive and use the Services and the Deliverables during the Term. The demonstration and Field licenses under OPT’s patents and patent applications shall be granted under the Demonstration Program Agreement on the terms described in Section 2.6.
+
+6. CONFIDENTIALITY
+
+The NDA is an integral part of this Agreement and shall be executed by the Parties concurrently with, and effective as of the same date as, this Agreement. Each Party shall hold the other Party’s Confidential Information in confidence and use it solely to perform or receive the Services and to evaluate a potential demonstration program, in accordance with the NDA. The NDA applies to all Confidential Information disclosed in connection with the LOI or this Agreement, whether before or after the Effective Date.
+
+7. REPRESENTATIONS, WARRANTIES, AND DISCLAIMER
+
+7.1 Mutual. Each Party represents and warrants that it is duly organized and in good standing, has full corporate power and authority to enter into and perform this Agreement, and that this Agreement has been duly authorized by all necessary corporate action, including the approval of its board of directors.
+
+7.2 Services. OPT shall perform the Services in a professional manner consistent with generally accepted industry standards.
+
+OPT / Stratum Consulting Agreement — Page 7
+
+CONFIDENTIAL
+
+7.3 Disclaimer. The Services are an assessment of feasibility only. OPT does not represent or warrant that offshore data center assets are technically or commercially feasible, that any particular result will be achieved, or that the Deliverables will be sufficient for any regulatory, permitting, financing, or disclosure purpose. Any discussion of permitting or regulatory matters in the Deliverables is technical in nature and does not constitute legal advice. EXCEPT AS EXPRESSLY SET FORTH IN THIS AGREEMENT, OPT MAKES NO WARRANTIES, EXPRESS OR IMPLIED, INCLUDING ANY WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT.
+
+8. INDEMNIFICATION
+
+Each Party (the “ Indemnifying Party ”) shall indemnify, defend, and hold harmless the other Party and its affiliates, directors, officers, and employees from and against all losses, damages, and expenses (including reasonable attorneys’ fees) arising out of third-party claims to the extent arising from (a) the Indemnifying Party’s negligence or willful misconduct or its breach of this Agreement, or (b) any allegation that materials furnished by the Indemnifying Party under this Agreement (other than any patents licensed under the Demonstration Program Agreement) infringe or misappropriate the intellectual property rights of a third party. The indemnified Party shall give prompt written notice of any such claim, allow the Indemnifying Party to control its defense and settlement (provided no settlement imposes any obligation on the indemnified Party without its consent), and reasonably cooperate at the Indemnifying Party’s expense.
+
+9. LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL EITHER PARTY BE LIABLE FOR ANY CONSEQUENTIAL, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR LOST PROFITS, ARISING OUT OF OR RELATING TO THIS AGREEMENT, EXCEPT FOR AMOUNTS PAYABLE TO THIRD PARTIES UNDER SECTION 8. EXCEPT FOR A PARTY’S GROSS NEGLIGENCE, WILLFUL MISCONDUCT, OR BREACH OF SECTION 6 OR THE NDA, A PARTY’S INDEMNIFICATION OBLIGATIONS UNDER SECTION 8, AND STRATUM’S OBLIGATION TO ISSUE THE PREFERRED STOCK, DELIVER THE RETAINER SHARES, AND PAY THE RETAINER, EXPENSES, AND OTHER AMOUNTS DUE UNDER THIS AGREEMENT, EACH PARTY’S AGGREGATE LIABILITY ARISING OUT OF OR RELATING TO THIS AGREEMENT SHALL NOT EXCEED THE AMOUNTS PAID OR PAYABLE TO OPT UNDER THIS AGREEMENT DURING THE TWELVE (12) MONTHS PRECEDING THE EVENT GIVING RISE TO THE CLAIM.
+
+10. COMPLIANCE AND INSURANCE
+
+10.1 Export Controls. Each Party shall comply with all applicable export control and sanctions laws, including the Export Administration Regulations and the International Traffic in Arms Regulations. OPT shall mark any technical data it furnishes that it determines to be export-controlled, and Stratum shall not export, re-export, or transfer such data, or permit access to it by any foreign person, except in compliance with such laws.
+
+10.2 Securities Laws. Each Party acknowledges that it may receive material non-public information concerning the other Party and that U.S. securities laws restrict trading in a company’s securities, and communicating such information to others, while in possession of such information.
+
+OPT / Stratum Consulting Agreement — Page 8
+
+CONFIDENTIAL
+
+10.3 Insurance. During the Term and for one (1) year thereafter, each Party shall maintain, with insurers rated A- VII or better by A.M. Best, at least the following insurance:
+
+(a) | commercial general liability insurance, including contractual liability, with limits of not less than $1,000,000 per occurrence and $2,000,000 in the aggregate;
+
+(b) | in the case of OPT, professional liability (errors and omissions) insurance with limits of not less than $2,000,000 per claim and in the aggregate;
+
+(c) | workers’ compensation insurance as required by applicable law, and employer’s liability insurance with limits of not less than $1,000,000 per accident; and
+
+(d) | if applicable to its activities under this Agreement, automobile liability insurance with a combined single limit of not less than $1,000,000 per accident.
+
+Each Party shall name the other Party as an additional insured under its commercial general liability policy, shall furnish certificates of insurance upon request, and shall give the other Party at least thirty (30) days’ prior written notice of any cancellation or material reduction of the required coverage. Marine liability, pollution, and property coverage for any at-sea activities shall be addressed in any Demonstration Program Agreement.
+
+11. GENERAL
+
+11.1 LOI. This Agreement supersedes the LOI solely with respect to the Services. Sections 3, 4, 5, and 6 of the LOI shall remain in effect as the agreed basis for the Demonstration Program Agreement and, together with Section 2.7, shall continue until the earlier of the effective date of the Demonstration Program Agreement and the expiration or termination of this Agreement, subject, in the case of Section 2.7, to the twelve (12)-month period provided therein, and the Parties agree that the LOI shall not terminate under Section 8 thereof during such period. Section 7 of the LOI is superseded by the NDA, and Confidential Information disclosed under the LOI is governed by the NDA. In the event of any conflict between the LOI and this Agreement with respect to the Services, this Agreement shall control. Notwithstanding the foregoing, the provisions of Section 4.1 of the LOI regarding the conversion of the license to an exclusive license, OPT’s representation as to conflicting grants, and the binding effect of the license on any successor, assignee, or acquirer, and the exclusion of licenses and other grants of rights in the Field from OPT Strategic Transactions under Section 6 of the LOI, are superseded by Sections 2.6 and 2.7 of this Agreement.
+
+11.2 Governing Law; Jurisdiction. This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, without regard to conflicts-of-law principles. Each Party irrevocably submits to the exclusive jurisdiction of the state and federal courts located in the State of Delaware for any dispute arising out of or relating to this Agreement. EACH PARTY IRREVOCABLY WAIVES ANY RIGHT TO TRIAL BY JURY IN ANY SUCH DISPUTE.
+
+11.3 Assignment. Neither Party may assign or transfer this Agreement without the other Party’s prior written consent, except that either Party may assign this Agreement, without consent, to an affiliate or to a successor or acquirer of all or substantially all of its business to which this Agreement relates, provided that the assignee assumes this Agreement in writing and that any such assignment shall not limit the other Party’s rights under Sections 3.2(c) and 3.3(d). This Agreement shall be binding on the Parties’ permitted successors and assigns. Any assignment in violation of this Section 11.3 is void.
+
+OPT / Stratum Consulting Agreement — Page 9
+
+CONFIDENTIAL
+
+11.4 Public Announcements. Neither Party shall issue any press release or other public announcement concerning this Agreement without first giving the other Party a reasonable opportunity to review and comment on it and considering any comments in good faith, except for any filing or disclosure required by applicable securities laws or the rules of the Trading Market or of the exchange on which OPT’s securities are listed. In no event shall a Party disclose the other Party’s Confidential Information in any such announcement, filing, or disclosure without the other Party’s prior written consent, except as required by law.
+
+11.5 Notices. Notices shall be in writing and delivered by hand, nationally recognized overnight courier, or email (with confirmation of transmission) to the addresses below, or to such other address as a Party designates by notice:
+
+If to OPT: Ocean Power Technologies, Inc., 28 Engelhard Drive, Suite B, Monroe Township, NJ 08831, Attention: Tracy Pagliara, Acting President and Chief Executive Officer ( ), with a copy (which shall not constitute notice) to Alfonso Vilaboa, Acting General Counsel and Secretary ( ).
+
+If to Stratum: Stratum Holdings Corp., 1420 Celebration Blvd., Suite 200, Celebration, FL 34747, Attention: Nicholas H. Adler, Chief Executive Officer ( ), with a copy (which shall not constitute notice) to Bevilacqua PLLC, 800 Connecticut Avenue, NW, Suite 300, Washington, DC 20006, Attention: Mary M. Sheridan ( ).
+
+11.6 Entire Agreement; Amendment. This Agreement (including its Exhibits), the NDA, and, to the extent provided in Section 11.1, the LOI constitute the entire agreement of the Parties with respect to their subject matter and supersede all other prior and contemporaneous agreements and understandings. This Agreement may be amended or waived only in a writing signed by both Parties.
+
+11.7 Taxes. Each Party shall be responsible for its own income and franchise taxes. Stratum shall pay all stamp, transfer, and similar taxes and fees arising from the issuance of the Preferred Stock and the Retainer Shares. OPT shall provide Stratum with a properly completed IRS Form W-9.
+
+11.8 Force Majeure. Neither Party shall be liable for any delay or failure to perform its obligations under this Agreement (other than payment, issuance, and conversion obligations) to the extent caused by events beyond its reasonable control, including acts of God, severe weather, fire, flood, epidemic, war, terrorism, governmental action, or labor disputes, provided that the affected Party gives the other Party prompt written notice and uses commercially reasonable efforts to resume performance. No Retainer shall be earned for any period during which OPT’s performance of the Services is suspended by such an event. If such an event continues for more than sixty (60) days, either Party may terminate this Agreement upon written notice to the other Party.
+
+11.9 Survival. Sections 2.7 (for the period stated therein), 3.3, 4 (as to Retainer earned before termination and Preferred Stock remaining outstanding), 4.6 (until OPT has sold all Retainer Shares), 5, 6, 7.3, 8, 9, 10.1, 10.3 (for the period stated therein), and 11 survive expiration or termination of this Agreement.
+
+11.10 Miscellaneous. If any provision of this Agreement is held unenforceable, the remaining provisions shall remain in full force. There are no third-party beneficiaries of this Agreement. This Agreement may be executed in counterparts, including by electronic signature, each of which shall be deemed an original.
+
+[Signature page follows]
+
+OPT / Stratum Consulting Agreement — Page 10
+
+CONFIDENTIAL
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective Date.
+
+OCEAN POWER TECHNOLOGIES, INC. By: | /s/ Tracy Pagliara Name: | Tracy Pagliara Title: | Acting President and Chief Executive Officer STRATUM HOLDINGS CORP. By: | /s/ Nicholas Adler Name: | Nicholas H. Adler Title: | Chief Executive Officer
+
+OPT / Stratum Consulting Agreement — Page 11
+
+CONFIDENTIAL
+
+EXHIBIT A
+
+SCOPE OF SERVICES AND DELIVERABLES
+
+1. Services
+
+OPT shall perform an assessment of the technical and commercial feasibility of hosting Stratum’s edge AI inference and related compute workloads on PowerBuoy®-based platforms powered primarily by onboard renewable generation, without a power umbilical to shore, covering the following workstreams:
+
+(a) | Requirements definition. With Stratum, define the compute configuration, workloads, power demand, duty cycle, thermal, data, and uptime requirements to be evaluated.
+
+(b) | Power and energy availability. Assess wave, wind, and solar generation and energy storage options against the defined power demand at candidate sites.
+
+(c) | Thermal management. Assess platform-level thermal management concepts, including use of the marine environment for cooling.
+
+(d) | Communications. Assess data backhaul and communications options and their power and bandwidth implications.
+
+(e) | Platform, mooring, and sites. Assess platform configuration, payload integration, mooring, and candidate deployment sites.
+
+(f) | Permitting and regulatory overview. Identify the principal permits, approvals, and regulatory considerations for a demonstration deployment (technical overview only; not legal advice).
+
+(g) | Preliminary budget and schedule. Prepare a preliminary estimate of the costs and a schedule for a potential demonstration program.
+
+(h) | Demonstration program plan. Propose a work plan, milestones, and success criteria for a potential demonstration program, to be finalized by mutual written agreement of the Parties.
+
+2. Deliverables
+
+(a) | Kickoff plan and information request — within fifteen (15) days after the Effective Date.
+
+(b) | Monthly written status updates and a monthly call with Stratum.
+
+(c) | Feasibility Report addressing the workstreams in Section 1(a)–(g) — within five (5) months after the Effective Date, subject to Stratum’s timely performance under Section 2.3 of the Agreement.
+
+(d) | Proposed demonstration program plan (Section 1(h)) — delivered with the Feasibility Report.
+
+3. Assumptions and Exclusions
+
+(a) | No fabrication, refurbishment, deployment, at-sea testing, or GPU integration is included.
+
+(b) | Stratum will provide the information described in Section 2.3 of the Agreement within ten (10) business days after OPT’s request.
+
+(c) | Third-party expenses will be paid in advance by Stratum under Section 4.7 of the Agreement.
+
+(d) | OPT’s Background IP and Confidential Information included in any Deliverable remain subject to Section 5 of the Agreement.
+
+OPT / Stratum Consulting Agreement — Page 12
+
+CONFIDENTIAL
+
+EXHIBIT B
+
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement (this “ NDA ”) is entered into as of the effective date of the Consulting Agreement (as defined below) (the “ NDA Effective Date ”), by and between Ocean Power Technologies, Inc. , a Delaware corporation (“ OPT ”), and Stratum Holdings Corp. , a Nevada corporation (“ Stratum ”), each a “ Party ” and together the “ Parties ,” in connection with the Consulting Agreement between the Parties dated as of the date hereof (the “ Consulting Agreement ”) and their prior discussions regarding offshore renewable-powered data center assets (together, the “ Purpose ”).
+
+1. Confidential Information. “ Confidential Information ” means all non-public business, technical, financial, and other information, in any form, disclosed by or on behalf of a Party (the “ Disclosing Party ”) to the other Party (the “ Receiving Party ”) in connection with the Purpose, whether before or after the NDA Effective Date, including technical data, designs, specifications, software, know-how, business plans, customer and supplier information, and the terms of the Consulting Agreement, and all notes, analyses, and other materials prepared by the Receiving Party that contain or reflect such information. Confidential Information of OPT includes OPT’s Background IP (as defined in the Consulting Agreement) and OPT’s information contained in the Deliverables (as defined in the Consulting Agreement).
+
+2. Exclusions. Confidential Information does not include information that the Receiving Party can demonstrate (a) is or becomes publicly available through no breach of this NDA by the Receiving Party or its Representatives; (b) was lawfully known to the Receiving Party without restriction before disclosure by the Disclosing Party; (c) is lawfully received from a third party without restriction and without breach of any obligation owed to the Disclosing Party; or (d) is independently developed by the Receiving Party without use of or reference to the Disclosing Party’s Confidential Information.
+
+3. Obligations. The Receiving Party shall (a) use the Disclosing Party’s Confidential Information solely for the Purpose; (b) hold it in confidence using at least the degree of care it uses to protect its own confidential information of like importance, and no less than reasonable care; and (c) not disclose it to any person other than its and its affiliates’ directors, officers, employees, agents, and professional advisors who need to know it for the Purpose and are bound by confidentiality obligations no less protective than those in this NDA (“ Representatives ”). The Receiving Party is responsible for any breach of this NDA by its Representatives.
+
+4. Compelled Disclosure. If the Receiving Party or any of its Representatives is required by law, regulation, stock exchange rule, or legal process to disclose any Confidential Information, the Receiving Party shall, to the extent legally permitted, give the Disclosing Party prompt written notice so that the Disclosing Party may seek a protective order or other remedy, shall reasonably cooperate with such efforts at the Disclosing Party’s expense, and shall disclose only the portion of the Confidential Information that it is legally required to disclose.
+
+5. Securities Laws. Each Party acknowledges that it and its Representatives are aware that the other Party is a publicly traded company, that Confidential Information may include material non-public information, and that U.S. securities laws prohibit any person in possession of material non-public information about an issuer from purchasing or selling that issuer’s securities, or from communicating such information to any other person under circumstances in which it is reasonably foreseeable that such person is likely to purchase or sell such securities. Each Party shall comply, and shall direct its Representatives to comply, with such laws.
+
+OPT / Stratum Consulting Agreement — Page 13
+
+CONFIDENTIAL
+
+6. Export Controls. Each Party shall comply with all applicable export control and sanctions laws, including the Export Administration Regulations and the International Traffic in Arms Regulations, with respect to any Confidential Information it receives. The Disclosing Party shall identify any technical data that it determines to be export-controlled, and the Receiving Party shall not export, re-export, or transfer such data, or permit access to it by any foreign person, except in compliance with such laws.
+
+7. Ownership; No License; No Warranty. All Confidential Information remains the property of the Disclosing Party. Nothing in this NDA grants the Receiving Party any license or other right under any patent, trademark, copyright, trade secret, or other intellectual property of the Disclosing Party. All Confidential Information is provided “as is,” without any representation or warranty as to its accuracy or completeness.
+
+8. Return or Destruction. Upon the Disclosing Party’s written request, or upon expiration or termination of the Consulting Agreement, the Receiving Party shall promptly return or destroy all Confidential Information of the Disclosing Party in its possession and certify such return or destruction in writing, except that the Receiving Party may retain copies required by law or regulation or stored in automatic electronic backup systems, which shall remain subject to this NDA, and except that Stratum may retain the Deliverables, which shall remain subject to this NDA.
+
+9. Term. This NDA shall remain in effect until the later of two (2) years after the NDA Effective Date and the expiration or termination of the Consulting Agreement. The Receiving Party’s obligations with respect to Confidential Information shall survive for three (3) years after the expiration or termination of this NDA, and, with respect to trade secrets, for so long as such information remains a trade secret under applicable law.
+
+10. Remedies. Each Party acknowledges that a breach of this NDA may cause the Disclosing Party irreparable harm for which monetary damages would be inadequate, and that the Disclosing Party shall be entitled to seek injunctive relief and specific performance, without posting bond, in addition to any other remedies available at law or in equity.
+
+11. General. This NDA shall be governed by and construed in accordance with the laws of the State of Delaware, without regard to conflicts-of-law principles, and each Party irrevocably submits to the exclusive jurisdiction of the state and federal courts located in the State of Delaware for any dispute arising out of or relating to this NDA. EACH PARTY IRREVOCABLY WAIVES ANY RIGHT TO TRIAL BY JURY IN ANY SUCH DISPUTE. This NDA constitutes the entire agreement of the Parties with respect to its subject matter, supersedes Section 7 of the Letter of Intent between the Parties dated October 24, 2026, and may be amended only in a writing signed by both Parties. Neither Party may assign this NDA without the other Party’s prior written consent, except that either Party may assign this NDA to a permitted assignee of the Consulting Agreement under Section 11.3 thereof. This NDA may be executed in counterparts, including by electronic signature.
+
+OPT / Stratum Consulting Agreement — Page 14
+
+CONFIDENTIAL
+
+IN WITNESS WHEREOF, the Parties have executed this NDA as of the NDA Effective Date.
+
+OCEAN POWER TECHNOLOGIES, INC. By: | /s/ Tracy Pagliara Name: | Tracy Pagliara Title: | Acting President and Chief Executive Officer STRATUM HOLDINGS CORP. By: | /s/ Nicholas Adler Name: | Nicholas H. Adler Title: | Chief Executive Officer
+
+OPT / Stratum Consulting Agreement — Page 15

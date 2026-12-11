@@ -1,0 +1,222 @@
+{
+  "oolong_trec_coarse": {
+    "credit": "Bertsch et al., OOLONG",
+    "source": "https://huggingface.co/datasets/oolongbench/oolong-synth",
+    "license": "MIT (dataset card)",
+    "split": "validation, trec_coarse",
+    "selection": "Ten questions at each of 1,024, 2,048, 4,096, 8,192 and 16,384 upstream tokens.",
+    "scoring": "Official OOLONG answer-type-aware scorer; numeric answers use numeric closeness, other answers use the upstream comparison.",
+    "reference": "https://github.com/abertsch72/oolong",
+    "count": 50,
+    "files": {
+      "inputs": {
+        "path": "data/oolong_trec_coarse/inputs.jsonl.gz",
+        "sha256_uncompressed": "1f7cff1fa93f7921750d30d3311c98897099f6d085e07a2bf951959e79e5fce9",
+        "bytes_uncompressed": 764078
+      },
+      "gold": {
+        "path": "data/oolong_trec_coarse/gold.jsonl.gz",
+        "sha256_uncompressed": "f77c9498da58c2d60183abcb4ccedcd65205edc87ae506d515e243d7247de0c0",
+        "bytes_uncompressed": 9357
+      }
+    }
+  },
+  "oolong_pairs": {
+    "credit": "Zhang, Kraska and Khattab, OOLONG-Pairs; OOLONG authors for context",
+    "source": "https://huggingface.co/datasets/mit-oasys/oolong-pairs",
+    "license": "MIT (dataset cards)",
+    "split": "official 8,192-token pair file joined to OOLONG validation",
+    "selection": "All 20 question templates and complete pairs, first TREC validation window at 8,192 tokens. The exact membership of the 496 pairs for Q1 independently verifies the context join.",
+    "scoring": "Set precision, recall and F1 on normalized user ID pairs.",
+    "reference": "https://huggingface.co/datasets/mit-oasys/oolong-pairs",
+    "count": 20,
+    "files": {
+      "inputs": {
+        "path": "data/oolong_pairs/inputs.jsonl.gz",
+        "sha256_uncompressed": "27adab92232ba602f0427cdd17d8dda17fd82e15f88aec221a43908212bbc889",
+        "bytes_uncompressed": 399846
+      },
+      "gold": {
+        "path": "data/oolong_pairs/gold.jsonl.gz",
+        "sha256_uncompressed": "71de1226841a57c401484477cd3861ff6b64bbaf07c2fab4e017fd3d433308f8",
+        "bytes_uncompressed": 67134
+      }
+    }
+  },
+  "s_niah": {
+    "credit": "Hsieh et al., NVIDIA RULER; Hugging Face Lighteval pre-generation",
+    "source": "https://huggingface.co/datasets/lighteval/RULER-8192-Qwen-3",
+    "license": "NVIDIA generator Apache-2.0. The pre-generation card declares no data license; real essays have separate rights. Retain inputs locally or rehydrate.",
+    "split": "pre-generated niah_single_1 and niah_single_2",
+    "selection": "25 single-key, single-value prompts each at 8,192 upstream Qwen-3 tokens. Single_1 uses synthetic noise. Single_2 uses the upstream essay haystack. IDs select published generator outputs deterministically.",
+    "scoring": "RULER single-needle recall for the expected value.",
+    "reference": "https://github.com/NVIDIA/RULER/tree/db43f92ff634bbce1c33d1fb15858aec4bba509a",
+    "count": 50,
+    "files": {
+      "inputs": {
+        "path": "data/s_niah/inputs.jsonl.gz",
+        "sha256_uncompressed": "72ce9a39906aa5f4657b15868af72e54794aeb68865436b6f7e39faed82730a5",
+        "bytes_uncompressed": 1629526
+      },
+      "gold": {
+        "path": "data/s_niah/gold.jsonl.gz",
+        "sha256_uncompressed": "4a8d9cf92a72e1a44ad0e0d749dc3f2e0e05bddda5828e18c28ef586653239c3",
+        "bytes_uncompressed": 5240
+      }
+    }
+  },
+  "cuad": {
+    "credit": "Hendrycks et al., The Atticus Project, CUAD v1",
+    "source": "https://github.com/TheAtticusProject/cuad",
+    "license": "CC BY 4.0",
+    "split": "official contract-level test.json in data.zip",
+    "selection": "50 of 102 contracts, ten declared clause types per contract; 500 questions. Original half-open character spans and explicit empty answers preserved.",
+    "scoring": "Match predicted and reference spans one-to-one with character-offset Jaccard >= 0.5; pool counts into span F1 and report recall by type.",
+    "reference": "https://www.atticusprojectai.org/cuad",
+    "count": 50,
+    "files": {
+      "inputs": {
+        "path": "data/cuad/inputs.jsonl.gz",
+        "sha256_uncompressed": "1d431d74b3dc1b85ddc750b3e3dc5725e2c845d767d0f7460c32d8150deda665",
+        "bytes_uncompressed": 2726260
+      },
+      "gold": {
+        "path": "data/cuad/gold.jsonl.gz",
+        "sha256_uncompressed": "188114ad821abb31a38dc0cecc47602f77fb19225870e36106ef6ffe8765509e",
+        "bytes_uncompressed": 23863
+      }
+    }
+  },
+  "contractnli": {
+    "credit": "Koreeda and Manning; Hitachi America, Ltd., ContractNLI",
+    "source": "https://stanfordnlp.github.io/contract-nli/",
+    "license": "CC BY 4.0 under original dataset terms",
+    "split": "official contract-nli/test.json",
+    "selection": "100 document-hypothesis pairs stratified as 34 entailment, 33 contradiction, 33 not mentioned; class-balanced diagnostic, different from upstream prevalence.",
+    "scoring": "Three-way accuracy; original evidence-span indices are resolved to half-open character offsets.",
+    "reference": "https://stanfordnlp.github.io/contract-nli/",
+    "count": 100,
+    "files": {
+      "inputs": {
+        "path": "data/contractnli/inputs.jsonl.gz",
+        "sha256_uncompressed": "9f8ad15f947c17498664c092cd0d6d7d0aca0dc02f228f852a2f3d0fa43f8a7e",
+        "bytes_uncompressed": 1202233
+      },
+      "gold": {
+        "path": "data/contractnli/gold.jsonl.gz",
+        "sha256_uncompressed": "bba7687c98f00c4ffecc733ed9a0575d7dc548b0129cee0e0ea1421837959b4e",
+        "bytes_uncompressed": 9304
+      }
+    }
+  },
+  "unfair_tos": {
+    "credit": "Chalkidis et al., LexGLUE; Lippi et al., CLAUDETTE corpus",
+    "source": "https://huggingface.co/datasets/coastalcph/lex_glue",
+    "license": "CC BY 4.0 (LexGLUE card)",
+    "split": "unfair_tos/test",
+    "selection": "200 sentence rows sampled by stable source ID from the 1,607-row split. Preserve empty label lists and multiple labels.",
+    "scoring": "Multilabel micro and macro F1 over the eight upstream classes.",
+    "reference": "https://github.com/coastalcph/lex-glue",
+    "count": 200,
+    "files": {
+      "inputs": {
+        "path": "data/unfair_tos/inputs.jsonl.gz",
+        "sha256_uncompressed": "e3b534fc025d5b63b1edca7e927b3b3c2e5fb077e5f4d8641d48460ea0bfdf9f",
+        "bytes_uncompressed": 77575
+      },
+      "gold": {
+        "path": "data/unfair_tos/gold.jsonl.gz",
+        "sha256_uncompressed": "ef415e2eef8c9f3c6f4612cd689b12e7678139c6e9c499b0826473ece166b04e",
+        "bytes_uncompressed": 7707
+      }
+    }
+  },
+  "ifeval": {
+    "credit": "Zhou et al., Google Research, IFEval",
+    "source": "https://github.com/google-research/google-research/tree/master/instruction_following_eval",
+    "license": "Apache-2.0 (Google Research)",
+    "split": "official input_data.jsonl",
+    "selection": "300 official instruction prompts. Join on source key, preserving instruction IDs and keyword arguments for strict and loose evaluation.",
+    "scoring": "Use instruction_following_eval.evaluation_main with original key, prompt, instruction_id_list and kwargs joined by id; supply prompt/response pairs to the official scorer.",
+    "reference": "https://github.com/google-research/google-research/tree/master/instruction_following_eval",
+    "count": 300,
+    "files": {
+      "inputs": {
+        "path": "data/ifeval/inputs.jsonl.gz",
+        "sha256_uncompressed": "fbea4041ba3a408f49819170d4d6465cb0c1b8475467fde0bf290defb4177f62",
+        "bytes_uncompressed": 72964
+      },
+      "gold": {
+        "path": "data/ifeval/gold.jsonl.gz",
+        "sha256_uncompressed": "689697beb443c0a40498d02ecb63dcc7727d0be5acbfe3f2ef7cba2ce324e088",
+        "bytes_uncompressed": 46516
+      }
+    }
+  },
+  "mmlu_pro": {
+    "credit": "Wang et al., TIGER-Lab, MMLU-Pro",
+    "source": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
+    "license": "MIT (dataset card); upstream questions keep original terms",
+    "split": "test",
+    "selection": "300 by even subject allocation (21 or 22 per subject), deterministic within subject. Upstream option order retained; annotated reasoning excluded.",
+    "scoring": "Multiple-choice letter or zero-based index accuracy. Subject-balanced subset, not a full benchmark result.",
+    "reference": "https://github.com/TIGER-AI-Lab/MMLU-Pro",
+    "count": 300,
+    "files": {
+      "inputs": {
+        "path": "data/mmlu_pro/inputs.jsonl.gz",
+        "sha256_uncompressed": "d9e8fc3eeaa923cfbf2e561789c02e3e35e801deab9eea19ba4d65ed3eb523a5",
+        "bytes_uncompressed": 199684
+      },
+      "gold": {
+        "path": "data/mmlu_pro/gold.jsonl.gz",
+        "sha256_uncompressed": "a14c4ea6a4c2871cf570bac1e811e11de64b0effb5239a67395c68d841e01bd6",
+        "bytes_uncompressed": 22255
+      }
+    }
+  },
+  "gsm8k": {
+    "credit": "Cobbe et al., OpenAI, GSM8K",
+    "source": "https://github.com/openai/grade-school-math",
+    "license": "MIT, Copyright 2021 OpenAI",
+    "split": "main test.jsonl",
+    "selection": "300 original test questions; numeric solutions copied from the final delimiter. No worked solutions appear in inputs.",
+    "scoring": "Exact numeric final answer, canonicalizing thousands separators.",
+    "reference": "https://github.com/openai/grade-school-math",
+    "count": 300,
+    "files": {
+      "inputs": {
+        "path": "data/gsm8k/inputs.jsonl.gz",
+        "sha256_uncompressed": "80bf83c88f5c619f4dba59f2ef465d698196feaae98d5d4595a348c16517afcf",
+        "bytes_uncompressed": 81671
+      },
+      "gold": {
+        "path": "data/gsm8k/gold.jsonl.gz",
+        "sha256_uncompressed": "313129dc7a661f19270d7901387d4a2560dec7bf3227fc80ea102f1f20a3b945",
+        "bytes_uncompressed": 12464
+      }
+    }
+  },
+  "bfcl": {
+    "credit": "Patil et al., Berkeley Function Calling Leaderboard",
+    "source": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard",
+    "license": "Apache-2.0 (release card)",
+    "split": "BFCL v3 single-turn Python AST",
+    "selection": "75 each of simple, multiple, parallel and parallel_multiple. Possible answers from the matching release joined by ID.",
+    "scoring": "Use the upstream BFCL AST checker for its category, not plain string match. Native BFCL question and function schema are retained.",
+    "reference": "https://github.com/ShishirPatil/gorilla/tree/main/berkeley-function-call-leaderboard",
+    "count": 300,
+    "files": {
+      "inputs": {
+        "path": "data/bfcl/inputs.jsonl.gz",
+        "sha256_uncompressed": "a16488dc9678f5db214bc98bad62475dbaa0bd3bc51b6fff16404ae5dcb8cfdf",
+        "bytes_uncompressed": 352483
+      },
+      "gold": {
+        "path": "data/bfcl/gold.jsonl.gz",
+        "sha256_uncompressed": "7efbc5ea21b249086f8986c45119b2c0d43709156cd0e4d240867b8741c30d56",
+        "bytes_uncompressed": 83516
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+Exhibit 10.19
+
+QUANTUM SPACE, INC.
+
+2026 EQUITY INCENTIVE PLAN
+
+STOCK OPTION AGREEMENT
+
+Capitalized terms not defined in this Stock Option Agreement (the “Option Agreement”) shall have the meanings ascribed to them in the Quantum Space, Inc. 2026 Equity Incentive Plan (the “Plan”).
+
+I. | NOTICE OF STOCK OPTION GRANT
+
+Name: | [●] Address: | [●]
+
+The undersigned (the “Participant”) has been granted an Option to purchase Common Stock of the Company, subject to the terms and conditions of the Plan and this Option Agreement, as follows:
+
+Date of Grant: | [●] Vesting Commencement Date: | [●] Exercise Price per Share: | $[●] Total Number of Shares Represented by stock option: | [●] Total Exercise Price: | $[●] Type of Option: | Non-Qualified Stock Option Term/Expiration Date: | [The date 10 years after the Date of Grant]
+
+Vesting Schedule :
+
+This Option shall be exercisable, in whole or in part, according to the following vesting schedule:
+
+[Twenty-five percent (25%) of the Shares subject to the Option shall vest on the one (1)-year anniversary of the Vesting Commencement Date, and one forty-eighth (1/48 th ) of the Shares subject to the Option shall vest on each monthly anniversary thereafter on the same day of the month as the Vesting Commencement Date (and if there is no corresponding day, on the last day of the month), subject to Participant continuing to be a Consultant through each such date. On each vesting date, the number of Shares vesting shall be rounded down to the nearest whole Share, with the balance vesting on the last vesting date.]
+
+Termination Period :
+
+This Option, to the extent vested, shall be exercisable for three (3) months after Participant ceases to be a Consultant, unless such termination is due to Participant’s death or disability, in which case this Option shall be exercisable for twelve (12) months after Participant ceases to be a Consultant. Notwithstanding the foregoing sentence, in no event may this Option be exercised after the Term/Expiration Date as provided above and this Option may be subject to earlier termination as provided in Section 14 of the Plan.
+
+II. AGREEMENT
+
+1. Grant of Option . The Administrator hereby grants to the Participant an option (the “Option”) to purchase the number of Shares set forth in Section I of this Option Agreement, at the exercise price per Share set forth in Section I of this Option Agreement (the “Exercise Price”), and subject to the terms and conditions of the Plan, which is incorporated herein by reference. Subject to Article 14 of the Plan, in the event of a conflict between the terms and conditions of the Plan and this Option Agreement, the terms and conditions of the Plan shall prevail.
+
+2. Exercise of Option .
+
+(a) Right to Exercise . This Option shall be exercisable during its term in accordance with the Vesting Schedule set forth in Section I of this Option Agreement and with the applicable provisions of the Plan and this Option Agreement.
+
+(b) Method of Exercise . This Option shall be exercisable by delivery of an exercise notice in the form attached as Exhibit A (the “Exercise Notice”) or in a manner and pursuant to such procedures as the Administrator may determine, which shall state the election to exercise the Option, the number of Shares with respect to which the Option is being exercised (the “Exercised Shares”), and such other representations and agreements as may be required by the Company. The Exercise Notice shall be accompanied by payment of the aggregate Exercise Price as to all Exercised Shares, together with any applicable tax withholding. This Option shall be deemed to be exercised upon receipt by the Company of such fully executed Exercise Notice accompanied by the aggregate Exercise Price, together with any applicable tax withholding.
+
+No Shares shall be issued pursuant to the exercise of an Option unless such issuance and such exercise comply with Applicable Laws. Assuming such compliance, for income tax purposes the Shares shall be considered transferred to Participant on the date on which the Option is exercised with respect to such Shares.
+
+3. Method of Payment . Payment of the aggregate Exercise Price shall be by any of the methods permitted in Section 12.1 of the Plan, or a combination thereof, at the election of the Participant and as permitted by the Administrator.
+
+4. Restrictions on Exercise . This Option may not be exercised if the issuance of such Shares upon such exercise or the method of payment of consideration for such Shares would constitute a violation of any Applicable Law.
+
+5. Non-Transferability of Option . This Option may not be transferred in any manner other than by will or by the laws of descent or distribution and may be exercised during the lifetime of Participant only by Participant. The terms of the Plan and this Option Agreement shall be binding upon the executors, administrators, heirs, successors, and assigns of Participant.
+
+6. Term of Option . This Option may be exercised only within the term set out in Section I of this Option Agreement and may be exercised during such term only in accordance with the Plan and the terms of this Option Agreement. In the event of any transaction or Change in Control (as defined in the Plan), the Option may, in the discretion of the Administrator, be terminated, which may be in exchange for cash or property, be assumed or substituted by the successor entity or otherwise continued in full force and effect pursuant to the terms of the Change in Control or other transaction on such terms and conditions as the Administrator determines.
+
+7. Withholding Taxes . If the Participant should be a common law employee of the Company at the time the Options are exercised, or in the event the Company otherwise determines that payroll tax withholding is otherwise legally required in connection with the exercise of the Options, the Company shall notify the Participant of the amount of tax (if any) that must be withheld by the Company under all applicable federal, state and local tax laws. In such event, the Participant agrees to make arrangements satisfactory to the Company to (a) remit the required amount to the Company in cash, (b) authorize the Company to withhold a portion of the shares of Common Stock otherwise issuable upon exercise of the Options with a value equal to the required amount of tax, (c) deliver to the Company shares of Common Stock the Participant already owns with a value equal to the required amount, (d) authorize the deduction of the required amount of tax from the Participant’s regular cash compensation from the Company, or (e) otherwise provide for payment of the required amount in any other manner satisfactory to the Company.
+
+2
+
+8. Entire Agreement; Governing Law . The Plan is incorporated herein by reference. The Plan and this Option Agreement constitute the entire agreement of the parties with respect to the subject matter hereof and supersede in their entirety all prior undertakings and agreements of the Company and Participant with respect to the subject matter hereof and may not be modified adversely to the Participant’s interest except by means of a writing signed by the Company and Participant. This Option Agreement is governed by the internal substantive laws but not the choice of law rules of Delaware.
+
+9. No Guarantee of Continued Service . PARTICIPANT ACKNOWLEDGES AND AGREES THAT THE VESTING OF SHARES PURSUANT TO THE VESTING SCHEDULE HEREOF IS EARNED ONLY BY CONTINUING AS A CONSULTANT AT THE WILL OF THE COMPANY (OR THE PARENT OR SUBSIDIARY RETAINING PARTICIPANT) AND NOT THROUGH THE ACT OF BEING HIRED, BEING GRANTED THIS OPTION, OR ACQUIRING SHARES HEREUNDER. PARTICIPANT FURTHER ACKNOWLEDGES AND AGREES THAT THIS AGREEMENT, THE TRANSACTIONS CONTEMPLATED HEREUNDER, AND THE VESTING SCHEDULE SET FORTH HEREIN DO NOT CONSTITUTE AN EXPRESS OR IMPLIED PROMISE OF CONTINUED ENGAGEMENT AS A CONSULTANT FOR THE VESTING PERIOD, FOR ANY PERIOD, OR AT ALL, AND SHALL NOT INTERFERE IN ANY WAY WITH PARTICIPANT’S RIGHT OR THE RIGHT OF THE COMPANY (OR THE PARENT OR SUBSIDIARY RETAINING PARTICIPANT) TO TERMINATE PARTICIPANT’S RELATIONSHIP AS A CONSULTANT AT ANY TIME, WITH OR WITHOUT CAUSE.
+
+Participant acknowledges receipt of a copy of the Plan and represents that they are familiar with the terms and provisions thereof, and hereby accepts this Option subject to all of the terms and provisions thereof. Participant has reviewed the Plan and this Option Agreement in their entirety, has had an opportunity to obtain the advice of counsel prior to executing this Option Agreement, and fully understands all provisions of this Option Agreement. Participant hereby agrees to accept as binding, conclusive, and final all decisions or interpretations of the Administrator upon any questions arising under the Plan or this Option Agreement. Participant further agrees to notify the Company upon any change in the residence address indicated below.
+
+PARTICIPANT | QUANTUM SPACE, INC. Signature | By Print Name | Print Name Residence Address | Title
+
+3
+
+EXHIBIT A
+
+2026 EQUITY INCENTIVE PLAN
+
+EXERCISE NOTICE
+
+Quantum Space, Inc.
+
+801 Thompson Avenue, Suite 201
+
+Rockville, Maryland 20852,
+
+Attention: Administrator
+
+1. Exercise of Option . Effective as of today, , , the undersigned (“Participant”) hereby elects to exercise Participant’s option (the “Option”) to purchase shares of the Common Stock (the “Shares”) of Quantum Space, Inc. (the “Company”) under and pursuant to the Quantum Space, Inc. 2026 Equity Incentive Plan (the “Plan”) and the Stock Option Agreement dated, , (the “Option Agreement”).
+
+2. Delivery of Payment . Participant herewith delivers to the Company the full purchase price of the Shares, as set forth in the Option Agreement, and any and all withholding taxes due in connection with the exercise of the Option, using a method provided in Section 12.1 of the Plan, as may be permitted by the Administrator.
+
+3. Representations of Participant . Participant acknowledges that Participant has received, read, and understood the Plan and the Option Agreement and agrees to abide by and be bound by their terms and conditions.
+
+4. Rights as Stockholder . Until the issuance of the Shares (as evidenced by the appropriate entry on the books of the Company or of a duly authorized transfer agent of the Company), no right to vote or receive dividends or any other rights as a stockholder shall exist with respect to the Common Stock subject to an Award, notwithstanding the exercise of the Option. The Shares shall be issued to Participant as soon as practicable after the Option is exercised in accordance with the Option Agreement. No adjustment shall be made for a dividend or other right for which the record date is prior to the date of issuance except as provided in Section 14 of the Plan.
+
+5. Tax Consultation . Participant understands that Participant may suffer adverse tax consequences as a result of Participant’s purchase or disposition of the Shares. Participant represents that Participant has consulted with any tax consultants Participant deems advisable in connection with the purchase or disposition of the Shares and that Participant is not relying on the Company for any tax advice.
+
+6. Successors and Assigns . The Company may assign any of its rights under this Exercise Notice to single or multiple assignees, and this Exercise Notice shall inure to the benefit of the successors and assigns of the Company. Subject to the restrictions on transfer herein set forth, this Exercise Notice shall be binding upon Participant and their heirs, executors, administrators, successors, and assigns.
+
+7. Interpretation . Any dispute regarding the interpretation of this Exercise Notice shall be submitted by Participant or by the Company forthwith to the Administrator, which shall review such dispute at its next regular meeting. The resolution of such a dispute by the Administrator shall be final and binding on all parties.
+
+8. Governing Law; Severability . This Exercise Notice is governed by the internal substantive laws, but not the choice of law rules, of Delaware. In the event that any provision hereof becomes or is declared by a court of competent jurisdiction to be illegal, unenforceable, or void, this Exercise Notice shall continue in full force and effect.
+
+9. Entire Agreement . The Plan and Option Agreement are incorporated herein by reference. This Exercise Notice, the Plan, and the Option Agreement constitute the entire agreement of the parties with respect to the subject matter hereof and supersede in their entirety all prior undertakings and agreements of the Company and Participant with respect to the subject matter hereof and may not be modified adversely to the Participant’s interest except by means of a writing signed by the Company and Participant.
+
+4
+
+Submitted by: | Accepted by: PARTICIPANT | Quantum Space, Inc. Signature | By Print Name | Print Name Residence Address | Title Address: Date Received
+
+5

@@ -1,0 +1,852 @@
+Scottish Government Model Private Residential Tenancy Agreement
+For the private rented sector
+
+
+
+
+
+
+
+
+
+
+
+
+October 2026
+
+Before signing this agreement, please check if the landlord is on the Scottish Landlord Register.
+
+The private residential tenancy: know your rights
+Your tenancy agreement
+Your tenancy is open-ended, which means it doesn’t have a fixed length or a set date it will end. Your landlord cannot include an expected end date or minimum period in your tenancy agreement.
+If you are a joint tenant, all tenants are responsible for the rent, together and separately. This will apply for as long as the tenancy continues.
+To end a joint tenancy, all the joint tenants must agree to end it and give the landlord written notice that they want to leave. (You can transfer your interest in the tenancy to someone else, if you have your landlord’s permission.)
+Your deposit and rent
+Your landlord can only increase your rent once in a 12-month period, and must give you at least three months’ notice that they are going to do this. If you think an increase is unreasonable, you can ask a rent officer from Rent Service Scotland to make a decision on whether it is fair.
+It is against the law for a landlord or letting agent to charge a fee or premium, or enter into a loan arrangement with you, as a condition of granting, renewing or continuing your tenancy. They can only charge you rent and a refundable deposit, and the deposit must not be more than two months’ rent.
+If you have paid a landlord a deposit, they must pay it into an approved tenancy deposit scheme, and give you further information about this within 30 working days of the start of your tenancy. This information should include, for example, the amount paid and the date it was paid, the address of the property, confirmation that the landlord is registered, and contact details for the scheme.
+If your landlord has not paid your deposit into the scheme within this 30-day timescale, you can take them to the First-tier Tribunal for Scotland (Housing and Property Chamber), where they could be told to pay you up to three times the value of the deposit.
+Repairs
+You can apply to the First-tier Tribunal for Scotland (Housing and Property Chamber) if your home doesn't reach a minimum standard of repair (known as the repairing standard).
+Ending a tenancy
+If you want to leave, you must give your landlord 28 days’ notice in writing. In your notice you will need to state the day you want the tenancy to end (this is normally the day after the notice period has ended).
+Your landlord cannot end your tenancy without good reason. They can only end it by giving you ‘notice to leave’ for one or more of 18 reasons (grounds).
+If your landlord asks you to leave, they must give you:
+28 days’ notice (if you have lived in the property for less than six months or the landlord is using one of the six ‘behaviour’ grounds); or
+84 days’ notice (if you have lived in the property for more than six months and the landlord is not using the ‘behaviour’ grounds).
+
+If you disagree with the reason given in the notice to leave given to you by your landlord, you do not need to leave your property until such times as your landlord has obtained an eviction order from the First-tier Tribunal (Housing and Property Chamber).
+If you think that your tenancy was ended unlawfully (for example, the landlord served you with a notice to leave on the grounds that they intended to sell the property, but then they let it to another tenant), you can apply to the First-tier Tribunal for Scotland (Housing and Property Chamber). The Tribunal can award you up to 36 months’ rent If your rent is less than £840 per month, the tribunal will use £840 as your monthly rent figure when calculating compensation.
+For more information on any of these rights, please see the relevant section of the following tenancy agreement.
+
+
+Contents
+SECTION 1: HOW TO USE THE MODEL2
+SECTION 2: GLOSSARY OF TERMS & INTERPRETATION3
+SECTION 3: MODEL PRIVATE RESIDENTIAL TENANCY AGREEMENT6
+TENANT6
+LETTING AGENT6
+LANDLORD7
+COMMUNICATION8
+DETAILS OF THE LET PROPERTY9
+START DATE OF THE TENANCY10
+OCCUPATION AND USE OF THE LET PROPERTY10
+RENT10
+RENT RECEIPTS10
+RENT INCREASES11
+DEPOSIT11
+SUBLETTING AND ASSIGNATION12
+NOTIFICATION ABOUT OTHER RESIDENTS12
+OVERCROWDING13
+INSURANCE13
+ABSENCES13
+REASONABLE CARE14
+THE REPAIRING STANDARD etc. AND OTHER INFORMATION14
+THE REPAIRING STANDARD14
+REPAIR TIMETABLE17
+PAYMENT FOR REPAIRS18
+INFORMATION18
+LEGIONELLA18
+ACCESS FOR REPAIRS, INSPECTIONS AND VALUATIONS18
+RESPECT FOR OTHERS19
+EQUALITY REQUIREMENTS:20
+RENTAL DISCRIMINATION20
+DATA PROTECTION20
+ENDING THE TENANCY20
+CONTENTS AND CONDITION23
+LOCAL AUTHORITY TAXES/CHARGES24
+UTILITIES24
+ALTERATIONS24
+COMMON PARTS25
+PRIVATE GARDEN25
+ROOF25
+BINS AND RECYCLING25
+STORAGE25
+DANGEROUS SUBSTANCES including liquid petroleum gas25
+PETS26
+SMOKING26
+ADD ANY ADDITIONAL TENANCY TERMS HERE27
+THE GUARANTOR28
+DECLARATIONS29
+
+Section 1: how to use the model
+
+A Landlord is under a duty to provide the written terms of a private residential tenancy under section 10 of the Private Housing (Tenancies) (Scotland) Act 2016 (“the Act”). This is the Scottish Government’s Model Private Residential Tenancy Agreement (“Model Tenancy Agreement”) which may be used to fulfil this duty.
+This Model Tenancy Agreement contains two categories of clause:
+The first category is the core rights and obligations, which includes, among other things, the statutory terms applicable to all private residential tenancies, and information about the repairing standard and tenancy deposits. They are ‘mandatory clauses’ which must feature in any agreement prepared using this model. These terms are laid down in the Act, supporting secondary legislation, and reflect other relevant housing legislation. These mandatory clauses are indicated in bold typeface. These clauses should be read alongside the relevant legislation, as the legislation takes priority and may change from time to time.
+
+The second category is discretionary terms, which the Landlord may or may not wish to include in the written tenancy agreement. These are in ordinary typeface. The Model Tenancy Agreement contains a number of suggested terms which the Landlord may edit or remove as required. This category will also include any additional terms the Landlord chooses to add. Any additional terms added or edited by the Landlord must comply with the requirements of the Act, supporting secondary legislation and other relevant legislation.
+
+Some of the mandatory and discretionary clauses contain square brackets [], this indicates clauses with options depending on the terms of the tenancy (such as frequency of rent payments).
+
+Easy read notes on all of the clauses contained in this Model Tenancy Agreement are provided in the Easy Read Notes for the Scottish Government Model Private Residential Tenancy Agreement. If your Landlord has used this Model Private Residential Tenancy Agreement they must also give you a copy of these Notes.
+
+The Private Residential Tenancies (Information for Tenants) (Scotland) Regulations 2017 provide that if a Landlord chooses not to use this Model Private Residential Tenancy Agreement, the Landlord is still legally required to give a Tenant a copy of the Private Residential Tenancy Statutory Terms Supporting Notes.
+A key to the different categories of clause has been included as a footnote for ease of reference.
+
+Section 2: glossary of terms & interpretation
+In this Agreement, the following words have these meanings except where the content indicates otherwise:
+Assignation: Where a Tenant transfers his or her rights in a private residential tenancy (or share in a joint tenancy) to another person, subject to obtaining the Landlord’s prior written permission.
+Common Parts: in relation to premises, the structure and exterior of, and any common facilities within or used in connection with, the building or part of a building which includes the premises but only in so far as the structure, exterior and common facilities are not solely owned by the owner of the premises.
+Data Protection Laws: any law, statute, subordinate legislation, regulation, order, mandatory guidance or code of practice, judgment of a relevant court of law, or directives or requirements of any regulatory body which relates to the protection of individuals with regard to the processing of Personal Data to which a Party is subject including the Data Protection Act 2018 and any statutory modification or re-enactment thereof and the GDPR.
+Eviction ground: one or more of the grounds named in schedule 3 of the Act on the basis of which an eviction order may be issued by the First-tier Tribunal for Scotland Housing and Property Chamber (“the Tribunal”).
+Eviction order: an order issued by the Tribunal which brings a private residential tenancy to an end on a certain date.
+Exempt property: a property located within a Rent Control Area which is exempt from the rent cap as a result of regulations made by the Scottish Ministers. Currently, some build-to-rent properties and mid-market rent properties that meet certain criteria are exempt.
+Fixed carbon-fuelled appliance: an appliance that is attached to the building fabric or connected to a mains fuel supply and burns fuel to produce energy.
+UK-GDPR: the General Data Protection Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (as amended by the Data Protection, Privacy And Electronic Communications (Amendments Etc)(Eu Exit) Regulations 2020).
+Guarantor: a third party, such as a parent or close relative, who agrees to pay rent if the Tenant doesn’t pay it and meet any other obligation that the Tenant fails to meet. The Landlord can take legal action to recover from a guarantor all payments of rent, any other obligations under this Agreement, and any other payments due to the Landlord which the Tenant is required to pay under this Agreement.
+House in Multiple Occupation (HMO): Living accommodation is an HMO if it is occupied by three or more adults (aged 16 or over) from three or more families as their only or main residence and comprises either a house, premises or a group of premises owned by the same person with shared basic amenities (a toilet, personal washing facilities, and facilities for the preparation or provision of cooked food) as defined in section 125 of the Housing (Scotland) Act 2006.
+Jointly and severally liable: where there are two or more Joint Tenants, each Joint Tenant is fully liable to the Landlord(s) for the obligations of the Tenant under this Agreement including, in particular, the obligation to pay rent. This means the landlord can seek full payment of rent from any Joint Tenant. Each joint Landlord is fully liable to the Tenant(s) for the obligations of the Landlord under this Agreement.
+Landlord: includes any Joint Landlord (also see ‘Jointly and severally liable’ above).
+Let Property: the property rented by the Tenant from the Landlord.
+Letting Agent: a person who works for the Landlord of a Let Property and offers a range of services from finding suitable Tenants, collecting rent, arranging repairs etc.
+Neighbour: any person living in the neighbourhood of the Let Property.
+Neighbourhood: the local area of the Let Property
+Notice to Leave: a specific form that your Landlord must complete and give to you if they wish to end your tenancy. A notice to leave which is not in this specific form is not valid.
+Overcrowding: A house is regarded as being overcrowded if it fails either of two tests - the room standard and/or the space standard (see definition of each test below).
+Private Residential Tenancy: a tenancy where the property is let to an individual as a separate dwelling; the Tenant occupies all or part of it as the Tenant’s only or principal home; and the tenancy is not one which is excluded under schedule 1 of the Act.
+Registered Landlord: a person who is entered in the register prepared and maintained by the relevant local authority for the purposes of Part 8 of the Antisocial Behaviour etc. (Scotland) Act 2004.
+Rent: any sum payable periodically by the Tenant to the Landlord in connection with the tenancy (and includes, for the avoidance of doubt, any sums payable in respect of services, repairs, maintenance or insurance).
+Rent Control Area (RCA): a defined area in which Scottish Ministers have put a cap on how much rents for properties let under private residential tenancies can be increased by every 12 months. Rent increases in a RCA are limited to one per property per year (even if a new tenancy starts during this period). The amount the rent can be increased by in a rent control area will be consumer prices index (CPI) plus 1%, up to a maximum of 6%. A rent control area can last for up to 5 years but can be renewed by the Scottish Ministers after 5 years. The Scottish Ministers have powers to exempt specified properties from the rent cap, and to specify circumstances where a rent increase above the cap is allowed, via regulations. Some types of private rented sector property are exempt from the rent cap in rent control areas, and there may also be some circumstances set out in legislation where a landlord is allowed to increase the rent by an amount higher than the rent cap.
+Rent-increase notice: the specific notice that a Landlord under a private residential tenancy must use when notifying a Tenant of a proposed rent increase. A rent-increase notice which is not in this specific form is not valid.
+Rent officer: an independent officer, appointed by the Scottish Ministers under the Rent (Scotland) Act 1984, who can decide how much rent is payable under a private residential tenancy.
+Statutory terms: the terms which apply to every private residential tenancy.
+Tenant: includes any joint Tenant or joint sub-Tenant (also see ‘Jointly and severally liable’ above)
+The Tribunal: the First-tier Tribunal for Scotland Housing and Property Chamber. This is the body which deals with all civil disputes arising from a private residential tenancy.
+The room standard: this is contravened when two people of opposite sexes, who are not living as husband and wife, have to sleep in the same room. This does not apply to children under 10. The rooms regarded as sleeping accommodation are defined as being 'of a type normally used in the locality either as a bedroom or as a living room'. (See section 136 of the Housing (Scotland) Act 1987.)
+The space standard: sets limits on the number of people who can occupy a house, relative to both the number and floor area of the rooms available as sleeping accommodation. For this purpose, children aged at least one but less than 10 count as half of a person, while children under the age of one do not count at all. Rooms of less than 50 square feet are not taken into account. (See section 136 of the Housing (Scotland) Act 1987.)
+Declaring for the purposes of this Agreement that words in the singular include the plural, and where there are two or more persons included in the expression “the Tenant” the obligations and conditions to be met by “the Tenant”, including payment of the rent, apply to all such persons jointly and severally.
+
+Section 3: Model Private Residential Tenancy Agreement
+TENANT
+Name(s) and Address(es): (1)
+(2)(2)(3)(3)(4)(4)(5)(5)
+(2)
+(2)
+(3)
+(3)
+(4)
+(4)
+(5)
+(5)
+
+
+
+
+
+
+
+
+(“the Tenant(s)”)
+
+Where this is a joint tenancy, the term “Tenant” applies to each of the individuals above and the full responsibilities and rights set out in this Agreement apply to each Tenant who will be jointly and severally liable for all of the obligations of the Tenant under this Agreement.
+Email address(es):  (1)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
+Telephone number(s): (1)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
+Letting agent
+
+  Name:
+
+
+
+  Address:
+
+
+
+
+
+
+  Telephone number:
+
+
+
+  Registration number:
+
+
+
+  Email address:
+
+
+
+The Agent will deliver the following services on behalf of the Landlord:
+
+
+
+
+
+The Agent is the first point of contact for the following:
+
+
+
+
+Landlord
+  Name (1):
+
+
+
+  Name (2):
+
+
+(“the Landlord(s)”)
+
+  Address (Landlord 1):
+
+
+
+
+
+  Address (Landlord 2):
+
+
+
+
+
+
+  Email address(es):
+
+
+
+
+
+  Telephone number:
+
+
+
+Registration number (Landlord 1): [_ _ _ _ _ _ / _ _ _ //is pending –
+the Landlord will inform the Tenant of the Registration number once they have it]
+
+Registration number (Landlord 2): [_ _ _ _ _ _ / _ _ _ // is pending –
+the Landlord will inform the Tenant of the Registration number once they have it]
+
+
+Communication
+The Landlord and Tenant agree that all communications which may or must be made under the Act and in relation to this Agreement, including notices to be served by one party on the other will be made in writing using:
+
+hard copy by personal delivery or recorded delivery; or
+ the email addresses set out in clauses 1 and [2 or 3].
+For communication by email it is essential that the Landlord(s) and Tenant(s) consider carefully whether this option is suitable for them. It should be noted that all notices will be sent by email, which includes important documents such as a rent-increase notice and a notice to leave the Let Property.
+
+To ensure all emails can be received and read in good time, the Landlord(s) and Tenant(s) agree to inform each other as soon as possible of any new email address which is to be used instead of the email address notified in this Agreement.
+If sending a document electronically or by recorded delivery post, the document will be regarded as having been received 48 hours after it was sent, unless the receiving party can provide proof that he or she received it later than this. This extra delivery time should be factored into any required notice period.
+
+
+Details of the let property
+
+Address:
+
+
+(“the Let Property”)
+
+
+Type of property: (For example: Flat / Bungalow / Cottage / Terrace House / Semi-detached House / Detached House etc.)
+
+Any other areas/facilities included with the Let Property:
+
+
+Any shared areas/facilities:
+
+
+
+Any excluded areas/facilities:
+
+The Let Property is [unfurnished/furnished or partly furnished]. See the Inventory and Record of Condition for further details.
+The Let Property [is not/is] located in a rent control area.
+
+If Scottish Ministers have designated the area that the Let Property is located in as a rent control area, there will be a cap on the amount by which the rent can be increased. You can check whether the Let Property shown above is located in a rent control area on the Scottish Government’s Rent Control checker website.
+
+The Let Property [is not/is] a House in Multiple Occupation (HMO).
+
+  HMO 24-hour contact number:
+
+
+
+HMO licence expiry date _/_/_ or
+□ renewal application submitted to the local authority
+
+Start date of the tenancy
+
+  The private residential tenancy will start on:
+
+
+(“the start date of the tenancy”)
+
+Occupation and use of the let property
+The Tenant agrees to continue to occupy the Let Property as his or her home and must obtain the Landlord’s written permission before carrying out any trade, business or profession there.
+
+Rent
+
+The rent is £a [week/fortnight/four weeks/calendar month/quarter/six months] payable in [advance/arrears].
+
+
+    The first payment will be paid on
+
+
+
+
+  the sum of £in respect of the period
+
+
+and will be for
+to
+
+. (The maximum amount of rent which can be paid in advance is 6 months’ rent.)
+    Thereafter payments ofmust be received on
+
+
+
+
+(insert day/date) and then subsequently on or before the same [day of each week/fortnight/four weekly period/date each calendar month/date each 3- month period/date each 6-month period] thereafter.
+  Method by which rent is to be paid:
+
+
+(This is the preferred method but rent may be paid using another method if it is reasonable in the circumstances.)
+
+The following services are included in the rent amount noted above:
+
+
+
+(list the services together with the prices).
+
+Rent receipts
+Where any payment of rent is made in cash, the Landlord must provide the Tenant with a dated written receipt for the payment stating: the amount paid, and either (as the case may be) the amount which remains outstanding, or confirmation that no further amount remains outstanding
+
+
+Rent increases
+
+The rent cannot be increased more than once in any twelve month period and the Landlord must give the Tenant at least three months’ notice before any increase can take place. In order to increase the rent, the Landlord must give the Tenant a rent-increase notice, the content of which is set out in ‘The Private Residential Tenancies (Prescribed Notices and Forms) (Scotland) Regulations 2017’. The notice will be sent using the communication method agreed in the ‘Communication’ clause above.
+
+Your landlord cannot increase your rent if they do not use the correct rent increase notice.
+
+If less than three months’ notice was given, the Tenant should return part 3 of the rent increase notice to the Landlord advising them of this. The Tenant does not need to pay the increased rent until 3 months have passed.
+
+
+Within 21 days of receiving a rent-increase notice, the Tenant can refer the increase to a rent officer at Rent Service Scotland  for adjudication if he or she considers that the rent increase amount is unreasonable. Before submitting a referral to a rent officer for rent adjudication, the Tenant must complete Part 3 of the rent-increase notice and return it to his or her Landlord to notify the Landlord of his or her intention to make a referral to a rent officer. Failure to return Part 3 to the Landlord will mean that the rent increase will take effect from the date proposed in the notice. The Tenant should retain evidence of sending Part 3 to the Landlord.
+
+Deposit
+The Landlord must lodge any deposit they receive with a tenancy deposit scheme within 30 working days of the start date of the tenancy (when a deposit is paid in instalments then each instalment must be lodged within 30 working days of that instalment being paid).
+
+A tenancy deposit scheme is an independent third-party scheme approved by the Scottish Ministers to hold and protect a deposit until it is due to be repaid.
+
+  At the start date of the tenancy or before, a deposit of £
+
+
+will be paid by the Tenant to the Landlord. The Landlord will issue a receipt for the deposit to the Tenant. No interest shall be paid by the Landlord to the Tenant for the deposit.
+By law, the deposit amount cannot exceed the equivalent of two months’ rent and cannot include any premiums. For example, charging for an administration fee or taking a holding fee (regardless of whether or not the holding fee is refundable) is not permitted.
+
+The scheme administrator is(insert name) and
+their contact details are:
+
+
+
+Where it is provided in this Agreement that the Tenant is responsible for a particular cost or to do any particular thing and the Tenant fails to meet that cost, or the Landlord carries out work or performs any other obligation for which the Tenant is responsible, the Landlord can apply for reasonable costs to be deducted from any deposit paid by the Tenant.
+
+This would include cases where a tenant has not paid all of the rent payable, any amount in respect of one-off services, or unpaid utility bills, or a sum in relation to breakages or cleaning.
+
+At the end of the tenancy the Landlord should ask the tenancy deposit scheme to release the deposit and the amounts payable to each party. If the Tenant disagrees with the amount, the scheme administrator will provide a dispute resolution mechanism.
+Where the Tenant owes the Landlord an amount greater than the amount held by the tenancy deposit scheme, the Tenant will remain liable for these costs, and the Landlord may take action to recover the difference from the Tenant.
+
+More information can be found in the Tenancy Deposit Schemes (Scotland) Regulations 2011.
+
+Subletting and assignation
+
+Unless the Tenant has received prior written permission from the Landlord, the Tenant must not:
+sublet the Let Property (or any part of it),
+take in a lodger,
+assign the Tenant’s interest in the Let Property (or any part of it), or
+otherwise part with, or give up to another person, possession of the Let Property (or any part of it).
+
+
+Notification about other residents
+If a person aged 16 or over (who is not a Joint Tenant) occupies the Let Property with the Tenant as that person’s only or principal home, the Tenant must tell the Landlord in writing that person’s name, and relationship to the Tenant.
+
+If that person subsequently leaves the Let Property the Tenant must tell the Landlord.
+
+The Tenant will take reasonable care to ensure that anyone living with them does not do anything that would be a breach of this Agreement if they were the Tenant. If they do, the Tenant will be treated as being responsible for any such action and will be liable for the cost of any repairs, renewals or replacement of items where required.
+
+When allowing a person to occupy the Let Property with the Tenant as that person’s only or principal home, the Tenant must ensure that the Let Property does not become an unlicensed “house in multiple occupation” (HMO) (see Section 2: glossary of terms for definition of “house in multiple occupation”).
+The Tenant will be liable for reasonable costs and expenses, including if applicable, legal or court expenses, payable by the Landlord or his or her Agent as a result of the accommodation being, as a consequence of the Tenant’s breach, deemed an unlicensed or unregistered “house in multiple occupation”.
+
+
+Overcrowding
+The number of people who may live in a Let Property depends on the number and size of the rooms, and the age, gender and relationships of the people.
+Living rooms and bedrooms are counted as rooms, but not the kitchen or bathroom.
+The Tenant must not allow the Let Property to become overcrowded. If the Let Property does become overcrowded, the Landlord can take action to evict the Tenant as the Tenant has breached this term of this Agreement.
+
+
+Insurance
+The Landlord is responsible for paying premiums for any insurance of the building and contents belonging to him or her, such as those items included in the property inventory. The Landlord will have no liability to insure any items belonging to the Tenant.
+
+The Tenant is responsible for arranging any contents insurance which the Tenant requires for his or her own belongings. The Tenant’s belongings may include personal effects, foodstuffs and consumables, belongings, and any other contents brought in to the Let Property by the Tenant.
+
+
+Absences
+The Tenant agrees to tell the Landlord if he or she is to be absent from the Let Property for any reason for a period of more than 14 days. The Tenant must take such measures as the Landlord may reasonably require to secure the Let Property prior to such absence and take appropriate reasonable measures to meet the ‘Reasonable Care’ section below.
+
+Reasonable care
+The Tenant agrees to take reasonable care of the Let Property and any common parts, and in particular agrees to take all reasonable steps to:
+keep the Let Property adequately ventilated and heated;
+not bring any hazardous or combustible goods or material into the Let Property, notwithstanding the normal and safe storage of petroleum and gas for garden appliances (mowers etc.), barbecues or other commonly used household goods or appliances;
+not put any damaging oil, grease or other harmful or corrosive substance into the washing or sanitary appliances or drains;
+prevent water pipes freezing in cold weather;
+avoid danger to the Let Property or neighbouring properties by way of fire or flooding;
+ensure the Let Property and its fixtures and fittings are kept clean during the tenancy;
+not interfere with the smoke detectors, carbon monoxide detectors, heat detectors or the fire alarm system;
+not interfere with door closer mechanisms.
+
+Repairs and maintenance obligations: The Repairing Standard etc. and other information
+The Repairing Standard
+The Landlord is responsible for ensuring that the Let Property meets the Repairing Standard.
+The Landlord must carry out a pre-tenancy check of the Let Property to identify work required to meet the Repairing Standard (described below) and notify the Tenant of any such work. The Landlord also has a duty to repair and maintain the Let Property from the start date of the tenancy and throughout the tenancy. This includes a duty to make good any damage caused by doing this work. On becoming aware of a defect, the Landlord must complete the work within a reasonable time. In the case of damp or mould, the issue must be investigated and any necessary work commenced within specified timeframes.
+
+A privately rented Let Property must meet the Repairing Standard as follows:
+The house meets the Tolerable Standard, which includes requirements to have satisfactory fire and carbon monoxide detection and be substantially free from damp or mould;
+The Let Property must be wind and water tight and in all other respects reasonably fit for people to live in;
+The structure and exterior (including drains, gutters and external pipes) must be in a reasonable state of repair and in proper working order;
+Installations for supplying water, gas and electricity and for sanitation, space heating and heating water must be in a reasonable state of repair and in proper working order;
+Any fixtures, fittings and appliances that the Landlord provides under the tenancy must be in a reasonable state of repair and in proper working order;
+Any furnishings that the Landlord provides under the tenancy must be capable of being used safely for the purpose for which they are designed;
+The Let Property must have satisfactory provision for, and safe access to a food storage area and a food preparation space;
+Common parts pertaining to the house can be safely accessed and used; and
+Where a house is in a tenement, common doors are secure and fitted with satisfactory emergency exit locks.
+
+More detail on the Repairing Standard is available in the Easy Read Notes for the Scottish Government Model Private Residential Tenancy Agreement, or on the Scottish Government website. If the Tenant believes that the Landlord has failed to ensure that the Let Property meets the Repairing Standard at all times during the tenancy, he or she should discuss this with the Landlord in the first instance.
+
+If the Landlord does not rectify the problem within a reasonable time, the Tenant has the right to apply to the First-tier Tribunal for Scotland Housing and Property Chamber (“the Tribunal”). The Tribunal will consider the case and, where appropriate, can order the Landlord to carry out the necessary work. Various enforcement powers apply if the landlord then does not do so including the imposition of a rent relief order reducing the rent by up to 90%.
+
+The Repairing Standard does not cover work for which the Tenant is responsible due to his or her duty to use the Let Property in a proper manner; nor does it cover the repair or maintenance of anything that the Tenant is entitled to remove from the Let Property.
+Structure & exterior:
+
+The Landlord is responsible (together with any other owners of common parts of the building in which the accommodation is situated, if appropriate) for keeping in repair the structure and exterior of the accommodation.
+
+Damp or mould:
+
+If the landlord is notified or becomes aware of damp or mould they must ensure the issue is investigated within 10 working days. The landlord must provide a written summary of the findings to the tenant within 3 working days of the investigation concluding.
+
+If the investigation identifies substantial damp or mould the landlord must commence any required repairs within 5 working days of the investigation concluding.
+
+If – for reasons beyond the landlord’s control - they cannot comply with the timescales for investigation and commencement of the repair, they must inform the tenant of the new timescales for completion of the investigation and commencement of the repair. Further detail is available at Awaab’s law: guide for landlords on gov.scot.
+
+Gas safety:
+The Landlord must ensure that there is an annual Gas safety check on all pipework and appliances carried out by a Gas Safe registered engineer. The Tenant must be given a copy of the Landlord’s gas safety certificate. The Landlord must keep certificates for at least 2 years. Tenants should report any defects with gas pipework or gas appliances that they are aware of to the Landlord. Tenants are forbidden to use a gas appliance where they know or have reason to suspect that it is dangerous (regulation 34 of the 1998 Regulations).
+
+The Landlord must also ensure that carbon monoxide detectors are fitted in all rooms where there is a fixed combustion appliance (excluding an appliance used solely for cooking), as set out in the Tolerable Standard guidance.
+
+Tenants must be advised of the following action to be taken should there be a smell of gas, or suspicion of a gas escape, or a carbon monoxide leak:
+
+Open all doors and windows;
+Shut off the gas supply at the meter control valve;
+If gas continues to escape the National Gas Emergency Service should be called on 0800 111 999 – it operates 24 hours a day; and
+Any investigations or repairs must be carried out by a Gas Safe registered engineer.
+Electrical safety:
+
+Landlords must ensure an electrical safety inspection comprising of periodic inspection and testing of the electrical installation and 'In-service inspection and testing of electrical equipment’ (also known as PAT testing) is carried out by a suitably competent person before the property is let for the first time, and then at intervals of no more than five years.
+
+Electrical inspection reports must be supplied to the tenant.
+Additionally, landlords should advise tenants to test that the following devices operate when their integral test button is pressed at time intervals as specified:
+Residual Current Devices (six monthly check)
+Smoke or heat detectors (weekly check)
+Carbon monoxide detectors (monthly check)
+
+Installations:
+
+The Landlord will keep in repair and in proper working order the installations in the Let Property for the supply of water, gas, electricity, sanitation, space heating and water heating (with the exception of those installed by the Tenant or which the Tenant is entitled to remove).
+Energy Performance Certificate (EPC):
+
+A valid EPC (not more than 10 years old) must be given to the Tenant at the start date of the tenancy, unless the Tenant is renting a room with shared access to a kitchen, bathroom and living area.
+
+Furnishings:
+
+Landlords should ensure that all upholstered furniture provided complies with the Furniture and Furnishings (Fire Safety) Regulations 1988 as amended, as evidenced by the permanent labelling.
+
+Defective fixtures and fittings:
+
+All fixtures and fittings provided by the Landlord in the Let Property should be in a reasonable state of repair and in proper working order. The Landlord will repair or replace any of the fixtures, fittings or furnishings supplied which become defective and will do so within a reasonable period of time. Nothing contained in this Agreement makes the Landlord responsible for repairing
+damage caused wilfully or negligently by the Tenant, anyone living with the Tenant or an invited visitor to the Let Property.
+
+Food storage and preparation:
+
+Landlords must ensure that the tenant can safely access food storage and food preparation space. This includes appropriate space to store food, as well as space and an appropriate power source for the installation of a fridge and freezer or a fridge/freezer. The food preparation space must be appropriate and set out in a way that allows it to be used safely.
+
+Access to common parts:
+
+Landlords must ensure that any common parts pertaining to the house can be safely accessed and used. In relation to the obstructions and cleanliness of common areas, landlords are entitled to expect tenants to store possessions such as bicycles and pushchairs appropriately and dispose of rubbish properly, but if necessary items may have to be removed
+
+Tenements and common doors:
+Where a house is in a tenement and has common doors (or is designed to have common doors), the Landlord must ensure that these doors are secure and fitted with satisfactory emergency exit locks.
+
+Repair timetable
+
+The Tenant undertakes to notify the Landlord as soon as is reasonably practicable of the need for any repair. The Landlord is responsible for ensuring investigation of the issue and carrying out necessary repairs as soon as is reasonably practicable after having been notified by the Tenant.
+The Tenant must allow the Landlord reasonable access to the Let Property to enable the Landlord to fulfil their duties under the repairing standard (see the clause on ‘Access for Repairs’).
+
+Payment for repairs
+
+The Tenant will be liable for the cost of repairs where the need for them is attributable to his or her fault or negligence, that of any person residing with him or her, or any guest of his or hers.
+
+Information
+
+In addition to this Agreement, the Landlord must give to the Tenant:-
+gas safety certificate;
+electrical safety inspection reports;
+energy performance certificate (unless the Tenant is renting a room with shared access to a kitchen, bathroom and living area).
+
+Legionella
+At the start of the tenancy and throughout, the Landlord must take reasonable steps to assess any risk from exposure to legionella to ensure the safety of the Tenant in the Let Property.
+
+Private landlords must advise tenants of control measures put in place and of their responsibility to help ensure they are maintained. Tenants must be advised:
+Not to adjust the temperature setting of the hot water tank;
+To regularly clean and disinfect showerheads; and
+Inform the landlord if the hot water is not heating properly or if there are any other problems with the system.
+
+Access for repairs, inspections and valuations
+The Tenant must allow reasonable access to the Let Property for an authorised purpose where the Tenant has been given at least 48 hours’ notice, or access is required urgently. Authorised purposes are carrying out work in the Let Property which the Landlord is required to or is allowed to, either by law, under the terms of this Agreement, or any other agreement between the Landlord and the Tenant; inspecting the Let Property to see if any such work is needed; and carrying out a valuation of the Let Property. The right of access also covers access by others such as a contractor or tradesman hired by the Landlord.
+
+There is nothing to stop the Tenant and Landlord from mutually agreeing more generous rights of access if both parties want to resolve a non-urgent problem more promptly.
+
+The Landlord has no right to use retained keys to enter the Let Property without the Tenant’s permission, except in an emergency.
+
+Respect for others
+The Tenant, those living with him/her, and his/her visitors must not engage in antisocial behaviour towards any person in or around the Let Property. A person includes anyone in the Let Property, a neighbour, visitor, the Landlord, Agent or contractor.
+
+“Antisocial behaviour” means behaving in a way which causes, or is likely to cause, alarm, distress, nuisance or annoyance to any person; or which amounts to harassment of any person. Harassment of a person includes causing the person alarm or distress. Antisocial behaviour includes speech.
+
+In particular, the Tenant, those living with him/her, and his/her visitors must not:
+make excessive noise. This includes, but is not limited to, the use of televisions, CD players, digital media players, radios and musical instruments and DIY and power tools;
+fail to control pets properly or allow them to foul or cause damage to other people’s property;
+allow visitors to the Let Property to be noisy or disruptive;
+vandalise or damage the Let Property or any part of the common parts or neighbourhood;
+leave rubbish either in unauthorised places or at inappropriate times;
+allow any other person (including children) living in or using the property to cause a nuisance or annoyance to other people by failing to take reasonable steps to prevent this;
+harass any other Tenant, member of his/her household, visitors, neighbours, family members of the Landlord or employees of the Landlord or Agent, or any other person or persons in the house, or neighbourhood, for whatever reason. This includes behaviour due to that person’s race, colour or ethnic origin, nationality, gender, sexuality, disability, age, religion or other belief, or other status;
+In addition, the Tenant, those living with him/her, and his/her visitors must not engage in the following unlawful activities:
+use or carry offensive weapons;
+use, sell, cultivate or supply unlawful drugs or sell alcohol;
+store or bring onto the premises any type of unlicensed firearm or firearm ammunition including any replica or decommissioned firearms.
+use the Let Property or allow it to be used, for illegal or immoral purposes;
+threaten or assault any other Tenant, member of his/her household, visitors, neighbours, family members of the Landlord or employees of the Landlord or Agent, or any other person or persons in the house, or neighbourhood, for whatever reason.
+The particular prohibitions on behaviour listed above do not in any way restrict the general responsibilities of the Tenant.
+
+
+Equality requirements:
+Under the Equality Act 2010, the Landlord must not unlawfully discriminate against the Tenant or prospective Tenant on the basis of their disability, sex, gender reassignment, pregnancy or maternity, race, religion or belief or sexual orientation.
+
+
+Rental discrimination
+
+Under Chapter 5 of the Renters’ Rights Act 2025, the Landlord (or Letting Agent) must not unlawfully discriminate against the Tenant or prospective Tenant on the basis that they have children or receive benefits.
+
+Data Protection
+The Landlord must comply with the requirements of the Data Protection Laws to ensure that the Tenant’s personal information is held securely and only lawfully disclosed.
+
+
+Ending the tenancy
+
+This Tenancy may be ended by:-
+The Tenant giving notice to the Landlord
+The Tenant must give the Landlord at least 28 days’ notice in writing to terminate the tenancy, or shorter period of notice if the Landlord is content to waive the minimum 28 day period. Where the Landlord agrees to waive the notice period, his or her agreement must be in writing. The tenancy will come to an end on the date specified in the notice or, where appropriate, the earlier date agreed between the Tenant and Landlord. To end a joint tenancy, all the Joint Tenants must agree to end the tenancy. One Joint Tenant cannot terminate the joint tenancy on behalf of all Joint Tenants.
+The Landlord giving notice to the Tenant, which is only possible using one of the 18 grounds for eviction set out in schedule 3 of the Act. This can happen either:-
+By the Landlord giving the Tenant a Notice to Leave stating one or more of the eviction grounds, and the Tenant choosing to leave. In this case, the tenancy will come to an end on the day specified in the Notice to Leave, or the day on which the Tenant actually leaves the Let Property, whichever is the later.
+
+or:-
+
+By the Landlord giving the Tenant a Notice to Leave stating one or more of the eviction grounds and then, if the Tenant chooses not to leave on the day after the notice period expires, subsequently obtaining an eviction order from the Tribunal on the stated eviction ground(s). In this case, the tenancy will come to an end on the date specified in the eviction order.
+
+The Landlord can bring the tenancy to an end only if one of the eviction grounds in schedule 3 to the 2016 Act applies.
+If the Landlord serves a Notice to Leave on the Tenant, he or she must specify which eviction ground(s) is being used, and give the reasons why they believe this eviction ground applies.
+
+If the Landlord applies to the Tribunal for an eviction order, the Tribunal will ask the Landlord to provide supporting evidence for any eviction ground(s) being used.
+
+The amount of notice a Landlord must give the Tenant will depend on which eviction ground is being used by the Landlord and how long the Tenant has lived in the Let Property.
+
+The Landlord must give the Tenant 28 days’ notice if, on the day the Tenant receives the Notice to Leave, the Tenant has been entitled to occupy the Let
+Property for six months or less, or if the eviction ground (or grounds) that the Landlord is stating is one or more of the following. The Tenant:
+
+is not occupying the Let Property as his or her only or principal home
+has breached the tenancy agreement
+is in rent arrears for three or more consecutive months
+has a relevant criminal conviction
+has engaged in relevant antisocial behaviour
+has associated with a person who has a relevant conviction or has engaged in antisocial behaviour.
+The Landlord must give the Tenant 84 days’ notice if, on the date the Tenant receives the Notice to Leave, the Tenant has been entitled to occupy the Let Property for over six months and the Notice to Leave does not rely exclusively on one (or more) of the eviction grounds already mentioned in this paragraph.
+The Landlord must secure repossession only by lawful means and must comply with all relevant legislation affecting private residential tenancies.
+
+SCHEDULE 3 to the act – Eviction Grounds
+All eviction grounds are discretionary. This means that the First-tier Tribunal (Housing and Property Chamber) are able to exercise discretion and take into account of the circumstances of a case when deciding whether to grant an eviction or not. The Tribunal can only grant an eviction order where they are satisfied that it is reasonable to do so.
+
+Schedule 3 sets out the 18 grounds under which a Landlord may seek eviction.
+
+The Landlord intends to sell the Let Property for market value within three months of the Tenant ceasing to occupy it.
+
+Let Property to be sold by the mortgage lender.
+
+The Landlord intends to refurbish and this will entail significantly disruptive works to, or in relation to, the Let Property.
+
+The Landlord intends to live in the Let Property as his or her only or principal home.
+
+The Landlord intends to use the Let Property for a purpose other than providing a person with a home.
+
+The Let Property is held for a person engaged in the work of a religious denomination as a residence from which the duties of such a person are to be performed; the Let Property has previously been used for that purpose; and the Let Property is required for that purpose.
+The Tenant is not occupying the Let Property as his or her only or principal home or has abandoned the Let Property.
+
+After the start date of the tenancy, the Tenant is convicted of using, or allowing the use of, the Let Property for an immoral or illegal purpose, or is convicted of an imprisonable offence committed in or in the locality of the Let Property. The application must usually be made within 12 months of the Tenant’s conviction.
+
+A member of the Landlord’s family intends to live in the Let Property as his or her only or principal home.
+The tenancy was entered into on account of the Tenant having an assessed need for community care and the Tenant has since been assessed as no longer having such need.
+The Tenant has breached the tenancy agreement – this excludes the payment of rent.
+
+The Tenant has acted in an antisocial manner to another person and the Tribunal is satisfied that it is reasonable to issue an eviction order given the nature of the behaviour and who it was in relation to or where it occurred. The application must usually be made within 12 months of the antisocial behaviour occurring.
+
+The Tenant is associating in the Let Property with a person who has a relevant conviction or who has engaged in relevant antisocial behaviour. A relevant conviction is a conviction which, if it was the Tenant’s, would entitle the Tribunal to issue an eviction order. Relevant antisocial behaviour means behaviour which, if engaged in by the Tenant, would entitle the Tribunal to issue an eviction order. The application must usually be made within 12 months of the conviction or antisocial behaviour.
+
+Landlord registration has been refused or revoked by a local authority.
+
+House in Multiple Occupation (HMO) license revoked by the local authority.
+
+Overcrowding statutory notice in respect of the Let Property has been served on the Landlord.
+The Tenant is in rent arrears over three consecutive months. In deciding whether it is reasonable to evict, the Tribunal will consider whether the Tenant being in arrears is due to a delay or failure in the payment of a relevant benefit and the extent the landlord has complied with pre-action protocols for rent arrears as set out in the Rent Arrears Pre-Action Requirements (Coronavirus) (Scotland) Regulations 2020 (read alongside section 48 of the Coronavirus (Recovery and Reform) (Scotland) Act 2022).
+The tenancy was granted to an employee and the Tenant is no longer an employee.
+
+The Tenant agrees to remove all of his or her belongings when the Tenancy ends. The Tenant’s belongings may include personal effects, foodstuffs and consumables, belongings, and any other contents brought in to the Let Property by the Tenant.
+
+
+Contents and condition
+The Tenant agrees that the signed Inventory and Record of Condition, [attached as Schedule 1 to this Agreement/ which will be supplied to the Tenant no later than the start date of the tenancy] is a full and accurate record of the contents and condition of the Let Property at the start date of the tenancy. The Tenant has a period of 7 days from the start date of the tenancy (set out above in the ‘start date of the tenancy‘ section) to ensure that the Inventory and Record of Condition is correct and either:
+tell the Landlord of any discrepancies in writing, after which the Inventory and Record of Condition will be amended as agreed between the Landlord and Tenant; or
+take no action, after the 7-day period has expired the Tenant is deemed to be fully satisfied with the Inventory and Record of Condition.
+The Tenant agrees to replace or repair (or, at the option of the Landlord, to pay the reasonable cost of repairing or replacing) any of the contents which are destroyed, damaged, removed or lost during the tenancy, fair wear and tear excepted, where this was caused wilfully or negligently by the Tenant, anyone living with the Tenant or an invited visitor to the Let Property (see clause above on ‘Reasonable care’).
+Items to be replaced by the Tenant will be replaced by items of equivalent value and quality.
+
+Local authority taxes/charges
+
+The Tenant will notify the local authority that they are responsible for paying the council tax and any other associated charges.
+
+Unless exempt, the Tenant will be responsible for payment of any council tax and water and sewerage charges, or any local tax which may replace this. The Tenant will advise the local authority of the start date and end date of the tenancy and apply for any exemptions or discounts that they may be eligible for.
+
+
+Utilities
+The Tenant undertakes to ensure that the accounts for the supply to the Let Property of [gas/electricity/telephone/TV licence/internet/broadband] are entered in his or her name with the relevant supplier. The Tenant agrees to pay promptly all sums that become due for these supplies relative to the period of the tenancy.
+
+The Tenant agrees to make the necessary arrangements with the suppliers to settle all accounts for these services at the end of the tenancy.
+The Tenant has the right to change supplier if he or she pays the energy supplier directly for gas or electricity. This includes if the Tenant has a prepayment meter. The Tenant agrees to inform the Landlord if they choose to change the utilities supplier, and to provide the Landlord with details of the new supplier.
+If the Tenant allows the meter to be changed from or to a pre-payment meter during the tenancy, the Tenant is responsible for the reasonable cost of changing the meter back over at the end of the tenancy, unless the Landlord wishes it to remain.
+
+Alterations
+
+The Tenant agrees not to make any alteration to the Let Property, its fixtures or fittings, nor to carry out any internal or external decoration without the prior written consent of the Landlord.
+
+Any request for adaptations, auxiliary aids or services under section 37 of the Equality Act 2010 or section 52 of the Housing (Scotland) Act 2006 must be made in writing to the Landlord and any other owners of the common parts, where appropriate. Consent for alterations requested under this legislation should not be unreasonably withheld. If no consent is given for the adaptations you may appeal to the Tribunal in relation to section 52 (or sheriff court in relation to section 37) within 6 months of being notified of the decision. Before doing this, you may find it helpful to discuss your circumstance with your local Citizens Advice Bureau, Shelter Scotland or the local authority for the area where the Let Property is situated.
+
+
+Common parts
+In the case of a flatted Let Property, or any other Let Property having common parts the Tenant agrees, in conjunction with the other proprietors / occupiers, to sweep and clean the common stairway and to co-operate with other proprietors/properties in keeping the garden, back green or other communal areas clean and tidy.
+
+
+Private garden
+The Tenant will maintain the garden in a reasonable manner.
+
+
+Roof
+The Tenant is not permitted to access the roof without the Landlord’s written consent, except in the case of an emergency.
+
+Bins and recycling
+The Tenant agrees to dispose of or recycle all rubbish in an appropriate manner and at the appropriate time. Rubbish must not be placed anywhere in the common stair
+at any time. The Tenant must take reasonable care to ensure that the rubbish is properly bagged or recycled in the appropriate container. If rubbish is normally collected from the street, on the day of collection it should be put out by the time specified by the local authority. Rubbish and recycling containers should be returned to their normal storage places as soon as possible after it has been collected. The Tenant must comply with any local arrangements for the disposal of large items.
+
+
+Storage
+Nothing belonging to the Tenant or anyone living with the Tenant or a visitor may be left or stored in the common stair if it causes a fire or safety hazard, or nuisance or annoyance to neighbours.
+
+
+Dangerous substances including liquid petroleum gas
+The Tenant agrees to the normal and safe storage of any petroleum and/or gas, including liquid petroleum gas, for garden appliances (mowers etc.), barbecues or other commonly used household goods or appliances. The Tenant must not store, keep or bring into the Let Property or any store, shed or garage any other flammable liquids, explosives or explosive gases which might reasonably be considered to be a fire hazard or otherwise dangerous to the Let Property or its occupants or the neighbours or the neighbour’s property.
+
+
+Pets
+The Tenant will not keep any animals or pets in the Let Property without the prior written consent of the Landlord. Any pet (where permitted) will be kept under supervision and control to ensure that it does not cause deterioration in the condition of the Let Property or common areas, nuisance either to neighbours or in the locality of the Let Property.
+
+Smoking
+The Tenant agrees not to smoke, or to permit visitors to smoke tobacco or any other substance, in the Let Property, without the prior written consent of the Landlord.
+
+The Tenant will not smoke in stairwells or any other common parts.
+
+Add any additional tenancy terms here
+
+
+The guarantor
+The Guarantor guarantees all payments of rent, any other obligations under this Agreement, and any other payments due to the Landlord which the Tenant is required to pay under this Agreement. The liability of the Guarantor continues in respect of any payment due but not paid even after the termination of this Agreement or any alteration to this Agreement.
+
+Guarantor 1
+Name(s) of Tenant(s) for whom Guarantor 1 will act as Guarantor
+
+Guarantor 1 Signature
+
+Guarantor Full Name (Block Capitals)
+
+Guarantor Address
+
+Date:
+
+
+Guarantor 2
+Name(s) of Tenant(s) for whom Guarantor 2 will act as Guarantor
+
+Guarantor 2 Signature
+
+Guarantor Full Name (Block Capitals)
+
+Guarantor Address
+
+Date:
+
+
+
+Guarantor 3
+Name(s) of Tenant(s) for whom Guarantor 3 will act as Guarantor
+
+Guarantor 3 Signature
+
+Guarantor Full Name (Block Capitals)
+
+Guarantor Address
+
+Date:
+
+
+Guarantor 4
+Name(s) of Tenant(s) for whom Guarantor 4 will act as Guarantor
+
+Guarantor 4 Signature
+
+Guarantor Full Name (Block Capitals)
+
+Guarantor Address
+
+Date:
+
+
+Guarantor 5
+Name(s) of Tenant(s) for whom Guarantor 5 will act as Guarantor
+
+Guarantor 5 Signature
+
+Guarantor Full Name (Block Capitals)
+
+Guarantor Address
+
+Date:
+
+
+
+Declarations
+In signing this Agreement and taking entry to the Let Property, the Tenant confirms that he or she:
+has made full and true disclosure of all information sought by the Landlord or Letting Agent in connection with the granting of this tenancy;
+has not knowingly or carelessly made any false or misleading statements (whether written or oral) which might affect the Landlord's decision to grant the tenancy; and
+has read and understood all of the terms of this Agreement including the accompanying legal commentary.
+
+Tenant 1 Signature
+
+Tenant Full Name (Block Capitals)
+
+Tenant Address
+
+Date:
+
+
+Tenant 2 Signature
+
+Tenant Full Name (Block Capitals)
+
+Tenant Address
+
+Date:
+
+
+
+Tenant 3 Signature
+
+Tenant Full Name (Block Capitals)
+
+Tenant Address
+
+Date:
+
+
+
+Tenant 4 Signature
+
+Tenant Full Name (Block Capitals)
+
+Tenant Address
+
+Date:
+
+
+
+Tenant 5 Signature
+
+Tenant Full Name (Block Capitals)
+
+Tenant Address
+
+Date:
+
+
+
+Landlord Signature
+
+Landlord Full Name (Block Capitals)
+
+Landlord Address
+
+Date:
+
+
+
+Landlord Signature
+
+Landlord Full Name (Block Capitals)
+
+Landlord Address
+
+Date:
+
+
+
+Private residential tenancies are not subject to the Requirements of Writing (Scotland) Act 1995, so this Agreement can be ‘signed’ by the Tenant(s) and Landlord(s) typing their names into the electronic document and sending it by email if all parties agree to this. A physical copy can be signed instead if this is preferred.

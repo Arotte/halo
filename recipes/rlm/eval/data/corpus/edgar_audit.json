@@ -1,0 +1,42 @@
+{
+  "dev": {
+    "exhibits": 36,
+    "filings": 25,
+    "issuer_family_ciks": 26,
+    "first_filed": "2026-11-23",
+    "last_filed": "2026-12-02",
+    "mini_tokens": 1176290,
+    "bytes": 5216850
+  },
+  "test": {
+    "exhibits": 32,
+    "filings": 28,
+    "issuer_family_ciks": 30,
+    "first_filed": "2026-11-23",
+    "last_filed": "2026-12-02",
+    "mini_tokens": 1143630,
+    "bytes": 5157490
+  },
+  "fresh": {
+    "exhibits": 51,
+    "filings": 41,
+    "issuer_family_ciks": 42,
+    "first_filed": "2026-12-03",
+    "last_filed": "2026-12-07",
+    "mini_tokens": 1229213,
+    "bytes": 5591876
+  },
+  "audit": {
+    "all_source_hashes_verified": true,
+    "exact_cross_split_duplicates": 0,
+    "shared_accessions": 0,
+    "shared_issuer_family_ciks": 0,
+    "maximum_cross_split_shingle_sketch_similarity": 0.5104,
+    "most_similar_pair": [
+      "edgar-0001493152-26-053650-20bd98cd7d6a",
+      "edgar-0001493152-26-054051-346544c76e75"
+    ],
+    "manifest_sha256": "a7d6193f73a268ed0921e2490ad054ac1a0fa1ad0a32a5131b373ff05e9d5074",
+    "tokenizer_sha256": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6"
+  }
+}

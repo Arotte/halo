@@ -1,0 +1,92 @@
+{
+  "oolong_trec_coarse": {
+    "credit": "Bertsch et al., OOLONG",
+    "source": "https://huggingface.co/datasets/oolongbench/oolong-synth",
+    "license": "MIT (dataset card)",
+    "split": "validation, trec_coarse",
+    "selection": "Ten questions at each of 1,024, 2,048, 4,096, 8,192 and 16,384 upstream tokens.",
+    "scoring": "Official OOLONG answer-type-aware scorer; numeric answers use numeric closeness, other answers use the upstream comparison.",
+    "reference": "https://github.com/abertsch72/oolong"
+  },
+  "oolong_pairs": {
+    "credit": "Zhang, Kraska and Khattab, OOLONG-Pairs; OOLONG authors for context",
+    "source": "https://huggingface.co/datasets/mit-oasys/oolong-pairs",
+    "license": "MIT (dataset cards)",
+    "split": "official 8,192-token pair file joined to OOLONG validation",
+    "selection": "All 20 question templates and complete pairs, first TREC validation window at 8,192 tokens. The exact membership of the 496 pairs for Q1 independently verifies the context join.",
+    "scoring": "Set precision, recall and F1 on normalized user ID pairs.",
+    "reference": "https://huggingface.co/datasets/mit-oasys/oolong-pairs"
+  },
+  "s_niah": {
+    "credit": "Hsieh et al., NVIDIA RULER; Hugging Face Lighteval pre-generation",
+    "source": "https://huggingface.co/datasets/lighteval/RULER-8192-Qwen-3",
+    "license": "NVIDIA generator Apache-2.0. The pre-generation card declares no data license; real essays have separate rights. Retain inputs locally or rehydrate.",
+    "split": "pre-generated niah_single_1 and niah_single_2",
+    "selection": "25 single-key, single-value prompts each at 8,192 upstream Qwen-3 tokens. Single_1 uses synthetic noise. Single_2 uses the upstream essay haystack. IDs select published generator outputs deterministically.",
+    "scoring": "RULER single-needle recall for the expected value.",
+    "reference": "https://github.com/NVIDIA/RULER/tree/db43f92ff634bbce1c33d1fb15858aec4bba509a"
+  },
+  "cuad": {
+    "credit": "Hendrycks et al., The Atticus Project, CUAD v1",
+    "source": "https://github.com/TheAtticusProject/cuad",
+    "license": "CC BY 4.0",
+    "split": "official contract-level test.json in data.zip",
+    "selection": "50 of 102 contracts, ten declared clause types per contract; 500 questions. Original half-open character spans and explicit empty answers preserved.",
+    "scoring": "Match predicted and reference spans one-to-one with character-offset Jaccard >= 0.5; pool counts into span F1 and report recall by type.",
+    "reference": "https://www.atticusprojectai.org/cuad"
+  },
+  "contractnli": {
+    "credit": "Koreeda and Manning; Hitachi America, Ltd., ContractNLI",
+    "source": "https://stanfordnlp.github.io/contract-nli/",
+    "license": "CC BY 4.0 under original dataset terms",
+    "split": "official contract-nli/test.json",
+    "selection": "100 document-hypothesis pairs stratified as 34 entailment, 33 contradiction, 33 not mentioned; class-balanced diagnostic, different from upstream prevalence.",
+    "scoring": "Three-way accuracy; original evidence-span indices are resolved to half-open character offsets.",
+    "reference": "https://stanfordnlp.github.io/contract-nli/"
+  },
+  "unfair_tos": {
+    "credit": "Chalkidis et al., LexGLUE; Lippi et al., CLAUDETTE corpus",
+    "source": "https://huggingface.co/datasets/coastalcph/lex_glue",
+    "license": "CC BY 4.0 (LexGLUE card)",
+    "split": "unfair_tos/test",
+    "selection": "200 sentence rows sampled by stable source ID from the 1,607-row split. Preserve empty label lists and multiple labels.",
+    "scoring": "Multilabel micro and macro F1 over the eight upstream classes.",
+    "reference": "https://github.com/coastalcph/lex-glue"
+  },
+  "ifeval": {
+    "credit": "Zhou et al., Google Research, IFEval",
+    "source": "https://github.com/google-research/google-research/tree/master/instruction_following_eval",
+    "license": "Apache-2.0 (Google Research)",
+    "split": "official input_data.jsonl",
+    "selection": "300 official instruction prompts. Join on source key, preserving instruction IDs and keyword arguments for strict and loose evaluation.",
+    "scoring": "Use instruction_following_eval.evaluation_main with original key, prompt, instruction_id_list and kwargs joined by id; supply prompt/response pairs to the official scorer.",
+    "reference": "https://github.com/google-research/google-research/tree/master/instruction_following_eval"
+  },
+  "mmlu_pro": {
+    "credit": "Wang et al., TIGER-Lab, MMLU-Pro",
+    "source": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
+    "license": "MIT (dataset card); upstream questions keep original terms",
+    "split": "test",
+    "selection": "300 by even subject allocation (21 or 22 per subject), deterministic within subject. Upstream option order retained; annotated reasoning excluded.",
+    "scoring": "Multiple-choice letter or zero-based index accuracy. Subject-balanced subset, not a full benchmark result.",
+    "reference": "https://github.com/TIGER-AI-Lab/MMLU-Pro"
+  },
+  "gsm8k": {
+    "credit": "Cobbe et al., OpenAI, GSM8K",
+    "source": "https://github.com/openai/grade-school-math",
+    "license": "MIT, Copyright 2021 OpenAI",
+    "split": "main test.jsonl",
+    "selection": "300 original test questions; numeric solutions copied from the final delimiter. No worked solutions appear in inputs.",
+    "scoring": "Exact numeric final answer, canonicalizing thousands separators.",
+    "reference": "https://github.com/openai/grade-school-math"
+  },
+  "bfcl": {
+    "credit": "Patil et al., Berkeley Function Calling Leaderboard",
+    "source": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard",
+    "license": "Apache-2.0 (release card)",
+    "split": "BFCL v3 single-turn Python AST",
+    "selection": "75 each of simple, multiple, parallel and parallel_multiple. Possible answers from the matching release joined by ID.",
+    "scoring": "Use the upstream BFCL AST checker for its category, not plain string match. Native BFCL question and function schema are retained.",
+    "reference": "https://github.com/ShishirPatil/gorilla/tree/main/berkeley-function-call-leaderboard"
+  }
+}

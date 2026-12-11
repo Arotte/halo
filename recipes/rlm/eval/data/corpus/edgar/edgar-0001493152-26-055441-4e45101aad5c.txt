@@ -1,0 +1,131 @@
+Exhibit 10.1
+
+Execution Version
+
+Settlement Agreement
+
+This Settlement Agreement (this “ Agreement ”) is entered into as of November 30, 2026 (the “ Effective Date ”) by and between Aegis Capital Corp. , a New York corporation (“ Aegis ”), and Kustom Entertainment, Inc. , a Nevada corporation (the “ Company ”). Aegis and the Company are each a “ Party ” and, collectively, the “ Parties .”
+
+1. | Recitals
+
+1.1. Underwriting Agreement; ROFR . Aegis and the Company are parties to that certain Underwriting Agreement dated February 13, 2025 (the “ Underwriting Agreement ”). Section 5.15 of the Underwriting Agreement grants Aegis a 36-month right of first refusal, covering public offerings, private placements, convertible debt, equity lines, and other financings (the “ ROFR ”).
+
+1.2. Prior Dispute over ROFR . A previous dispute arose between the Parties concerning the Company’s entry in September 2025 into a Senior Secured Convertible Note financing and a committed equity line of credit (the “ ELOC ”) (collectively, the “September 2025 Transactions”), which Aegis contended violated the ROFR.
+
+1.3. January 2026 Settlement Agreement. The Parties resolved their dispute over the September 2025 Transactions by entering into the Settlement Agreement dated January 15, 2026 (the “ January 2026 Settlement Agreement ”), under which the Parties agreed that Section 5.15 of the Underwriting Agreement remained in full force and effect and that future financings remained subject to the ROFR except as expressly provided therein. The Company also agreed pursuant to Section 3.1 of the January 2026 Settlement Agreement to pay Aegis four percent (4%) of future gross proceeds raised under the ELOC through February 14, 2028 (the “ELOC Fees ”).
+
+1.4. TFL Acquisition. The Company has entered into an agreement to acquire TFL, LLC (the “ TFL Acquisition ”).
+
+1.5. Proposed Offering. The Company is pursuing an offering of securities to fund the TFL Acquisition, including as set forth in a draft registration statement on Form S-1 confidentially submitted to the SEC on September 24, 2026, the terms and structure of which remain under development and continue to evolve (the “ Proposed Offering ”). The Company has sought to involve and engage other investment banks, including Roth Capital Partners LLC (“ Roth ”) and Rodman & Renshaw LLC (“ Rodman ”), to advise on, structure, market, underwrite, and/or execute the Proposed Offering.
+
+1.6. Aegis’s Notice of Breach . By letter dated November 17, 2026 (the “ Notice of Breach ”), Aegis asserted that the Company’s engagements of Roth and Rodman, and related conduct concerning the Proposed Offering, breached Section 5.15 of the Underwriting Agreement and Section 4.1 of the January 2026 Settlement Agreement (the “ Dispute ”). The Company disputes Aegis’s allegations, denies that it is in breach of the Underwriting Agreement, the ROFR or the January 2026 Settlement Agreement, and further denies liability to Aegis.
+
+1.7. Purpose. The Parties desire to compromise and resolve the Dispute (including all claims asserted or that could have been asserted in the Notice of Breach), permit the Company to proceed with the Permitted Financings (as defined herein), and provide for Aegis’s forbearance from enforcing the ROFR with respect to the Permitted Financings during the Tolling Period, the tolling of the ELOC Fees during the Tolling Period, and for the termination of the ROFR and the ELOC Fees upon Aegis’s receipt of the Settlement Amount and the Legal Fee Payment in full, on the terms and subject to the conditions set forth in this Agreement, without any admission of liability or wrongdoing.
+
+NOW, THEREFORE , in consideration of the mutual covenants herein and for other good and valuable consideration, the Parties agree as follows:
+
+2. | Settlement Payments.
+
+2.1 Payments to Aegis. In full and final settlement of the Dispute, and in consideration of Aegis’s forbearance under Section 3.1 and, upon payment in full, the termination of the ROFR under Section 3.3, (a) the Company shall pay to Aegis $2,500,000 (the “Settlement Amount”), to be paid in installments pursuant to Sections 2.2 and 2.4 below, and (b) the Company shall pay an additional $50,000 toward Aegis’s legal fees (the “Legal Fee Payment”). No payment under this Agreement shall be subject to any set-off, deduction, counterclaim, defense or reduction of any kind. Aegis’s remedies for any failure by the Company to make a payment when due are limited to those set forth in Section 3.5. All amounts paid under this Agreement are non-refundable and shall be retained by Aegis or its legal counsel, as applicable, in all circumstances, including upon the occurrence of a Tolling Termination Event, and no such amount shall be credited against or reduce any fee, compensation, damages or other amount payable to Aegis under the ROFR, the Underwriting Agreement or the January 2026 Settlement Agreement.
+
+2.2 Payment Schedule. The Company shall pay the Settlement Amount pursuant to the following schedule: (a) $400,000 of the Settlement Amount, together with the Legal Fee Payment, no later than November 30, 2026; (b) $850,000 of the Settlement Amount no later than December 15, 2026; and (c) the remaining $1,250,000 of the Settlement Amount (the “Final Payment”) no later than the earlier of (i) February 15, 2027; (ii) the closing of any Capital Raise as a result of which the aggregate Gross Proceeds of all Capital Raises closed on or after the Effective Date, whether in one or more transactions, exceed $5,000,000; and (iii) the closing of the TFL Acquisition. If the Final Payment becomes due under clause (ii) or (iii), the Final Payment, together with any other unpaid portion of the Settlement Amount, shall be paid to Aegis from the flow of funds at such closing. “Capital Raise” means any issuance or sale by the Company or any of its subsidiaries of equity securities, securities convertible into or exercisable or exchangeable for equity securities, or debt, and any other financing or capital-raising transaction of any kind, whether public or private and whether in one or more closings, tranches or draws, including, without limitation, the Proposed Offering, any draw under the ELOC or any other equity line or at-the-market program (except to the extent the proceeds of such draws are used to fund the payments actually paid to Aegis under this Section or to replenish Company funds actually used for such purposes), any exercise of warrants or other rights for cash, and any loan, note or credit facility, including any replacement or refinancing of TFL’s revolving credit facility. “Gross Proceeds” means all cash proceeds received by or for the account of the Company or any of its subsidiaries from a Capital Raise, without deduction for fees, expenses, commissions or other costs of any kind.
+
+2.3 Payment Method. All payments shall be made by same-day wire per Aegis’s written instructions. Time is of the essence with respect to each payment required by this Agreement, no notice of nonpayment shall be required, and no grace or cure period shall apply to any such payment other than the three (3) business day period provided in Section 3.1 for the Final Payment due on February 15, 2027.
+
+2.4 Payment from Flow of Funds at the TFL Closing. Until the Settlement Amount and the Legal Fee Payment have been paid in full, the Company shall cause the flow of funds for the closing of the TFL Acquisition, and for any financing that closes concurrently with it to fund the TFL Acquisition (each, a “TFL Closing Financing”), to provide for payment to Aegis, directly from the proceeds at such closing, and before any proceeds are released to the Company, of the entire unpaid balance of the Settlement Amount and the Legal Fee Payment, whether or not then due under Section 2.2.
+
+3. | Forbearance; Termination of ROFR Upon Full Payment; ELOC Fees
+
+3.1 Tolling of ROFR Enforcement. Subject to the Company’s compliance with Section 2, Aegis agrees to forbear from enforcing the ROFR with respect to the Permitted Financings from the Effective Date until the earlier of (i) Aegis’s receipt of the Settlement Amount and the Legal Fee Payment in full and (ii) the occurrence of a Tolling Termination Event (the “Tolling Period”). A “Tolling Termination Event” means (x) the Company’s failure to pay any amount when due under this Agreement (a “Payment Default”), except that a failure to pay the Final Payment when due on February 15, 2027 under Section 2.2(c)(i) shall be a Payment Default only if it continues for three (3) business days after such date (and no such period shall apply to any other payment, including the Final Payment if it becomes due under Section 2.2(c)(ii) or (iii)), or (y) the closing of the TFL Acquisition or any TFL Closing Financing without the payment to Aegis required by Section 2.4. Upon a Tolling Termination Event, the Tolling Period shall end automatically, without notice, and Aegis shall have the election provided in Section 3.5. The end of the Tolling Period shall not entitle the Company to the return of any amount previously paid under this Agreement. The ROFR is not released, waived, suspended or terminated by this Agreement and remains in full force and effect, except as expressly provided in this Section 3.1 and in Sections 3.3 and 3.5. The term of the ROFR, and any statute of limitations or other time limit applicable to any claim of Aegis with respect to the ROFR, shall be tolled during the Tolling Period.
+
+3.2. Permitted Financings . During the Tolling Period, and provided that the Company makes each payment required by Section 2 when due (subject to the cure period provided in Section 3.1), the Company may solicit, negotiate, engage, and proceed with Rodman or any other bank or financing source selected by the Company to advise, arrange, market, underwrite, place, syndicate, finance, refinance, or otherwise facilitate any aspect of: (a) the Proposed Offering; (b) any replacement or refinancing of TFL’s revolving credit facility following the closing of the TFL Acquisition; (c) any other financing relating to TFL or the TFL Acquisition; and (d) any financing used by the Company to make the payments required by Section 2 or to replenish Company funds used to make such payments, including, without limitation, any draws made against the ELOC (the foregoing items (a) through (d), collectively, the “ Permitted Financings ”). Aegis shall not claim that a Permitted Financing that closes during the Tolling Period, and in connection with which the payment required by Section 2.4 (if any) is made in full under the terms set forth in this Agreement, violates the ROFR. For the avoidance of doubt, each Permitted Financing (with the exception of those set forth in subsection (d) above) remains subject to the ELOC Fees to the extent provided in the January 2026 Settlement Agreement and Sections 3.3 and 3.4 hereof, and nothing in this Section 3.2 limits Aegis’s rights with respect to any financing that is not a Permitted Financing or that closes after the end of the Tolling Period.
+
+3.3 Termination of ROFR and ELOC Fees Upon Full Payment. Upon Aegis’s receipt, in immediately available funds, of the Settlement Amount and the Legal Fee Payment in full, Aegis’s rights under the ROFR and to the ELOC Fees (including the Tolled ELOC Fees) shall terminate and be of no further force or effect, without any further action by either Party. Until such receipt, the ROFR shall remain in full force and effect, subject only to Aegis’s forbearance under Section 3.1 and to Section 3.5. The termination of the ROFR shall not affect any obligation of the Company under the January 2026 Settlement Agreement (other than the obligation to pay the ELOC Fees), all of which shall survive.
+
+3.4 Tolling and Waiver of ELOC Fees; January 2026 Settlement Agreement. During the Tolling Period, the Company’s obligation to pay the ELOC Fees shall be tolled, and no ELOC Fee shall be payable on gross proceeds raised under the ELOC during the Tolling Period (the ELOC Fees so tolled, the “Tolled ELOC Fees”). Upon Aegis’s receipt of the Settlement Amount and the Legal Fee Payment in full, the Tolled ELOC Fees shall be waived and shall not be payable, and the Company’s obligation to pay ELOC Fees on gross proceeds raised thereafter shall terminate, in each case without any catch-up payment. If Aegis makes the ROFR Election under Section 3.5, the Tolled ELOC Fees shall become due and payable within five (5) business days after the end of the Tolling Period, and the ELOC Fees shall be payable thereafter in accordance with the January 2026 Settlement Agreement. If Aegis makes the Damages Election under Section 3.5, the ELOC Fees, including the Tolled ELOC Fees, shall remain tolled pending Aegis’s receipt of the amounts due under Section 3.5(b), and shall be waived and terminate as provided in this Section 3.4 upon such receipt in full. Except as provided in this Section 3.4 and in Section 3.3, nothing in this Agreement amends, suspends, waives, reduces or releases the Company’s obligations under the January 2026 Settlement Agreement, including its obligations to deliver the notices, statements and reconciliations required by Section 3 thereof, all of which remain in full force and effect. The ELOC Fees are in addition to, and shall not be credited against, the Settlement Amount or the Legal Fee Payment.
+
+3.5 Aegis’s Election upon a Tolling Termination Event. Upon a Tolling Termination Event, Aegis may elect, by written notice to the Company given within thirty (30) days after the Tolling Termination Event, either, but not both, of the following, as its sole and exclusive remedy for the Company’s failure to make the payments required by Section 2: (a) to retain the ROFR and terminate the Tolling Period, in which case the ROFR shall be in full force and effect from the end of the Tolling Period without any further action by Aegis, Aegis may enforce the ROFR with respect to any financing that has not then closed, including any Permitted Financing, the ELOC Fees shall be payable as provided in Section 3.4, and the Company shall have no obligation to pay any unpaid portion of the Settlement Amount (the “ROFR Election”); or (b) to terminate the ROFR, in which case the ROFR shall be deemed to have terminated as of the end of the Tolling Period, the entire unpaid balance of the Settlement Amount shall become due and payable, and Aegis may recover such balance as damages (the “Damages Election”). If Aegis does not give such notice within such period, Aegis shall be deemed to have made the ROFR Election. In no event shall Aegis be entitled both to retain the ROFR and to recover any unpaid portion of the Settlement Amount.
+
+4. | Public Company Matters; Confidentiality
+
+4.1 Regulatory Disclosure. The Parties acknowledge that the Company may be required to disclose this Agreement and/or its material terms to comply with federal securities laws, stock exchange rules, auditor requests, or similar obligations. The Company shall (to the extent reasonably practicable and permitted by law) provide Aegis with a draft of any proposed Form 8-K, periodic report, or press release that discloses this Agreement at least two (2) business days before filing or publication for Aegis’s good-faith comments, which the Company shall consider in good faith; provided that nothing herein shall delay any disclosure required by applicable law or stock exchange rule.
+
+4.2 Confidentiality. Subject to Section 4.1, each Party shall keep the negotiations of this Agreement and any non-public information received from the other confidential, and shall not disclose such information except to its directors, officers, employees, auditors, financing sources, advisors, and counsel who have a need to know and are bound by confidentiality obligations, or as required by law, regulation, legal process, or stock exchange rules.
+
+4.3 No Admission. This Agreement reflects a compromise of disputed claims and no Party admits liability or wrongdoing.
+
+5. | Releases
+
+5.1 Release by Aegis. In exchange for the good and valuable consideration described herein, and effective only upon Aegis’s receipt of the Settlement Amount and the Legal Fee Payment in full, Aegis, on behalf of itself and any and all of its parents, subsidiaries, members, affiliates, past and current officers, directors, shareholders, employees, agents, attorneys, successors, predecessors, and assigns, hereby releases and forever discharges the Company and its present and former parents, subsidiaries, members, affiliates, past and current officers, directors, shareholders, employees, agents, attorneys, successors, predecessors, and assigns from any and all claims, demands, causes of action, judgments, liabilities or other obligations arising out of or relating to the Dispute, the ROFR, the ELOC Fees, the Proposed Offering or any other Permitted Financing, including with respect to the matters asserted in the Notice of Breach; provided , however, that nothing herein shall be construed as restricting or releasing (i) any claims to enforce or arising from a breach of this Agreement, (ii) claims arising after the Effective Date, (iii) any rights or claims under the January 2026 Settlement Agreement, except as provided in Sections 3.3 and 3.4, or (iv) any claims arising from any financing that is not a Permitted Financing or that closes after the end of the Tolling Period (other than following a Damages Election).
+
+5.2 Release by the Company. In exchange for the good and valuable consideration described herein, the Company, on behalf of itself and any and all of its parents, subsidiaries, members, affiliates, past and current officers, directors, shareholders, employees, agents, attorneys, successors, predecessors, and assigns, hereby releases and forever discharges Aegis and its present and former parents, subsidiaries, members, affiliates, past and current officers, directors, shareholders, employees, agents, attorneys, successors, predecessors, and assigns from any and all claims, demands, causes of action, judgments, liabilities or other obligations, whether known or unknown, asserted or unasserted, arising out of or relating to the Dispute, the ROFR, the ELOC Fees, the Proposed Offering or any other Permitted Financing, Underwriting Agreement and the January 2026 Settlement Agreement, including with respect to the matters asserted in the Notice of Breach; provided , however, that nothing herein shall be construed as restricting or releasing any claims (i) to enforce or arising from a breach of this Agreement or (ii) arising after the Effective Date.
+
+6. | Representations and Warranties; Authority
+
+Each Party represents and warrants to the other that: (a) it is duly organized and in good standing; (b) it has full power and authority to execute, deliver, and perform this Agreement; (c) this Agreement has been duly authorized by all necessary action and constitutes a legal, valid, and binding obligation enforceable against such Party; (d) it has not assigned any claim released herein; and (e) in the case of the Company, it has substantially complied with its obligations under Section 3 of the January 2026 Settlement Agreement, and all ELOC Fees due and payable as of the Effective Date have been paid in full.
+
+7. | Covenants
+
+7.1 Non-Interference and Cooperation. During the Tolling Period, and for so long as the Company is in compliance with Section 2, Aegis shall not hinder, delay, or otherwise interfere with the Company, Rodman (or any other banking firm that the Company shall reasonably require in order to consummate a Permitted Financing), the TFL Acquisition, the Proposed Offering or any other Permitted Financing. Aegis shall provide such reasonable cooperation, at no cost or liability to Aegis, as may be applicable to the orderly execution and closing of the Proposed Offering or any other Permitted Financing, and Aegis shall execute such consents or confirmations as are reasonably requested to evidence its forbearance under Section 3.1. Nothing in this Section 7.1 limits Aegis’s exercise of its rights under this Agreement or the January 2026 Settlement Agreement or, upon the occurrence of a Tolling Termination Event, under the ROFR.
+
+7.2 Further Assurances. Each Party shall execute and deliver such further documents and take such further actions as reasonably necessary to carry out the intent of this Agreement.
+
+7.3 Notice of the TFL Closing. Until the Settlement Amount and the Legal Fee Payment have been paid in full, the Company shall notify Aegis in writing of the expected closing date of the TFL Acquisition and of each TFL Closing Financing no later than two (2) business days before such closing, and shall deliver to Aegis the closing flow of funds memorandum for such closing or such other documentation sufficient to show the anticipated payment required by Section 2.4, before such closing. For the avoidance of doubt, Aegis’s approval of such flow of funds memorandum shall not be a required condition with respect to such closing.
+
+7.4 Financing Engagement Agreements . Until the Settlement Amount and the Legal Fee Payment have been paid in full, the Company shall cause each engagement letter, placement agency agreement, underwriting agreement or other agreement with any bank, placement agent, underwriter or other financial intermediary engaged for any TFL Closing Financing (each, a “Financing Engagement Agreement”) to include an agreement by such party to pay, or to instruct the applicable settlement, closing or escrow agent to pay, to Aegis directly from the flow of funds at the closing of such TFL Closing Financing all amounts payable to Aegis under Section 2.4 before any proceeds are released to the Company. With respect to any Financing Engagement Agreement entered into before the Effective Date, the Company shall use commercially reasonable efforts to cause such agreement to be amended or updated to include such provisions before the closing of any TFL Closing Financing thereunder. The Company shall deliver to Aegis a copy of each Financing Engagement Agreement (which may be redacted as to economic terms that do not relate to Aegis) promptly upon its execution and in any event before the closing of the applicable TFL Closing Financing, and shall not amend or waive such provisions in a manner that would reasonably be expected to impair payment of the amounts required by Section 2.4 without Aegis’s prior written consent.
+
+8. | Notices
+
+All notices shall be in writing and deemed given when (i) delivered by hand, (ii) sent by nationally recognized overnight courier, or (iii) sent by email (with confirmation of transmission) followed by courier, in each case to the addresses below (or as updated by notice):
+
+If to Aegis:
+
+Aegis Capital Corp.
+
+[***]
+
+with a copy (which shall not constitute notice) to:
+
+Kaufman & Canoles, P.C.
+
+[***]
+
+If to the Company:
+
+Kustom Entertainment, Inc.
+
+[***]
+
+with a copy (which shall not constitute notice) to:
+
+Sullivan & Worcester LLP
+
+[***]
+
+9. | Miscellaneous
+
+9.1 Governing Law; Forum; Jury Waiver. This Agreement shall be governed by the laws of the State of New York (without regard to conflicts rules). The Parties irrevocably submit to the exclusive jurisdiction of the state and federal courts located in New York County, New York, and waive any right to a jury trial.
+
+9.2 Assignment. Neither Party may assign this Agreement without the other Party’s prior written consent, except in connection with a merger, consolidation, or sale of substantially all assets or business.
+
+9.3 Entire Agreement; Amendments. This Agreement constitutes the entire agreement of the Parties with respect to the subject matter and supersedes prior discussions with respect to such subject matter; provided that the Underwriting Agreement and the January 2026 Settlement Agreement remain in full force and effect except as expressly provided herein. This Agreement may be amended only by a written instrument executed by both Parties.
+
+9.4 Severability. If any provision is held invalid or unenforceable, the remainder shall remain in full force, and the provision shall be enforced to the maximum extent permitted.
+
+9.5 Counterparts; E-Signatures. This Agreement may be executed in counterparts, including by electronic signatures and PDFs, each deemed an original and together one instrument.
+
+9.6 Headings; Construction. Headings are for convenience only and shall not affect interpretation. The Parties have participated jointly in drafting; no presumption shall arise against either Party.
+
+9.7 Attorneys’ Fees and Costs. With the exception of the Legal Fee Payment as set forth herein, each Party shall bear its own attorneys’ fees and costs arising out of or related to the Dispute and the negotiation of this Agreement; provided that in any action to enforce this Agreement, the prevailing Party shall be entitled to recover its reasonable attorneys’ fees and costs.
+
+9.8 No Third-Party Beneficiaries. Except as expressly stated, there are no third- party beneficiaries.
+
+9.9 Specific Performance. The Company acknowledges that a breach of Section 7.3 or Section 7.4 would cause Aegis irreparable harm for which money damages would be inadequate, and that Aegis shall be entitled to injunctive relief and specific performance in addition to any other remedies, without the posting of any bond.
+
+[Balance of Page Intentionally Left Blank;
+
+Signatures on Next Page]
+
+IN WITNESS WHEREOF , the Parties have executed this Agreement as of the Effective Date.
+
+AEGIS CAPITAL CORP. By: | /s/ Robert Eide Name: | Robert Eide Its: | Chief Executive Officer KUSTOM ENTERTAINMENT, INC. By: | /s/ Stanton E. Ross Name: | Stanton E. Ross Its: | Chief Executive Officer
