@@ -26,6 +26,11 @@ def _z_norm(rewards: np.ndarray) -> np.ndarray:
     return (rewards - np.mean(rewards)) / (reward_std + STD_EPS)
 
 
+def _mean_center(rewards: np.ndarray) -> np.ndarray:
+    # No spread divisor: a near-tie group (a turn-cost difference alone) stays small instead of reaching full scale.
+    return rewards - np.mean(rewards)
+
+
 def _minmax(rewards: np.ndarray) -> np.ndarray:
     reward_min, reward_max = np.min(rewards), np.max(rewards)
     if reward_max == reward_min:
@@ -55,6 +60,7 @@ def _robust(rewards: np.ndarray) -> np.ndarray:
 
 GROUP_ADVANTAGE_METHODS: dict[str, Callable[[np.ndarray], np.ndarray]] = {
     "z_norm": _z_norm,
+    "mean_center": _mean_center,
     "minmax": _minmax,
     "quantile_norm": _quantile_norm,
     "quantile_uniform": _quantile_uniform,

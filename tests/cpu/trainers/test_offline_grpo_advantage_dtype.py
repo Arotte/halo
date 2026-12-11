@@ -9,13 +9,14 @@ import torch
 
 from halo.trainers.grpo.objective.advantages import STD_EPS, compute_group_advantages, group_relative_advantages
 
-METHODS = ["z_norm", "minmax", "quantile_norm", "quantile_uniform", "robust"]
+METHODS = ["z_norm", "mean_center", "minmax", "quantile_norm", "quantile_uniform", "robust"]
 
 # Distinct rewards in ascending order, so their ranks are 1..4; spread unevenly, so the methods disagree.
 _ASYMMETRIC = [0.0, 0.2, 0.3, 1.0]
 _RANKS = [1, 2, 3, 4]
 _EXPECTED = {
     "z_norm": [(r - 0.375) / (statistics.stdev(_ASYMMETRIC) + STD_EPS) for r in _ASYMMETRIC],
+    "mean_center": [-0.375, -0.175, -0.075, 0.625],
     "minmax": [-1.0, -0.6, -0.4, 1.0],
     "quantile_norm": [statistics.NormalDist().inv_cdf((k - 0.5) / 4) for k in _RANKS],
     "quantile_uniform": [-1.0, -1 / 3, 1 / 3, 1.0],
@@ -62,8 +63,16 @@ def test_integer_and_float_rewards_agree(method):
     assert as_int == pytest.approx(as_float)
 
 
+def test_mean_center_keeps_a_near_tie_small_where_z_norm_inflates_it():
+    near_tie = [1.0, 1.0, 1.0, 0.98]
+    centered = compute_group_advantages(near_tie, "mean_center", best_completion_emphasis=0.0)
+    assert centered == pytest.approx([0.005, 0.005, 0.005, -0.015])
+    assert sum(centered) == pytest.approx(0.0)
+    assert min(compute_group_advantages(near_tie, "z_norm", best_completion_emphasis=0.0)) < -1.0
+
+
 def test_degenerate_integer_group_emphasis_is_inert():
-    for method in ("minmax", "robust"):
+    for method in ("mean_center", "minmax", "robust"):
         assert compute_group_advantages([1, 1, 1], method, best_completion_emphasis=3.0) == pytest.approx(
             [0.0, 0.0, 0.0]
         )

@@ -144,7 +144,7 @@ def gate_remote(tags=("m2",)):
     t_start = time.time()
     runs.reload()
     models.reload()
-    dirs = {"m2": MERGED}
+    dirs = {tag: f"/models/merged/{tag.upper()}" for tag in tags}
     with open("/tmp/e2_driver.py", "w") as fh:
         fh.write(DRIVER)
     record = {"start": t_start, "models": {}}

@@ -61,10 +61,11 @@ class OfflineGRPOConfig(
         default=0.0, metadata={"help": "Coefficient of the KL penalty to the reference policy; 0 = no KL term."}
     )
     disable_dropout: bool = field(default=True, metadata={"help": "Whether to disable dropout in the model."})
-    advantage_method: Literal["z_norm", "minmax", "quantile_norm", "quantile_uniform", "robust"] = field(
+    advantage_method: Literal["z_norm", "mean_center", "minmax", "quantile_norm", "quantile_uniform", "robust"] = field(
         default="quantile_norm",
         metadata={
-            "help": "How rewards map to advantages: 'z_norm' (z-score), 'minmax' ([-1, 1]), 'quantile_norm' "
+            "help": "How rewards map to advantages: 'z_norm' (z-score), 'mean_center' (reward minus the "
+            "group mean, no spread divisor), 'minmax' ([-1, 1]), 'quantile_norm' "
             "(inverse normal CDF of ranks), 'quantile_uniform' ([-1, 1]) or 'robust' (median/IQR, outlier-resistant)."
         },
     )

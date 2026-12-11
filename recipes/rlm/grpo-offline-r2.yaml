@@ -1,0 +1,60 @@
+# Inkling-2-Mini RLM offline GRPO, round 2: a fresh LoRA (r16/alpha 32 attention targets) over the merged M2 weights
+# (halo-models:/merged/M2), on M2's own samples of 550 train questions, 8 low-effort runs each
+# (halo-runs:/data/grpo-r2/grpo.jsonl). Against round 1: mean_center advantages (a near-tie group no longer reaches full
+# scale) and a 1.5x push on each group's best completion(s), to counter the positive rows' falling log-probs. The turn
+# mask keeps the console output out of the loss. recipes/rlm/modal_r2.py runs the round and sets both caps and max_steps.
+
+# --- Model ---
+model_name_or_path: /models/merged/M2
+pad_token: "<|endoftext|>"
+moe_balancing: none
+
+# --- LoRA ---
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.0
+lora_target_modules: '.*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear'
+
+# --- Dataset ---
+dataset:
+- /runs/data/grpo-r2/r2-split
+tools_field: tools
+reasoning_effort_field: reasoning_effort
+dataset_num_proc: 8
+generate_eval_examples: false
+remove_unused_columns: false
+
+# --- Offline GRPO ---
+loss_type: dr_grpo
+advantage_method: mean_center
+best_completion_emphasis: 1.5
+drop_degenerate_groups: true
+kl_beta: 0.0
+use_chunked_grpo_logprobs: true
+max_prompt_length: 2048        # overridden by prep's measurement
+max_completion_length: 12288   # overridden by prep's measurement (covers >= 95% of completions)
+
+# --- Training ---
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 16  # two groups of 8 per step
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+# 10x Halo's full fine-tuning GRPO rate: the run trains a LoRA, which takes a higher rate (the t1 SFT LoRA ran 1e-4).
+learning_rate: 5.0e-05
+lr_scheduler_type: cosine
+warmup_steps: 0.05
+num_train_epochs: 1.0
+
+# --- Checkpointing (every quarter of the run) ---
+output_dir: /runs/checkpoints/t3-grpo-r2
+save_strategy: steps
+save_steps: 0.25
+save_total_limit: 4
+eval_strategy: "no"
+logging_steps: 1
+logging_first_step: true
+report_to: none
+seed: 17
