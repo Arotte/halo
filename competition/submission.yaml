@@ -174,7 +174,7 @@ final_review: false
 #   3. Upload the archive to a Hugging Face repository, public by your final submission, and list its
 #      https://huggingface.co/ address here. An archive under 10 MB can be committed instead: list its path,
 #      for example trajectories.tar.gz.
-trajectories: ["https://huggingface.co/datasets/Arotte2/inkling2-mini-rlm-contracts-trajectories"]
+trajectories: []
 builds_on:       # anyone else's published work you reused. You only get credit for what you add on top.
   - "Recursive Language Models (Zhang, Kraska, Khattab): the RLM reading setup"
   - "Understanding R1-Zero-Like Training (Liu et al.): Dr. GRPO, basis of the mean_center advantage"
