@@ -1,0 +1,15 @@
+{
+ "test": {
+  "files": 166,
+  "folder_sha256": "611080102a7eaf634671857cf799b5a9ac53db146e97741b752c664c7ec9a484"
+ },
+ "fresh": {
+  "files": 125,
+  "folder_sha256": "3654fa91d75688cb7358307bc693224524894e9418bb7db0288d7b53bdb37374"
+ },
+ "external": {
+  "files": 27,
+  "folder_sha256": "2ba36bb0d1baf196dac44048f8330c315d7c914afaa9a1f3d50f0bd1633eee02"
+ },
+ "recorded_utc": "2026-12-11T08:56:38+00:00"
+}
