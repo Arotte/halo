@@ -38,6 +38,8 @@ Mean task score on 1,400 held-out contract questions (locked test + fresh splits
 
 \*Two base MMLU-Pro items were not rerun and count as wrong, so base would be at most 82.9.
 
+Replay demo of base and the tuned model on all 1,400 questions: https://huggingface.co/spaces/Arotte2/inkling2-mini-rlm-contracts-demo
+
 ## How to reproduce
 
 ```bash

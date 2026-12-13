@@ -151,7 +151,7 @@ finetune:
 # much, and why. A platform you don't disclose there can't count toward its partner's track.
 partner:
   used: "Modal: every GPU job (vLLM sampling and evaluation on 1x H100, Halo SFT and offline GRPO on 1x H200, LoRA folding and Hugging Face uploads on CPU), about 7.5 H100-hours and 6 H200-hours, about $90. OpenRouter: early baselines of base Mini and Gemini 2.5 Flash-Lite on the dev and test splits, used to choose the harness settings, about $12."          # which partner platforms you used, and for what
-  url: "https://huggingface.co/Arotte2/inkling2-mini-rlm-contracts"           # where to look at what you built, for example a demo
+  url: "https://huggingface.co/spaces/Arotte2/inkling2-mini-rlm-contracts-demo"           # where to look at what you built, for example a demo
   video: ""
 
 # ------------------------------------------------------------------------------------------------------------
