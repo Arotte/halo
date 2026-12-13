@@ -85,7 +85,7 @@ r2() {     # GRPO round 2 over M2 as one chain: M2 samples ids/r2-questions.txt 
 evals() {  # M2 vs M3 dev check at seed 18 (~$0.95), final eval of base/M2/M3 on test, fresh and the public suites
            # (seed 17, low, temperature 0.6, top-p 0.95; ~$9.0), OOLONG/MMLU-Pro rerun with a reasoning budget (~$2.4).
   cd "$ROOT"
-  # The locked test and fresh splits are not in git: they come from the private dataset repo.
+  # The locked test and fresh splits are not in git: they come from the public dataset repo.
   hf download Arotte2/inkling2-mini-rlm-contracts-evalsets --repo-type dataset \
     --include "contracts/test/*" "contracts/fresh/*" --local-dir recipes/rlm/eval/data
   modal run recipes/rlm/evals/seed2/modal_seed2.py::gate --tags "m2 m3"
