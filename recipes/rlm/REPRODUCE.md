@@ -42,7 +42,7 @@ Each LoRA adapter is applied to the merged model of the stage before it, and the
 
 Every evaluation uses the evaluation's RLM with the 8k-window settings: window 8192, root 2048, reader 1024, answer 2048, conform-final. Reader and root are the same model. Each question gets one sample, served by vLLM nightly. Results: `evals/final/report.md` and `evals/final/oolong-fix/report.md`.
 
-Model choice: on dev, M2 was the pick. M3 falsely accused clean contracts on C6 in 11 of 54 cases over two seeds, against 0 of 54 for M2 (`evals/seed2/report.md`). M3 was chosen as the final model after the locked test results were seen. On test and fresh together, M3's C6 false accusations were 9 of 92, against 7 of 92 for M2.
+Model choice: on dev, M2 was the pick. M3 falsely accused clean contracts on Compare documents (C6) in 11 of 54 cases over two seeds, against 0 of 54 for M2 (`evals/seed2/report.md`). M3 was chosen as the final model after the locked test results were seen. On test and fresh together, M3's Compare documents (C6) false accusations were 9 of 92, against 7 of 92 for M2.
 
 Seeds 18 and 19 repeat the contract part of the final eval for base and M3, with the same image, settings and driver; only the request seed changes. `evals/final/seeds/seeds.md` has each seed and the mean over seeds 17, 18 and 19.
 
@@ -67,5 +67,5 @@ One H100 takes about 30 minutes per model and seed: about 8 minutes of setup on 
 The data in git and the data on Hugging Face:
 
 - In git: the dev split, the corpus, the everyday and external suites, and the contamination audit (`eval/data`).
-- Not in git: the locked test and fresh splits. They are in the private dataset repo `Arotte2/inkling2-mini-rlm-contracts-evalsets`. Their hashes are recorded in `evals/final/data-sha256.txt`.
+- Not in git: the locked test and fresh splits. They are in the dataset repo `Arotte2/inkling2-mini-rlm-contracts-evalsets`. Their hashes are recorded in `evals/final/data-sha256.txt`.
 - On Hugging Face: the training rows are in `Arotte2/inkling2-mini-rlm-contracts-sft`, `-grpo-r1` and `-grpo-r2`.

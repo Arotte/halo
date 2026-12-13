@@ -39,8 +39,8 @@ description: >-
   model can read only 8,192 tokens (about 12 pages) in one request. We use a recursive language model (RLM): the
   documents stay in a restricted Python console, and the model reads them piece by piece through tool calls (search,
   print an excerpt) until it gives a final answer with a supporting quote. Every request stays inside the 8k window.
-  Base Inkling 2 Mini does this badly (27% of locked-test runs use all 10 turns without an answer). We trained it
-  with Halo on its own attempts: supervised fine-tuning on its shortest correct traces (one example per model turn,
+  Base Inkling 2 Mini does this badly (28% of locked-test 8k-128k runs use all 10 turns without an answer). We trained
+  it with Halo on its own attempts: supervised fine-tuning on its shortest correct traces (one example per model turn,
   15% UltraChat), then two rounds of offline GRPO on its own samples (reward = evaluation score, minus penalties for
   no final answer, for reporting a problem in a clean contract and for extra turns), folding each LoRA into the
   weights between rounds. Two Halo changes: a turn mask so offline GRPO trains only the model's own turns of a
@@ -205,10 +205,11 @@ notes: >-
   Base MMLU-Pro (82.3) counts 2 items that were not rerun as wrong; it would be at most 82.9.
 # free form: where it does not help, what it costs, what you did not test
 limitations: >-
-  One evaluation seed per model; seed noise on dev is large (M2's Find risks (C3) headline was 93.3 at seed 17 and 83.9 at seed
-  18). Compare documents (C6) false accusations rose in GRPO round 2. Find all fees (R2) stays below 50 F1. Neither model uses the
-  harness's reader call. ContractNLI fell from 80 to 76. OOLONG pairs is unusable for every model. The training and
-  eval scripts run on Modal; their local-path constants must be pointed at the checkout (REPRODUCE.md).
+  3 seeds per model on the contract splits; the public suites ran once, at seed 17. Seed noise on dev is large (M2's
+  Find risks (C3) headline was 93.3 at seed 17 and 83.9 at seed 18). Compare documents (C6) false accusations rose in
+  GRPO round 2. Find all fees (R2) stays below 50 F1. Neither model uses the harness's reader call. ContractNLI fell
+  from 80 to 76. OOLONG pairs is unusable for every model. The training and eval scripts run on Modal; their
+  local-path constants must be pointed at the checkout (REPRODUCE.md).
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.
