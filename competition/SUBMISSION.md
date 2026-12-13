@@ -19,7 +19,7 @@ Contract sets for one deal can fill hundreds of pages, and many of them are conf
 
 ## Result
 
-Mean task score on 1,400 held-out contract questions (locked test + fresh splits, 8k- to 512k-token packages): **49.0 for base Mini, 73.1 for the tuned model** (points, 0 to 100). These are means over 3 seeds (17, 18 and 19), with one run per seed for each model. The setup is the RLM harness with an 8k window, low reasoning effort, temperature 0.6, top-p 0.95, one sample per question, and vLLM 0.35.0 on 1x H100. Repeats: 3 per model. Every contract row below is a 3-seed mean. The public-suite rows come from seed 17 only.
+Mean task score on 1,400 held-out contract questions (locked test + fresh splits, 8k- to 512k-token packages): **49.0 for base Mini, 73.1 for the tuned model** (points, 0 to 100). These are means over 3 seeds (17, 18 and 19), with one run per seed for each model. The setup is the RLM harness with an 8k window, low reasoning effort, temperature 0.6, top-p 0.95, one sample per question, and vLLM 0.35.0 on 1x H100. Both models use these settings, set in `recipes/rlm/evals/final/final_driver.py`. Reasoning has no separate cap in the contract eval: it counts inside each call's output limit (2,048 tokens per root turn, 1,024 per reader call, 2,048 for the answer). In the public suites, MMLU-Pro and OOLONG used an 8,192-token reasoning budget for every model. Repeats: 3 per model. Every contract row below is a 3-seed mean. The public-suite rows come from seed 17 only.
 
 | Point | Base | Tuned |
 |---|---:|---:|
