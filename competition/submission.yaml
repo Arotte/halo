@@ -46,7 +46,9 @@ description: >-
   weights between rounds. Two Halo changes: a turn mask so offline GRPO trains only the model's own turns of a
   multi-turn attempt, not the console output (scripts/training/grpo/offline.py), and a mean_center advantage option.
   On 1,400 held-out questions (locked test + fresh, 8k- to 512k-token packages) the mean score rose from 49.0 to 73.1
-  (mean of 3 seeds), with general skills level.
+  (mean of 3 seeds) under the 10-turn, 8k budget, with general skills level. These limits are deliberate, to keep the
+  model fast and local; with 20 turns the base reaches 64.6 (seed 17), see the turn-limit note in SUBMISSION.md and
+  recipes/rlm/evals/turns20/.
 
 # The commit of whitecircle/halo's competition branch that your work starts from: 40 lowercase hex
 # characters. It has to be a Halo commit, not one of your own. setup.sh fills it in. Everything between it
