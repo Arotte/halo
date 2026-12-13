@@ -35,15 +35,18 @@ title: "Inkling 2 Mini learns to read 512k-token contract packages through an 8k
 
 # What you changed, where, and why it is better. Anyone can read it once you push this file to your public fork.
 description: >-
-  Inkling 2 Mini must stay inside a 32k context to run locally, so it reads long contract packages as a recursive
-  language model: the package sits in a Python console and the model reads it through tool calls with an 8k window.
-  Base Mini is poor at driving the console (27% of locked-test runs hit the turn limit). We trained it on its own
-  traces with Halo: SFT on the shortest correct base traces (one row per assistant turn, 15% UltraChat), then two
-  rounds of offline GRPO on its own samples (reward = eval scorer score, minus penalties for no final answer, false
-  flags on clean contracts and extra turns), folding each LoRA into the weights between rounds. Two Halo changes:
-  a turn mask so offline GRPO trains only the assistant turns of multi-turn completions, not the console output
-  (scripts/training/grpo/offline.py), and a mean_center advantage option. On 1,400 held-out questions
-  (locked test + fresh, 8k to 512k tokens) the mean score rose from 49.7 to 74.1, with general suites level.
+  Contract sets for one deal can fill hundreds of pages, and many cannot leave the owner's computer. A small local
+  model can read only 8,192 tokens (about 12 pages) in one request. We use a recursive language model (RLM): the
+  documents stay in a restricted Python console, and the model reads them piece by piece through tool calls (search,
+  print an excerpt) until it gives a final answer with a supporting quote. Every request stays inside the 8k window.
+  Base Inkling 2 Mini does this badly (27% of locked-test runs use all 10 turns without an answer). We trained it
+  with Halo on its own attempts: supervised fine-tuning on its shortest correct traces (one example per model turn,
+  15% UltraChat), then two rounds of offline GRPO on its own samples (reward = evaluation score, minus penalties for
+  no final answer, for reporting a problem in a clean contract and for extra turns), folding each LoRA into the
+  weights between rounds. Two Halo changes: a turn mask so offline GRPO trains only the model's own turns of a
+  multi-turn attempt, not the console output (scripts/training/grpo/offline.py), and a mean_center advantage option.
+  On 1,400 held-out questions (locked test + fresh, 8k- to 512k-token packages) the mean score rose from 49.0 to 73.1
+  (mean of 3 seeds), with general skills level.
 
 # The commit of whitecircle/halo's competition branch that your work starts from: 40 lowercase hex
 # characters. It has to be a Halo commit, not one of your own. setup.sh fills it in. Everything between it
@@ -94,10 +97,10 @@ result:
     - {label: "locked test 512k (200 q), overall mean, 3-seed mean", baseline: 47.8, value: 73.4}
     - {label: "fresh 8k-128k (450 q), overall mean, 3-seed mean", baseline: 48.3, value: 72.3}
     - {label: "fresh 512k (150 q), overall mean, 3-seed mean", baseline: 48.2, value: 74.5}
-    - {label: "locked test Find risks (C3) headline F1 (32k+128k), 3-seed mean", baseline: 70.3, value: 93.3}
-    - {label: "fresh Find risks (C3) headline F1 (32k+128k), 3-seed mean", baseline: 63.0, value: 97.0}
+    - {label: "locked test Find risks (C3) headline F1 (32k- and 128k-token packages), 3-seed mean", baseline: 70.3, value: 93.3}
+    - {label: "fresh Find risks (C3) headline F1 (32k- and 128k-token packages), 3-seed mean", baseline: 63.0, value: 97.0}
     - {label: "Find risks (C3) false flags on clean contracts, test+fresh (count of 92, 3-seed mean, lower is better)", baseline: 0.7, value: 0.0}
-    - {label: "FINAL rate, test+fresh (% of 1,400 questions, 3-seed mean)", baseline: 68.7, value: 99.5}
+    - {label: "runs that end with a final answer, test+fresh (% of 1,400 questions, 3-seed mean)", baseline: 68.7, value: 99.5}
     - {label: "Compare documents (C6) false accusations on clean contracts, test+fresh (count of 92, 3-seed mean, lower is better)", baseline: 3.3, value: 9.3}
     - {label: "GSM8K (300), seed 17", baseline: 86.0, value: 88.7}
     - {label: "IFEval (300), seed 17", baseline: 89.7, value: 90.7}

@@ -15,11 +15,11 @@ update this file in the same commit as the manifest, and state no number here th
 
 ## What changed and why
 
-Inkling 2 Mini has to stay inside a 32k context to run locally, so it reads long contract packages as a recursive language model: the package sits in a Python console, and the model reads it through tool calls with an 8k window. The base model drives that console poorly. We post-trained it with Halo on its own traces: SFT on its shortest correct traces, then two rounds of offline GRPO on its own samples, folding each LoRA into the weights between rounds. The reward is the eval scorer's score, minus penalties for not finishing, for false flags on clean contracts and for extra turns. We made two changes to Halo. A turn mask lets offline GRPO train only the assistant turns of a multi-turn completion, not the console output (`scripts/training/grpo/offline.py`). A `mean_center` advantage option drops the division by the group's standard deviation. The recipe and eval code are in `recipes/rlm/`.
+Contract sets for one deal can fill hundreds of pages, and many of them are confidential, so the model must run on the owner's computer. A small local model can read only 8,192 tokens (about 12 pages) in one request. We use a recursive language model (RLM): the documents stay in a restricted Python console, and the model reads them piece by piece through tool calls, for example a search or a printed excerpt, until it gives a final answer with a supporting quote. Every request stays inside the 8k window. The base model does this badly: it repeats searches and often uses all its turns without an answer. We trained it with Halo on its own attempts: supervised fine-tuning on its shortest correct traces, then two rounds of offline GRPO (reinforcement learning on scored groups of attempts), folding each LoRA into the weights between rounds. The reward is the evaluation score, minus penalties for no final answer, for reporting a problem in a clean contract and for extra turns. We made two changes to Halo. A turn mask lets offline GRPO train only the model's own turns of a multi-turn attempt, not the console output (`scripts/training/grpo/offline.py`). A `mean_center` advantage option removes the division by the spread of the group. The recipe and evaluation code are in `recipes/rlm/`.
 
 ## Result
 
-Mean task score on 1,400 held-out contract questions (locked test + fresh splits, 8k to 512k tokens): **49.0 for base Mini, 73.1 for the tuned model** (points, 0 to 100). These are means over 3 seeds (17, 18 and 19), with one run per seed for each model. The setup is the RLM harness with an 8k window, low reasoning effort, temperature 0.6, top-p 0.95, one sample per question, and vLLM 0.35.0 on 1x H100. Repeats: 3 per model. Every contract row below is a 3-seed mean. The public-suite rows come from seed 17 only.
+Mean task score on 1,400 held-out contract questions (locked test + fresh splits, 8k- to 512k-token packages): **49.0 for base Mini, 73.1 for the tuned model** (points, 0 to 100). These are means over 3 seeds (17, 18 and 19), with one run per seed for each model. The setup is the RLM harness with an 8k window, low reasoning effort, temperature 0.6, top-p 0.95, one sample per question, and vLLM 0.35.0 on 1x H100. Repeats: 3 per model. Every contract row below is a 3-seed mean. The public-suite rows come from seed 17 only.
 
 | Point | Base | Tuned |
 |---|---:|---:|
@@ -27,10 +27,10 @@ Mean task score on 1,400 held-out contract questions (locked test + fresh splits
 | Locked test 512k (200 q), overall mean | 47.8 | 73.4 |
 | Fresh 8k–128k (450 q), overall mean | 48.3 | 72.3 |
 | Fresh 512k (150 q), overall mean | 48.2 | 74.5 |
-| Locked test Find risks (C3) headline F1 (32k+128k) | 70.3 | 93.3 |
-| Fresh Find risks (C3) headline F1 (32k+128k) | 63.0 | 97.0 |
+| Locked test Find risks (C3) headline F1 (32k- and 128k-token packages) | 70.3 | 93.3 |
+| Fresh Find risks (C3) headline F1 (32k- and 128k-token packages) | 63.0 | 97.0 |
 | Find risks (C3) false flags on clean contracts (of 92, lower is better) | 0.7 | 0.0 |
-| FINAL rate (% of 1,400 questions) | 68.7 | 99.5 |
+| Runs that end with a final answer (% of 1,400 questions) | 68.7 | 99.5 |
 | Compare documents (C6) false accusations on clean contracts (of 92, lower is better) | 3.3 | 9.3 |
 | GSM8K / IFEval (seed 17) | 86.0 / 89.7 | 88.7 / 90.7 |
 | MMLU-Pro / OOLONG coarse (8,192-token reasoning budget, seed 17) | 82.3\* / 52.5 | 83.6 / 53.8 |
