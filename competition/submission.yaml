@@ -186,7 +186,7 @@ builds_on:       # anyone else's published work you reused. You only get credit 
   - "ZipLime/sec-8k-events (revision ac9d19a): EX-10 text mirror; SEC EDGAR filings (public domain)"
   - "Public eval suites: GSM8K, IFEval, MMLU-Pro, ContractNLI, CUAD, OOLONG, S-NIAH"
   - "vLLM 0.35 nightly: serving Inkling 2 Mini for sampling and evaluation"
-writeup: ""         # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
+writeup: "https://huggingface.co/spaces/Arotte2/inkling2-mini-rlm-contracts-demo"         # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
                     # without signing in. Required with final_review: true. Keep it online until results
                     # are out. Cover: what you did and why, method, results, how to
                     # reproduce, third-party materials, your team lead (Team lead: @your-github-handle), and
